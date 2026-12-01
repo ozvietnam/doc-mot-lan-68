@@ -1,0 +1,750 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7009",
+    "nut": "bieu:7009",
+    "chuong": "70",
+    "ten": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "9be73d0b4282c2d5c89567accb1deb7f5486e9a9a71a663d0c1f9c7d36005e20",
+    "canCu": [
+      {
+        "idCau": "bieu:7009#1",
+        "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+        "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Gương thủy tinh (kính được phủ kim loại như bạc, platin hoặc nhôm trên một mặt tạo phản chiếu rõ ràng, thường có lớp bảo vệ vecni/đồng), ở dạng tấm hoặc tạo hình (gương chiếu hậu xe, gương phòng tắm, gương cầm tay, gương bỏ túi, gương khuếch đại/thu nhỏ, gương đặt sàn trong phòng thử đồ/cửa hàng giày), có hoặc không có đệm lót/khung, kể cả có hình in một mặt nhưng vẫn giữ đặc tính gương.",
+        "canCu": [
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          },
+          {
+            "idCau": "nhom:7009:ct:1#1",
+            "trich": "Thuật ngữ \"gương kính\" áp dụng cho loại kính mà một mặt của nó đã được phủ kim loại (thường là bạc, đôi khi là platin hoặc nhôm) để tạo một sự phản chiếu rõ ràng và sáng loáng.",
+            "vanTay": "b38dc96e921a07cfa72ef1440a170874b4cc4961a2db59ec09e152ab356d4251"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#1",
+            "trich": "Nhóm này bao gồm gương ở dạng tấm, có hoặc không được gia công thêm. ",
+            "vanTay": "fe05c6a3784ccb083bdcae7d04731773497470822f1c9abc4ea6207eef62fb44"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#2",
+            "trich": "Nó cũng bao gồm gương đã được tạo hình các loại, ví dụ gương sử dụng cho đồ đạc, cho trang trí nội thất, cho các toa xe chở khách, ... gương nhà vệ sinh (kể cả gương cầm tay hoặc gương treo), gương bỏ túi (có hoặc không có vỏ bảo vệ). ",
+            "vanTay": "1eb02ebbf8af434c17db42b3eb17e85c51a964d0745820885dd1605d93c0bf04"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#3",
+            "trich": "Nhóm này bao gồm cả gương khuếch đại hoặc gương thu nhỏ và gương chiếu hậu (ví dụ sử dụng cho xe cộ). ",
+            "vanTay": "f59d5a1da2c6931acc1550a72a8f596c15ac1887046400bb2b6fe5b66937b18a"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#4",
+            "trich": "Tất cả các loại gương này có thể được đệm lót (bằng cáctông, vải sợi, ...) hoặc được đóng khung (bằng kim loại, gỗ, plastic ...,) và bản thân khung này có thể được trang trí với các vật liệu khác (vải sợi, vỏ cứng động vật, xà cừ, mai rùa, ...). ",
+            "vanTay": "238ee7d63e7e45ac93f31ba27c95a397243c5a3ff9d95fe39e78be50413591fa"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#5",
+            "trich": "Các gương được thiết kế để đặt trên sàn hoặc trên nền (ví dụ: gương đứng, ngả được, hay gương quay thuộc loại sử dụng trong phòng thử đồ của thợ may hoặc trong các cửa hàng giầy dép) cũng vẫn thuộc nhóm này theo chú giải 1 (b) của chương 94.",
+            "vanTay": "cddf0c2a38135af7feadb27a6cdf17c0eaa712a9153982c324db61042453aff5"
+          },
+          {
+            "idCau": "nhom:7009:ct:6#1",
+            "trich": "Nhóm này cũng bao gồm gương, có hoặc không có khung, có các hình vẽ được in trên một mặt, với điều kiện chúng vẫn giữ được đặc tính cần thiết của gương. ",
+            "vanTay": "47d38bf6839700ccdf82176b7a78be39ee5b31b4b255107c218ddfbb31ceb13b"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Gương có hình in vượt quá công dụng gương hoặc đã bổ sung tay cầm thành khay phục vụ (nhóm 70.13)",
+        "dich": "bieu:7013",
+        "canCu": [
+          {
+            "idCau": "nhom:7009:ct:6#2",
+            "trich": "Tuy nhiên, khi việc in ấn vượt quá công dụng của gương, thì những sản phẩm này được phân loại vào nhóm 70.13 là các sản phẩm trang trí bằng thủy tinh.",
+            "vanTay": "87433bdcb9ae32e7015c890b5d75bf138eac76f63911bb422d6a874d78bb7d0d"
+          },
+          {
+            "idCau": "nhom:7009:ct:9#1",
+            "trich": "(a) Gương đã trở thành các sản phẩm khác bằng cách bổ sung thêm một vài bộ phận phụ, ví dụ một số loại khay phục vụ có tay cầm (nhóm 70.13); ",
+            "vanTay": "f5429e85a4fe2f580d0c52372848cb10617c8a833f940523d798c72931c2e5a9"
+          }
+        ]
+      },
+      {
+        "moTa": "Gương là bộ phận của đồ nội thất Chương 94 (như cửa tủ phòng thử đồ)",
+        "dich": "chuong:94",
+        "canCu": [
+          {
+            "idCau": "nhom:7009:ct:7#1",
+            "trich": "Tuy nhiên, cần chú ý rằng gương là bộ phận của các mặt hàng đồ nội thất thuộc Chương 94 (ví dụ, cửa phòng thử đồ) được phân loại cùng với những mặt hàng đồ nội thất này.",
+            "vanTay": "bc3cf8946f270238739bd775f398f0d467f8192605f7fe7c931211ba271a95c4"
+          }
+        ]
+      },
+      {
+        "moTa": "Gương có khung/giá đỡ bằng kim loại quý hoặc mạ kim loại quý (71.14) hoặc gắn ngọc trai/đá quý (71.16)",
+        "dich": "bieu:7116",
+        "canCu": [
+          {
+            "idCau": "nhom:7009:ct:10#1",
+            "trich": "(b) Gương có giá đỡ hoặc khung bằng kim loại quý hoặc kim loại mạ kim loại quý, có hoặc không có ngọc trai tự nhiên hay nhân tạo hoặc gắn kim cương hay đá quý hay đá bán quý khác (tự nhiên, tổng hợp hoặc tái tạo) (trừ những loại với tư cách là đồ trang hoàng) (nhóm 71.14) , hoặc-theo cách khác giá đỡ hay khung của chúng có gắn ngọc trai tự nhiên hay nhân tạo hoặc đá quý hay đá bán quý (tự nhiên, tổng hợp hay tái tạo) (nhóm 71.16).",
+            "vanTay": "8d2df1d6bd75937be601694077435ed9758a889d00bb9dec3ddc3c4b357e2ca9"
+          }
+        ]
+      },
+      {
+        "moTa": "Gương kính đã được gia công về mặt quang học (Chương 90)",
+        "dich": "chuong:90",
+        "canCu": [
+          {
+            "idCau": "nhom:7009:ct:11#1",
+            "trich": "(c) Gương kính được gia công về mặt quang học (Chương 90) (xem các chú giải tương ứng).",
+            "vanTay": "81a5fc0a5599061a1423694a597e16724a5497829d496f82d8b1df71bb59f56c"
+          }
+        ]
+      },
+      {
+        "moTa": "Gương kết hợp thành đồ chơi, trò chơi hoặc dụng cụ săn bắn (Chương 95) và gương cổ trên 100 năm (97.06)",
+        "dich": "chuong:95",
+        "canCu": [
+          {
+            "idCau": "nhom:7009:ct:12#1",
+            "trich": "(d) Gương kết hợp với các yếu tố khác trở thành đồ chơi, thiết bị trò chơi, hoặc dụng cụ săn bắn (ví dụ, gương để bẫy chim chiền chiện - xem lại) (Chương 95).",
+            "vanTay": "70e78aae5e8608ed4090b544d1fbdcceb49fa02a3e9dc65673b4b5048b252921"
+          },
+          {
+            "idCau": "nhom:7009:ct:13#1",
+            "trich": "(e) Gương có tuổi trên 100 năm (nhóm 97.06)",
+            "vanTay": "d2464e030215b1f80908831a4bc2ffbe7180a7f40f37bdea470ed68134074c11"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:7116",
+        "tenNhom": "Sản phẩm bằng ngọc trai tự nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo)",
+        "phanRanh": "Gương có khung bằng kim loại thường, gỗ, nhựa, xà cừ thuộc 70.09; gương có khung/giá đỡ gắn ngọc trai hoặc đá quý/bán quý thuộc 71.16 (hoặc khung kim loại quý thuộc 71.14, nhom:7009:ct:10#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:7116#1",
+            "trich": "Sản phẩm bằng ngọc trai tự nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo)",
+            "vanTay": "4b67476d08a0e293e49d7918eb97d7e68f72156dc3cdbea5006843bb6e5317c5"
+          },
+          {
+            "idCau": "nhom:7009:ct:10#1",
+            "trich": "(b) Gương có giá đỡ hoặc khung bằng kim loại quý hoặc kim loại mạ kim loại quý, có hoặc không có ngọc trai tự nhiên hay nhân tạo hoặc gắn kim cương hay đá quý hay đá bán quý khác (tự nhiên, tổng hợp hoặc tái tạo) (trừ những loại với tư cách là đồ trang hoàng) (nhóm 71.14) , hoặc-theo cách khác giá đỡ hay khung của chúng có gắn ngọc trai tự nhiên hay nhân tạo hoặc đá quý hay đá bán quý (tự nhiên, tổng hợp hay tái tạo) (nhóm 71.16).",
+            "vanTay": "8d2df1d6bd75937be601694077435ed9758a889d00bb9dec3ddc3c4b357e2ca9"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4414",
+        "tenNhom": "Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩm bằng gỗ tương tự",
+        "phanRanh": "Khung gương bằng gỗ riêng lẻ thuộc 44.14; gương thủy tinh đã lắp vào khung gỗ thuộc 7009.92 (nhom:7009:ct:5#4).",
+        "canCu": [
+          {
+            "idCau": "bieu:4414#1",
+            "trich": "Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩm bằng gỗ tương tự",
+            "vanTay": "6fe91f818be4102bb8e512f97776faf838568c3e7df4baf863902ab7f7973f3a"
+          },
+          {
+            "idCau": "nhom:7009:ct:5#4",
+            "trich": "Tất cả các loại gương này có thể được đệm lót (bằng cáctông, vải sợi, ...) hoặc được đóng khung (bằng kim loại, gỗ, plastic ...,) và bản thân khung này có thể được trang trí với các vật liệu khác (vải sợi, vỏ cứng động vật, xà cừ, mai rùa, ...). ",
+            "vanTay": "238ee7d63e7e45ac93f31ba27c95a397243c5a3ff9d95fe39e78be50413591fa"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7009",
+        "truc": "Gương chiếu hậu dùng cho xe (7009.10) hay gương loại khác (7009.9: 7009.91 chưa khung, 7009.92 có khung)",
+        "cacNhanh": [
+          "7009.10 — Gương chiếu hậu dùng cho xe",
+          "7009.9 — Loại khác (7009.91 chưa có khung; 7009.92 có khung)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:700910#1",
+            "trich": "- Gương chiếu hậu dùng cho xe",
+            "vanTay": "3a5f53a6ec19676837d2c40aa0b9bb3e8771a7243a7e2ff92ecdc9b74d9f0d9b"
+          },
+          {
+            "idCau": "bieu:70099#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          },
+          {
+            "idCau": "bieu:700991#1",
+            "trich": "- - Chưa có khung",
+            "vanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88"
+          },
+          {
+            "idCau": "bieu:700992#1",
+            "trich": "- - Có khung",
+            "vanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7009:8201",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiGuong7009",
+      "tap": [
+        "gương thủy tinh (kính phủ lớp phản chiếu bạc, nhôm, platin trên một mặt), có hoặc không có khung/đệm lót, kể cả gương chiếu hậu"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7009:ct:1#1",
+        "nhom:7009:ct:5#1",
+        "nhom:7009:ct:5#3",
+        "nhom:7009:ct:5#5"
+      ],
+      "moNguonVanTay": {
+        "nhom:7009:ct:1#1": "b38dc96e921a07cfa72ef1440a170874b4cc4961a2db59ec09e152ab356d4251",
+        "nhom:7009:ct:5#1": "fe05c6a3784ccb083bdcae7d04731773497470822f1c9abc4ea6207eef62fb44",
+        "nhom:7009:ct:5#3": "f59d5a1da2c6931acc1550a72a8f596c15ac1887046400bb2b6fe5b66937b18a",
+        "nhom:7009:ct:5#5": "cddf0c2a38135af7feadb27a6cdf17c0eaa712a9153982c324db61042453aff5"
+      },
+      "cauHoi": "Sản phẩm có phải là gương thủy tinh (chưa gia công quang học Chương 90, giữ công năng phản chiếu của gương) có hoặc không có khung không?",
+      "nguon": "bieu:7009#1",
+      "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+      "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+    },
+    {
+      "id": "hs:bieu:7009:8202",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7009",
+      "tap": [
+        "gương có hình in làm mất công năng gương hoặc đã gắn tay cầm thành khay phục vụ (70.13), gương bộ phận đồ nội thất (Chương 94)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7009:ct:6#2",
+        "nhom:7009:ct:7#1",
+        "nhom:7009:ct:9#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7009:ct:6#2": "87433bdcb9ae32e7015c890b5d75bf138eac76f63911bb422d6a874d78bb7d0d",
+        "nhom:7009:ct:7#1": "bc3cf8946f270238739bd775f398f0d467f8192605f7fe7c931211ba271a95c4",
+        "nhom:7009:ct:9#1": "f5429e85a4fe2f580d0c52372848cb10617c8a833f940523d798c72931c2e5a9"
+      },
+      "cauHoi": "Gương có đã thành khay phục vụ/đồ trang trí mất công năng gương (70.13) hoặc là bộ phận đồ nội thất (Chương 94) không?",
+      "nguon": "nhom:7009:ct:9#1",
+      "trich": "(a) Gương đã trở thành các sản phẩm khác bằng cách bổ sung thêm một vài bộ phận phụ, ví dụ một số loại khay phục vụ có tay cầm (nhóm 70.13); ",
+      "vanTay": "f5429e85a4fe2f580d0c52372848cb10617c8a833f940523d798c72931c2e5a9"
+    },
+    {
+      "id": "hs:bieu:7009:8203",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7009",
+      "tap": [
+        "gương có khung/giá đỡ kim loại quý (71.14) hoặc gắn ngọc trai/đá quý (71.16), gương gia công quang học (Chương 90), gương cổ >100 năm (97.06)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7009:ct:10#1",
+        "nhom:7009:ct:11#1",
+        "nhom:7009:ct:13#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7009:ct:10#1": "8d2df1d6bd75937be601694077435ed9758a889d00bb9dec3ddc3c4b357e2ca9",
+        "nhom:7009:ct:11#1": "81a5fc0a5599061a1423694a597e16724a5497829d496f82d8b1df71bb59f56c",
+        "nhom:7009:ct:13#1": "d2464e030215b1f80908831a4bc2ffbe7180a7f40f37bdea470ed68134074c11"
+      },
+      "cauHoi": "Gương có khung kim loại quý/đá quý (71.14/71.16), đã gia công quang học (Chương 90) hoặc là đồ cổ trên 100 năm (97.06) không?",
+      "nguon": "nhom:7009:ct:11#1",
+      "trich": "(c) Gương kính được gia công về mặt quang học (Chương 90) (xem các chú giải tương ứng).",
+      "vanTay": "81a5fc0a5599061a1423694a597e16724a5497829d496f82d8b1df71bb59f56c"
+    },
+    {
+      "id": "hs:bieu:7009:8204",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7009:8205",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7009:8206",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7009:8207",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7009:8208",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7009:8209",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7009:8210",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7009:8211",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7009:8212",
+      "nut": "bieu:7009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7009",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:700910:8101",
+      "nut": "bieu:700910",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungGuong7009",
+      "tap": [
+        "gương chiếu hậu dùng cho xe"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7009:ct:5#3",
+      "moNguonVanTay": "f59d5a1da2c6931acc1550a72a8f596c15ac1887046400bb2b6fe5b66937b18a",
+      "cauHoi": "Gương thủy tinh thuộc 70.09 có phải là gương chiếu hậu dùng cho xe không?",
+      "nguon": "bieu:700910#1",
+      "trich": "- Gương chiếu hậu dùng cho xe",
+      "vanTay": "3a5f53a6ec19676837d2c40aa0b9bb3e8771a7243a7e2ff92ecdc9b74d9f0d9b"
+    },
+    {
+      "id": "hs:bieu:70091000:8101",
+      "nut": "bieu:70091000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungGuong7009",
+      "tap": [
+        "gương chiếu hậu dùng cho xe"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7009:ct:5#3",
+      "moNguonVanTay": "f59d5a1da2c6931acc1550a72a8f596c15ac1887046400bb2b6fe5b66937b18a",
+      "cauHoi": "Gương thủy tinh thuộc 70.09 có phải là gương chiếu hậu dùng cho xe không?",
+      "nguon": "bieu:70091000#1",
+      "trich": "- Gương chiếu hậu dùng cho xe",
+      "vanTay": "3a5f53a6ec19676837d2c40aa0b9bb3e8771a7243a7e2ff92ecdc9b74d9f0d9b"
+    },
+    {
+      "id": "hs:bieu:700991:8101",
+      "nut": "bieu:700991",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiKhung70099",
+      "tap": [
+        "chưa có khung"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:700991#1",
+      "moNguonVanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88",
+      "cauHoi": "Gương loại khác thuộc 7009.9 có ở trạng thái chưa có khung không?",
+      "nguon": "bieu:700991#1",
+      "trich": "- - Chưa có khung",
+      "vanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88"
+    },
+    {
+      "id": "hs:bieu:70099100:8101",
+      "nut": "bieu:70099100",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiKhung70099",
+      "tap": [
+        "chưa có khung"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70099100#1",
+      "moNguonVanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88",
+      "cauHoi": "Gương loại khác thuộc 7009.9 có ở trạng thái chưa có khung không?",
+      "nguon": "bieu:70099100#1",
+      "trich": "- - Chưa có khung",
+      "vanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88"
+    },
+    {
+      "id": "hs:bieu:700992:8101",
+      "nut": "bieu:700992",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiKhung70099",
+      "tap": [
+        "có khung"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:700992#1",
+      "moNguonVanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72",
+      "cauHoi": "Gương loại khác thuộc 7009.9 có ở trạng thái có khung không?",
+      "nguon": "bieu:700992#1",
+      "trich": "- - Có khung",
+      "vanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72"
+    },
+    {
+      "id": "hs:bieu:70099200:8101",
+      "nut": "bieu:70099200",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiKhung70099",
+      "tap": [
+        "có khung"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70099200#1",
+      "moNguonVanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72",
+      "cauHoi": "Gương loại khác thuộc 7009.9 có ở trạng thái có khung không?",
+      "nguon": "bieu:70099200#1",
+      "trich": "- - Có khung",
+      "vanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:700910",
+      "maSo": "7009.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Gương chiếu hậu dùng cho xe",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Gương chiếu hậu dùng cho xe (có hoặc không có khung).",
+      "dieuKienIds": [
+        "hs:bieu:700910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700910#1",
+          "trich": "- Gương chiếu hậu dùng cho xe",
+          "vanTay": "3a5f53a6ec19676837d2c40aa0b9bb3e8771a7243a7e2ff92ecdc9b74d9f0d9b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700991",
+      "maSo": "7009.91",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Chưa có khung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Gương thủy tinh khác (trừ gương chiếu hậu xe), chưa có khung.",
+      "dieuKienIds": [
+        "hs:bieu:700991:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700991#1",
+          "trich": "- - Chưa có khung",
+          "vanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700992",
+      "maSo": "7009.92",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Có khung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Gương thủy tinh khác (trừ gương chiếu hậu xe), có khung.",
+      "dieuKienIds": [
+        "hs:bieu:700992:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700992#1",
+          "trich": "- - Có khung",
+          "vanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70091000",
+      "maSo": "7009.10.00",
+      "cap": "DONG",
+      "ten": "- Gương chiếu hậu dùng cho xe",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7009.10.",
+      "dieuKienIds": [
+        "hs:bieu:70091000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70091000#1",
+          "trich": "- Gương chiếu hậu dùng cho xe",
+          "vanTay": "3a5f53a6ec19676837d2c40aa0b9bb3e8771a7243a7e2ff92ecdc9b74d9f0d9b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70099100",
+      "maSo": "7009.91.00",
+      "cap": "DONG",
+      "ten": "- - Chưa có khung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7009.91.",
+      "dieuKienIds": [
+        "hs:bieu:70099100:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70099100#1",
+          "trich": "- - Chưa có khung",
+          "vanTay": "dd42c7453e3395c42e9d9028ab15d99ce3b59eb467e953cdcd1cffeeaaeaec88"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70099200",
+      "maSo": "7009.92.00",
+      "cap": "DONG",
+      "ten": "- - Có khung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7009.92.",
+      "dieuKienIds": [
+        "hs:bieu:70099200:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70099200#1",
+          "trich": "- - Có khung",
+          "vanTay": "0db1c84591526b82e6140213b88e947928d0e54fe5d5998adc859e23489a6f72"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:7009:1",
+      "nut": "bieu:7009",
+      "cauHoi": "Gương phòng tắm có tích hợp đèn LED chiếu sáng gắn cố định phía sau hoặc viền gương xếp vào 7009.92 (gương có khung) hay 94.05 (đèn/bộ đèn có nguồn sáng cố định thường xuyên theo Chú giải 1(g) Chương 70)?",
+      "cachHieu": [
+        "Cách hiểu 1: Nếu đèn LED chỉ hỗ trợ soi gương và đặc trưng cơ bản của sản phẩm vẫn là gương soi thì xem xét theo Quy tắc 3(b) vào 70.09.",
+        "Cách hiểu 2: Nếu sản phẩm có nguồn sáng cố định thường xuyên đáp ứng mô tả đèn/bộ đèn của 94.05 thì bị loại khỏi Chương 70 theo Chú giải 1(g)."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:7009#1",
+          "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+          "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+        },
+        {
+          "idCau": "chuong:70:cg:1:g#1",
+          "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+          "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+        }
+      ]
+    }
+  ]
+}

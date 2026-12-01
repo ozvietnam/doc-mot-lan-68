@@ -1,0 +1,628 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7015",
+    "nut": "bieu:7015",
+    "chuong": "70",
+    "ten": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "0c8eb7630a952080ec08041878039f706b43a537d40ba87ab43d0ca0b5423bb2",
+    "canCu": [
+      {
+        "idCau": "bieu:7015#1",
+        "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+        "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Kính thủy tinh được uốn cong, làm lồi, lõm hoặc tạo hình tương tự (hoặc mài hốc cho kim đồng hồ), CHƯA được gia công về mặt quang học, gồm: (A) kính đồng hồ thời gian, đồng hồ cá nhân và kính bảo vệ mặt số tương tự (khung ảnh, huy chương, ẩm kế, khí áp kế); (B) kính đeo mắt không hiệu chỉnh (kính râm, kính bảo hộ); (C) phôi kính đeo mắt hiệu chỉnh đúc/ép đơn giản chưa mài bóng quang học; và (D) quả cầu thủy tinh rỗng và mảnh của chúng dùng sản xuất các loại kính trên.",
+        "canCu": [
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "nhom:7015:ct:2#1",
+            "trich": "(A) Kính, uốn cong, lồi, lõm hoặc tương tự, có hình dạng và kích thước bất kỳ, có hoặc không có các mặt phẳng song song, được sử dụng như kính đồng hồ thời gian hoặc đồng hồ cá nhân, nhóm này cũng bao gồm tất cả các loại kính tương tự dùng cho các khung ảnh và tương tự, các huy chương lớn để đeo ở cổ, ẩm kế, khí áp kế và các dụng cụ tương tự. ",
+            "vanTay": "d31341276ecd5748e488ebf776644dfadc9bc69745418de87ad52e9bd6c45f82"
+          },
+          {
+            "idCau": "nhom:7015:ct:4#1",
+            "trich": "(B) Kính, uốn cong hoặc tương tự, sử dụng cho kính đeo mắt không hiệu chỉnh (ví dụ kính râm và các kính đeo mắt bảo hộ khác), là loại kính thường có chất lượng thấp hơn là kính đeo mắt để hiệu chỉnh.",
+            "vanTay": "653ec8b239afbd6d1bf8f217ec10055fc6e5689009add9d9776c2c8e66065971"
+          },
+          {
+            "idCau": "nhom:7015:ct:11#1",
+            "trich": "Ngoài những loại kính được tạo hình để sử dụng (hình tròn, hình ô van hoặc hình chữ nhật bao gồm cả hình vuông), nhóm này cũng bao gồm các quả cầu rỗng và các mảnh thu được bởi phương pháp đã được mô tả trong mục (1) ở trên.",
+            "vanTay": "0338514a1d4cc424362b31889c1493487785d43d935194b990280fd8f10cc225"
+          },
+          {
+            "idCau": "nhom:7015:ct:12#1",
+            "trich": "(C) Kính (kể cả các phôi, có nghĩa là những mảnh được ép đơn giản hoặc được đổ khuôn nhưng chưa được gia công về mặt quang học) để sử dụng cho các kính đeo mắt để hiệu chỉnh. ",
+            "vanTay": "0042e31731eb4161ec56809963964e3a58515b1561059ac519025d1fc22b2b24"
+          },
+          {
+            "idCau": "nhom:7015:ct:13#1",
+            "trich": "Nhóm này bao gồm các phôi để dùng cho các thấu kính của kính đeo mắt để hiệu chỉnh, có nghĩa là các mẩu được đổ khuôn một cách đơn giản và chưa được gia công về mặt quang học. ",
+            "vanTay": "58b1a5f9a971caedae9da1eb1d649f24ebc2a31b8c3ed16b7000c65fbfa5d318"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Kính phẳng dùng cho các công dụng tương tự (70.05, 70.06, 70.07) và phôi chưa đổ khuôn (70.03–70.06)",
+        "dich": "bieu:7006",
+        "canCu": [
+          {
+            "idCau": "nhom:7015:ct:13#2",
+            "trich": "Trước khi đổ khuôn, dạng kính này tùy theo sẽ thuộc nhóm 70.03, 70.04, 70.05 hoặc 70.06.",
+            "vanTay": "56a402ce7fbea2fed32654392d703b1ad39f3cffbe6d0e5fbae52c8e69abfdcc"
+          },
+          {
+            "idCau": "nhom:7015:ct:15#1",
+            "trich": "(a) Kính phẳng dùng cho các công dụng tương tự (đặc biệt các nhóm 70.05, 70.06 và 70.07).",
+            "vanTay": "86850fdb5bf96168c99f6e070be9bdb13343caf49e118242b99fc1d16aea9a35"
+          }
+        ]
+      },
+      {
+        "moTa": "Các bộ phận quang học thuộc nhóm 70.14",
+        "dich": "bieu:7014",
+        "canCu": [
+          {
+            "idCau": "nhom:7015:ct:16#1",
+            "trich": "(b) Các bộ phận quang học thuộc nhóm 70.14.",
+            "vanTay": "8cae10d7603b262aa6be32f5d9c688c3c565d170e8891b54051a22c310738785"
+          }
+        ]
+      },
+      {
+        "moTa": "Kính đồng hồ chế tạo đặc biệt cho phòng thí nghiệm (khoan lỗ giữa, mài cạnh kín khí) thuộc nhóm 70.17",
+        "dich": "bieu:7017",
+        "canCu": [
+          {
+            "idCau": "nhom:7015:ct:17#1",
+            "trich": "(c) Kính đồng hề thời gian hoặc đồng hề cá nhân đặc biệt được chế tạo cho việc sử dụng trong phòng thí nghiệm (được khoan lỗ ở giữa, được mài trên các cạnh để đảm bảo sự kín khí,...) ",
+            "vanTay": "f34c80b8d9cc4b0d94db9eb929531ed00ddac2c2515ced174754a7109dcd088c"
+          },
+          {
+            "idCau": "nhom:7015:ct:17#2",
+            "trich": "(nhóm 70.17).",
+            "vanTay": "4ca16941f760aff9d7d63cbeae316b4b44f6808ebea37f11ce325311d547e973"
+          }
+        ]
+      },
+      {
+        "moTa": "Kính đeo mắt hiệu chỉnh, không hiệu chỉnh hoặc kính áp tròng ĐÃ được gia công về mặt quang học (nhóm 90.01 / Chương 90)",
+        "dich": "bieu:9001",
+        "canCu": [
+          {
+            "idCau": "nhom:7015:ct:5#2",
+            "trich": "Tuy nhiên, nếu chúng được gia công về mặt quang học thì chúng sẽ bị loại trừ (nhóm 90.01)",
+            "vanTay": "6cb9f5ffd722573f0e7a5a95e9974afbcf6397fb69cb60e2de5a779efea89927"
+          },
+          {
+            "idCau": "nhom:7015:ct:18#1",
+            "trich": "(d) Kính đeo mắt để hiểu chỉnh hoặc kính áp tròng, đã được gia công về mặt quang học (Chương 90).",
+            "vanTay": "83e7dfc1d59336ca3371f9b6dc1f7120d39bdb99b0310684954fdf57a8836166"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:7006",
+        "tenNhom": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+        "phanRanh": "Kính phẳng bảo vệ mặt đồng hồ/khung ảnh thuộc 70.05/70.06/70.07 (nhom:7015:ct:15#1); kính đã uốn cong/lồi/lõm hoặc mài hốc cho kim đồng hồ thuộc 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          },
+          {
+            "idCau": "nhom:7015:ct:10#1",
+            "trich": "(4) Một lỗ được mài trên một bề mặt của một miếng kính phẳng hình tròn hoặc hình chữ nhật (kể cả hình vuông) để tạo một khoảng rỗng cho kim đồng hồ báo thức hay đồng hồ cá nhân.",
+            "vanTay": "1ccd4f03170699a2082e6b1ba70e53600661e549333d3e56f44829b1fd9ad7da"
+          },
+          {
+            "idCau": "nhom:7015:ct:15#1",
+            "trich": "(a) Kính phẳng dùng cho các công dụng tương tự (đặc biệt các nhóm 70.05, 70.06 và 70.07).",
+            "vanTay": "86850fdb5bf96168c99f6e070be9bdb13343caf49e118242b99fc1d16aea9a35"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9001",
+        "tenNhom": "Sợi quang và bó sợi quang; cáp sợi quang trừ các loại thuộc nhóm 85.44; vật liệu phân cực dạng tấm và lá; thấu kính (kể cả thấu kính áp tròng), lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, chưa lắp ráp, trừ loại bằng thủy tinh chưa gia công về mặt quang học",
+        "phanRanh": "Phôi kính đeo mắt đúc/ép chưa mài bóng gia công quang học thuộc 7015.10 (hoặc kính râm chưa gia công quang học thuộc 7015.90); thấu kính đã gia công bề mặt quang học thuộc 90.01 (nhom:7015:ct:5#2, #18#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:9001#1",
+            "trich": "Sợi quang và bó sợi quang; cáp sợi quang trừ các loại thuộc nhóm 85.44; vật liệu phân cực dạng tấm và lá; thấu kính (kể cả thấu kính áp tròng), lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, chưa lắp ráp, trừ loại bằng thủy tinh chưa gia công về mặt quang học",
+            "vanTay": "fd8967b936a86b56806579026279b4dcfbdc66d6c307a1e7a3aa9cafaf2ed0fa"
+          },
+          {
+            "idCau": "nhom:7015:ct:5#2",
+            "trich": "Tuy nhiên, nếu chúng được gia công về mặt quang học thì chúng sẽ bị loại trừ (nhóm 90.01)",
+            "vanTay": "6cb9f5ffd722573f0e7a5a95e9974afbcf6397fb69cb60e2de5a779efea89927"
+          },
+          {
+            "idCau": "nhom:7015:ct:18#1",
+            "trich": "(d) Kính đeo mắt để hiểu chỉnh hoặc kính áp tròng, đã được gia công về mặt quang học (Chương 90).",
+            "vanTay": "83e7dfc1d59336ca3371f9b6dc1f7120d39bdb99b0310684954fdf57a8836166"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7015",
+        "truc": "Kính hiệu chỉnh dùng cho kính đeo mắt (7015.10) hay loại khác (7015.90: .10 kính đồng hồ; .90 kính râm/bảo hộ không hiệu chỉnh, kính dụng cụ đo, quả cầu rỗng và mảnh)",
+        "cacNhanh": [
+          "7015.10 — Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+          "7015.90 — Loại khác (.10 kính đồng hồ thời gian/cá nhân; .90 loại khác)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:701510#1",
+            "trich": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+            "vanTay": "f85b4516d401b2f42952cf2f5ac1647c5d5d80051fabf269d67c4a3afb25f6f9"
+          },
+          {
+            "idCau": "bieu:701590#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          },
+          {
+            "idCau": "bieu:70159010#1",
+            "trich": "- - Kính đồng hồ thời gian hoặc đồng hồ cá nhân",
+            "vanTay": "c2089db6f7753ff297d80ddc9805d99c841d374630b9c5d02d79711db2d06ee5"
+          },
+          {
+            "idCau": "bieu:70159090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7015:8201",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhDongHoKinhDeo7015",
+      "tap": [
+        "kính đồng hồ thời gian/cá nhân và kính bảo vệ tương tự, kính đeo mắt hiệu chỉnh hoặc không hiệu chỉnh (uốn cong, lồi, lõm, chưa gia công quang học); quả cầu thủy tinh rỗng và mảnh để sản xuất chúng"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7015:ct:2#1",
+        "nhom:7015:ct:4#1",
+        "nhom:7015:ct:11#1",
+        "nhom:7015:ct:12#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7015:ct:2#1": "d31341276ecd5748e488ebf776644dfadc9bc69745418de87ad52e9bd6c45f82",
+        "nhom:7015:ct:4#1": "653ec8b239afbd6d1bf8f217ec10055fc6e5689009add9d9776c2c8e66065971",
+        "nhom:7015:ct:11#1": "0338514a1d4cc424362b31889c1493487785d43d935194b990280fd8f10cc225",
+        "nhom:7015:ct:12#1": "0042e31731eb4161ec56809963964e3a58515b1561059ac519025d1fc22b2b24"
+      },
+      "cauHoi": "Sản phẩm bằng thủy tinh có phải là kính đồng hồ/bảo vệ mặt số, phôi kính mắt hiệu chỉnh, kính mắt không hiệu chỉnh (dạng uốn cong/lồi/lõm chưa gia công quang học) hoặc quả cầu rỗng/mảnh sản xuất chúng không?",
+      "nguon": "bieu:7015#1",
+      "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+      "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+    },
+    {
+      "id": "hs:bieu:7015:8202",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7015",
+      "tap": [
+        "kính phẳng (70.05–70.07), bộ phận quang học 70.14, kính đồng hồ chuyên dùng phòng thí nghiệm (70.17) và tròng kính đã gia công quang học (90.01)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7015:ct:15#1",
+        "nhom:7015:ct:16#1",
+        "nhom:7015:ct:17#1",
+        "nhom:7015:ct:18#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7015:ct:15#1": "86850fdb5bf96168c99f6e070be9bdb13343caf49e118242b99fc1d16aea9a35",
+        "nhom:7015:ct:16#1": "8cae10d7603b262aa6be32f5d9c688c3c565d170e8891b54051a22c310738785",
+        "nhom:7015:ct:17#1": "f34c80b8d9cc4b0d94db9eb929531ed00ddac2c2515ced174754a7109dcd088c",
+        "nhom:7015:ct:18#1": "83e7dfc1d59336ca3371f9b6dc1f7120d39bdb99b0310684954fdf57a8836166"
+      },
+      "cauHoi": "Sản phẩm có phải là kính phẳng (70.05–70.07), bộ phận quang học (70.14), kính đồng hồ phòng thí nghiệm (70.17) hoặc tròng kính đã gia công quang học (90.01) không?",
+      "nguon": "nhom:7015:ct:18#1",
+      "trich": "(d) Kính đeo mắt để hiểu chỉnh hoặc kính áp tròng, đã được gia công về mặt quang học (Chương 90).",
+      "vanTay": "83e7dfc1d59336ca3371f9b6dc1f7120d39bdb99b0310684954fdf57a8836166"
+    },
+    {
+      "id": "hs:bieu:7015:8203",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7015:8204",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7015:8205",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7015:8206",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7015:8207",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7015:8208",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7015:8209",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7015:8210",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7015:8211",
+      "nut": "bieu:7015",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7015",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:701510:8101",
+      "nut": "bieu:701510",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinh7015",
+      "tap": [
+        "các loại kính hiệu chỉnh (phôi thấu kính đúc/ép chưa gia công quang học) dùng cho kính đeo mắt"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7015:ct:12#1",
+        "nhom:7015:ct:13#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7015:ct:12#1": "0042e31731eb4161ec56809963964e3a58515b1561059ac519025d1fc22b2b24",
+        "nhom:7015:ct:13#1": "58b1a5f9a971caedae9da1eb1d649f24ebc2a31b8c3ed16b7000c65fbfa5d318"
+      },
+      "cauHoi": "Sản phẩm thuộc 70.15 có phải là phôi kính hiệu chỉnh chưa gia công quang học dùng cho kính đeo mắt không?",
+      "nguon": "bieu:701510#1",
+      "trich": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+      "vanTay": "f85b4516d401b2f42952cf2f5ac1647c5d5d80051fabf269d67c4a3afb25f6f9"
+    },
+    {
+      "id": "hs:bieu:70151000:8101",
+      "nut": "bieu:70151000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinh7015",
+      "tap": [
+        "các loại kính hiệu chỉnh dùng cho kính đeo mắt"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7015:ct:12#1",
+      "moNguonVanTay": "0042e31731eb4161ec56809963964e3a58515b1561059ac519025d1fc22b2b24",
+      "cauHoi": "Sản phẩm thuộc 70.15 có phải là kính hiệu chỉnh chưa gia công quang học dùng cho kính đeo mắt không?",
+      "nguon": "bieu:70151000#1",
+      "trich": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+      "vanTay": "f85b4516d401b2f42952cf2f5ac1647c5d5d80051fabf269d67c4a3afb25f6f9"
+    },
+    {
+      "id": "hs:bieu:70159010:8101",
+      "nut": "bieu:70159010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhKhac701590",
+      "tap": [
+        "kính đồng hồ thời gian hoặc đồng hồ cá nhân"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7015:ct:2#1",
+        "nhom:7015:ct:10#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7015:ct:2#1": "d31341276ecd5748e488ebf776644dfadc9bc69745418de87ad52e9bd6c45f82",
+        "nhom:7015:ct:10#1": "1ccd4f03170699a2082e6b1ba70e53600661e549333d3e56f44829b1fd9ad7da"
+      },
+      "cauHoi": "Sản phẩm thuộc 7015.90 có phải là kính đồng hồ thời gian hoặc đồng hồ cá nhân không?",
+      "nguon": "bieu:70159010#1",
+      "trich": "- - Kính đồng hồ thời gian hoặc đồng hồ cá nhân",
+      "vanTay": "c2089db6f7753ff297d80ddc9805d99c841d374630b9c5d02d79711db2d06ee5"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:701510",
+      "maSo": "7015.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phôi kính hiệu chỉnh chưa gia công quang học dùng cho kính đeo mắt.",
+      "dieuKienIds": [
+        "hs:bieu:701510:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:701510#1",
+          "trich": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+          "vanTay": "f85b4516d401b2f42952cf2f5ac1647c5d5d80051fabf269d67c4a3afb25f6f9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:701590",
+      "maSo": "7015.90",
+      "cap": "PHAN_NHOM",
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7015.10: kính đồng hồ, kính bảo vệ dụng cụ đo, kính đeo mắt không hiệu chỉnh (kính râm/bảo hộ), quả cầu rỗng và mảnh.",
+      "cauHoi": "Sản phẩm thuộc 70.15 có không phải phôi kính hiệu chỉnh dùng cho kính đeo mắt (7015.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:7015:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701510"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:701590#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70151000",
+      "maSo": "7015.10.00",
+      "cap": "DONG",
+      "ten": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7015.10.",
+      "dieuKienIds": [
+        "hs:bieu:70151000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70151000#1",
+          "trich": "- Các loại kính hiệu chỉnh dùng cho kính đeo mắt",
+          "vanTay": "f85b4516d401b2f42952cf2f5ac1647c5d5d80051fabf269d67c4a3afb25f6f9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70159010",
+      "maSo": "7015.90.10",
+      "cap": "DONG",
+      "ten": "- - Kính đồng hồ thời gian hoặc đồng hồ cá nhân",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính đồng hồ thời gian hoặc đồng hồ cá nhân.",
+      "dieuKienIds": [
+        "hs:bieu:70159010:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:701510"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70159010#1",
+          "trich": "- - Kính đồng hồ thời gian hoặc đồng hồ cá nhân",
+          "vanTay": "c2089db6f7753ff297d80ddc9805d99c841d374630b9c5d02d79711db2d06ee5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70159090",
+      "maSo": "7015.90.90",
+      "cap": "DONG",
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7015.90.10: kính đeo mắt không hiệu chỉnh (kính râm, bảo hộ), kính bảo vệ khung ảnh/ẩm kế/khí áp kế, quả cầu rỗng và mảnh.",
+      "cauHoi": "Sản phẩm thuộc 7015.90 có không phải kính đồng hồ thời gian/cá nhân (7015.90.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:7015:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701510",
+        "bieu:70159010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70159090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

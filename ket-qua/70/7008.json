@@ -1,0 +1,378 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7008",
+    "nut": "bieu:7008",
+    "chuong": "70",
+    "ten": "Kính hộp nhiều lớp",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "67a9d768388f2f2508451096d2f5e7baafd0c55d8cb527de53e567facbeb14a7",
+    "canCu": [
+      {
+        "idCau": "bieu:7008#1",
+        "trich": "Kính hộp nhiều lớp",
+        "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Kính hộp nhiều lớp cách âm, cách nhiệt, giảm ngưng tụ: gồm hai hay nhiều tấm kính được tách bởi lớp khí khô hoặc khí trơ và hàn kín hoàn toàn xung quanh cạnh (bằng kim loại, plastic hoặc khớp nối khác), HOẶC gồm hai tấm kính có lớp sợi thủy tinh xen giữa.",
+        "canCu": [
+          {
+            "idCau": "bieu:7008#1",
+            "trich": "Kính hộp nhiều lớp",
+            "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+          },
+          {
+            "idCau": "nhom:7008:ct:1#1",
+            "trich": "Nhóm này bao gồm kính hộp nhiều lớp, dạng thông thường nhất của chúng bao gồm hai hay nhiều panen bằng thủy tinh (tấm, bản, mảng hay thậm chí những dạng như dạng được rèn hay dạng kính nhà thờ lớn) được chia tách bởi một lớp khí khô hoặc khí trơ, đôi khi ở bên trong được phân chia thành các ngăn. ",
+            "vanTay": "f9e4ec137584551527b0627dc17a733eeda94e31c7bfab09da4b82ad210bc72b"
+          },
+          {
+            "idCau": "nhom:7008:ct:1#2",
+            "trich": "Những tấm này được hàn kín xung quanh các cạnh bằng kim loại, plastic hay bằng các khớp nối khác, mà tạo thành một bộ phận hoàn toàn kín khí.",
+            "vanTay": "145dfe6942cfede81e88a2b968bc6c309b7037bf1a1e149174271db91a5a39b7"
+          },
+          {
+            "idCau": "nhom:7008:ct:2#1",
+            "trich": "Dạng khác của kính hộp nhiều lớp bao gồm một có hai tấm kính với một lớp xen giữa bằng sợi thủy tinh.",
+            "vanTay": "dbca15089921fdefe218c3226c04f84e15c83c56a57f2ad7fa50a20bc29d98d0"
+          },
+          {
+            "idCau": "nhom:7008:ct:3#1",
+            "trich": "Những loại kính này, được sử dụng để lắp kính cửa sổ, mái nhà,... sẽ tạo một độ cách nhiệt, cách âm và làm giảm sự ngưng tụ.",
+            "vanTay": "91521214aaf75ac390a4349bf0926dde419e2e57e0654cf6aafbb598c53391c7"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7008",
+        "truc": "Không tách phân nhóm — toàn bộ nhóm đi vào 7008.00 / 7008.00.00",
+        "cacNhanh": [
+          "7008.00 — Kính hộp nhiều lớp"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:700800#1",
+            "trich": "Kính hộp nhiều lớp",
+            "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7008:8201",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhHop7008",
+      "tap": [
+        "kính hộp nhiều lớp gồm hai hay nhiều tấm kính tách bởi lớp khí khô/khí trơ hàn kín cạnh, hoặc có lớp sợi thủy tinh xen giữa"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7008:ct:1#1",
+        "nhom:7008:ct:1#2",
+        "nhom:7008:ct:2#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7008:ct:1#1": "f9e4ec137584551527b0627dc17a733eeda94e31c7bfab09da4b82ad210bc72b",
+        "nhom:7008:ct:1#2": "145dfe6942cfede81e88a2b968bc6c309b7037bf1a1e149174271db91a5a39b7",
+        "nhom:7008:ct:2#1": "dbca15089921fdefe218c3226c04f84e15c83c56a57f2ad7fa50a20bc29d98d0"
+      },
+      "cauHoi": "Sản phẩm có phải là kính hộp nhiều lớp (2 hay nhiều tấm kính ngăn cách bởi khoang khí khô/khí trơ hàn kín cạnh, hoặc lớp sợi thủy tinh xen giữa để cách âm/cách nhiệt) không?",
+      "nguon": "bieu:7008#1",
+      "trich": "Kính hộp nhiều lớp",
+      "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+    },
+    {
+      "id": "hs:bieu:7008:8202",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7008:8203",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7008:8204",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7008:8205",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7008:8206",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7008:8207",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7008:8208",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7008:8209",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7008:8210",
+      "nut": "bieu:7008",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7008",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:700800:8101",
+      "nut": "bieu:700800",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhHop7008",
+      "tap": [
+        "kính hộp nhiều lớp"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7008:ct:1#1",
+        "nhom:7008:ct:2#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7008:ct:1#1": "f9e4ec137584551527b0627dc17a733eeda94e31c7bfab09da4b82ad210bc72b",
+        "nhom:7008:ct:2#1": "dbca15089921fdefe218c3226c04f84e15c83c56a57f2ad7fa50a20bc29d98d0"
+      },
+      "cauHoi": "Sản phẩm có thuộc phân nhóm duy nhất 7008.00 (kính hộp nhiều lớp) không?",
+      "nguon": "bieu:700800#1",
+      "trich": "Kính hộp nhiều lớp",
+      "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+    },
+    {
+      "id": "hs:bieu:70080000:8101",
+      "nut": "bieu:70080000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhHop7008",
+      "tap": [
+        "kính hộp nhiều lớp"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7008:ct:1#1",
+        "nhom:7008:ct:2#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7008:ct:1#1": "f9e4ec137584551527b0627dc17a733eeda94e31c7bfab09da4b82ad210bc72b",
+        "nhom:7008:ct:2#1": "dbca15089921fdefe218c3226c04f84e15c83c56a57f2ad7fa50a20bc29d98d0"
+      },
+      "cauHoi": "Sản phẩm có thuộc dòng 7008.00.00 (kính hộp nhiều lớp) không?",
+      "nguon": "bieu:70080000#1",
+      "trich": "Kính hộp nhiều lớp",
+      "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:700800",
+      "maSo": "7008.00",
+      "cap": "PHAN_NHOM",
+      "ten": "Kính hộp nhiều lớp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm duy nhất của nhóm 70.08.",
+      "dieuKienIds": [
+        "hs:bieu:700800:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700800#1",
+          "trich": "Kính hộp nhiều lớp",
+          "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70080000",
+      "maSo": "7008.00.00",
+      "cap": "DONG",
+      "ten": "Kính hộp nhiều lớp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của nhóm 70.08.",
+      "dieuKienIds": [
+        "hs:bieu:70080000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70080000#1",
+          "trich": "Kính hộp nhiều lớp",
+          "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

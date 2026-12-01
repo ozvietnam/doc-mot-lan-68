@@ -1,0 +1,1101 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7005",
+    "nut": "bieu:7005",
+    "chuong": "70",
+    "ten": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "03751f1a7cbb305704aa8b6d98fb6b6326b0b65fffb409d351911b9825214ae6",
+    "canCu": [
+      {
+        "idCau": "bieu:7005#1",
+        "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+        "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+      },
+      {
+        "idCau": "chuong:70:cg:2:a#1",
+        "trich": "(a) Thủy tinh không được coi là \"đã gia công\" bởi bất cứ một quá trình nào trước khi tôi luyện;",
+        "vanTay": "e9a60efbe226fed3461b169858fa09a219a3fb525028ae3793d069b1feadc2dd"
+      },
+      {
+        "idCau": "chuong:70:cg:2:b#1",
+        "trich": "(b) Việc cắt thành hình không ảnh hưởng đến phân loại thủy tinh dạng tấm;",
+        "vanTay": "c490f2d14c5bce98516c5b66a0cb39d2d0b92a5c6b9a98049ac73b3ae6e838be"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Kính nổi (float glass — tạo phẳng trên bể kim loại nóng chảy, không cần mài/đánh bóng) và kính thuộc 70.03/70.04 đã được mài hoặc đánh bóng bề mặt, ở dạng tấm (đã hoặc chưa cắt hình, đã hoặc chưa phủ màu toàn bộ, mờ, sáng hoặc tráng lớp hấp thụ/phản chiếu/không phản chiếu), nhưng chưa gia công cách khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          },
+          {
+            "idCau": "nhom:7005:ct:1#1",
+            "trich": "Nhóm này bao gồm kính nổi ở dạng tấm. ",
+            "vanTay": "15058803910539ff2070e3fd9f49c6a54701a82388e5361d301a72aa971badce"
+          },
+          {
+            "idCau": "nhom:7005:ct:1#7",
+            "trich": "Kính này không được mài hay mài bóng bề mặt: nó hoàn toàn phẳng sau quá trình sản xuất.",
+            "vanTay": "142680001bb2c811c7b7528b50afec9242dca59029e8b7bafcb5dba49ea780cf"
+          },
+          {
+            "idCau": "nhom:7005:ct:2#1",
+            "trich": "Nhóm này cũng bao gồm các loại thủy tinh thuộc các nhóm 70.03 và 70.04 đã được mài hoặc mài bóng bề mặt (hai quá trình này thường được kết hợp).",
+            "vanTay": "9ca5022d3804d76abcac15a7f37b4f40ee2fc8ab8e0db533ecede5c60d3ad588"
+          },
+          {
+            "idCau": "nhom:7005:ct:4#1",
+            "trich": "Kính thuộc nhóm này có thể được phủ màu hoặc làm mờ toàn bộ, hoặc được tráng phản chiếu với kính có màu khác trong khi gia công hoặc có thể được tráng một lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu.",
+            "vanTay": "8c819e3aa0962537620eb2f4b50133b605036bc8b07cdfe45ccce86cdee0582a"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Kính dạng tấm đã trải qua gia công ngoài nội dung nhóm và Chú giải 2(b), kể cả kính lồi hoặc lõm (70.06, 70.07, 70.09...)",
+        "dich": "bieu:7006",
+        "canCu": [
+          {
+            "idCau": "nhom:7005:ct:6#1",
+            "trich": "Kính ở dạng tấm đã trải qua quá trình gia công không được đề cập trong nội dung nhóm hoặc trong Chú giải 2 (b) của chương này, kể cả kính lồi hoặc lõm, sẽ bị loại trừ (các nhóm 70.06, 70.07, 70.09,...).",
+            "vanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:7003",
+        "tenNhom": "Thủy tinh đúc và thủy tinh cán, ở dạng tấm hoặc dạng hình, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+        "phanRanh": "Thủy tinh đúc/cán chưa mài đánh bóng bề mặt thuộc 70.03; đã mài hoặc đánh bóng bề mặt thuộc 70.05 (nhom:7005:ct:2#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:7003#1",
+            "trich": "Thủy tinh đúc và thủy tinh cán, ở dạng tấm hoặc dạng hình, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "24313219423ab3328ae9c5201514d7767c3030c9351442533985e9241f246d66"
+          },
+          {
+            "idCau": "nhom:7005:ct:2#1",
+            "trich": "Nhóm này cũng bao gồm các loại thủy tinh thuộc các nhóm 70.03 và 70.04 đã được mài hoặc mài bóng bề mặt (hai quá trình này thường được kết hợp).",
+            "vanTay": "9ca5022d3804d76abcac15a7f37b4f40ee2fc8ab8e0db533ecede5c60d3ad588"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7004",
+        "tenNhom": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+        "phanRanh": "Kính kéo/thổi chưa mài đánh bóng bề mặt thuộc 70.04; đã mài/đánh bóng bề mặt hoặc là kính nổi thuộc 70.05 (nhom:7005:ct:1#1, #2#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7005:ct:1#1",
+            "trich": "Nhóm này bao gồm kính nổi ở dạng tấm. ",
+            "vanTay": "15058803910539ff2070e3fd9f49c6a54701a82388e5361d301a72aa971badce"
+          },
+          {
+            "idCau": "nhom:7005:ct:2#1",
+            "trich": "Nhóm này cũng bao gồm các loại thủy tinh thuộc các nhóm 70.03 và 70.04 đã được mài hoặc mài bóng bề mặt (hai quá trình này thường được kết hợp).",
+            "vanTay": "9ca5022d3804d76abcac15a7f37b4f40ee2fc8ab8e0db533ecede5c60d3ad588"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7007",
+        "tenNhom": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+        "phanRanh": "Kính nổi/mài đánh bóng chưa tôi nhiệt hay dán lớp làm kính an toàn thuộc 70.05; đã tôi an toàn hoặc dán nhiều lớp thuộc 70.07 (nhom:7005:ct:5#1, #6#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "nhom:7005:ct:5#1",
+            "trich": "Kính thuộc nhóm này thường được sử dụng làm cửa sổ và cửa ra vào, ô tô, tàu thủy, máy bay,... để sản xuất gương, mặt bàn và bàn làm việc, các kệ, giá, các hộp trưng bày,... và trong việc sản xuất kính an toàn thuộc nhóm 70.07.",
+            "vanTay": "5bd7398b19b15c66ac8303257d79ec243ab3f95313305bb1eefb926370fd798e"
+          },
+          {
+            "idCau": "nhom:7005:ct:6#1",
+            "trich": "Kính ở dạng tấm đã trải qua quá trình gia công không được đề cập trong nội dung nhóm hoặc trong Chú giải 2 (b) của chương này, kể cả kính lồi hoặc lõm, sẽ bị loại trừ (các nhóm 70.06, 70.07, 70.09,...).",
+            "vanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7005",
+        "truc": "Có cốt lưới hay không; và có tráng lớp hấp thụ/phản chiếu/không phản chiếu không",
+        "cacNhanh": [
+          "7005.10 — Kính không cốt lưới, có tráng lớp hấp thụ/phản chiếu/không phản chiếu",
+          "7005.2 — Kính không cốt lưới khác (7005.21 phủ màu/mờ/sáng/chỉ mài bề mặt; 7005.29 loại khác)",
+          "7005.30 — Kính có cốt lưới"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:700510#1",
+            "trich": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+            "vanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7"
+          },
+          {
+            "idCau": "bieu:70052#1",
+            "trich": "- Kính không có cốt lưới khác:",
+            "vanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52"
+          },
+          {
+            "idCau": "bieu:700530#1",
+            "trich": "- Kính có cốt lưới:",
+            "vanTay": "53588350c9647d2692a1efdddc823a53d607b360e74757f29d9c6d33f1b97b32"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7005:8201",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKinhNoiMai7005",
+      "tap": [
+        "kính nổi (float glass) và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ/phản chiếu/không phản chiếu, nhưng chưa gia công cách khác"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": [
+        "chuong:70:cg:2:a#1",
+        "chuong:70:cg:2:b#1",
+        "nhom:7005:ct:1#1",
+        "nhom:7005:ct:2#1"
+      ],
+      "moNguonVanTay": {
+        "chuong:70:cg:2:a#1": "e9a60efbe226fed3461b169858fa09a219a3fb525028ae3793d069b1feadc2dd",
+        "chuong:70:cg:2:b#1": "c490f2d14c5bce98516c5b66a0cb39d2d0b92a5c6b9a98049ac73b3ae6e838be",
+        "nhom:7005:ct:1#1": "15058803910539ff2070e3fd9f49c6a54701a82388e5361d301a72aa971badce",
+        "nhom:7005:ct:2#1": "9ca5022d3804d76abcac15a7f37b4f40ee2fc8ab8e0db533ecede5c60d3ad588"
+      },
+      "cauHoi": "Sản phẩm có phải là kính nổi hoặc kính đã mài/đánh bóng bề mặt ở dạng tấm (chưa uốn cong, chưa mài cạnh, chưa khoan/khắc, chưa tôi an toàn hay dán lớp) không?",
+      "nguon": "bieu:7005#1",
+      "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+      "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+    },
+    {
+      "id": "hs:bieu:7005:8202",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7005",
+      "tap": [
+        "kính dạng tấm đã trải qua quá trình gia công ngoài 70.05 và Chú giải 2(b), kể cả kính lồi hoặc lõm (70.06, 70.07, 70.09...)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7005:ct:6#1",
+      "moNguonVanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d",
+      "cauHoi": "Kính dạng tấm có đã qua gia công thêm (như uốn cong, lồi/lõm, gia công cạnh, tôi an toàn, tráng gương...) thuộc 70.06, 70.07, 70.09 không?",
+      "nguon": "nhom:7005:ct:6#1",
+      "trich": "Kính ở dạng tấm đã trải qua quá trình gia công không được đề cập trong nội dung nhóm hoặc trong Chú giải 2 (b) của chương này, kể cả kính lồi hoặc lõm, sẽ bị loại trừ (các nhóm 70.06, 70.07, 70.09,...).",
+      "vanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d"
+    },
+    {
+      "id": "hs:bieu:7005:8203",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7005:8204",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7005:8205",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7005:8206",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7005:8207",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7005:8208",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7005:8209",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7005:8210",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7005:8211",
+      "nut": "bieu:7005",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7005",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:7005:8301",
+      "nut": "bieu:7005",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:700510",
+        "bieu:70052"
+      ],
+      "cach": "TRU",
+      "trich": "- Kính không có cốt lưới khác:",
+      "nguon": "bieu:70052#1",
+      "vanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52"
+    },
+    {
+      "id": "hs:bieu:700510:8101",
+      "nut": "bieu:700510",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "cotLuoi7005",
+      "tap": [
+        "không có cốt lưới"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:700510#1",
+      "moNguonVanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7",
+      "cauHoi": "Kính thuộc 70.05 có không có cốt lưới không?",
+      "nguon": "bieu:700510#1",
+      "trich": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+      "vanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7"
+    },
+    {
+      "id": "hs:bieu:700510:8102",
+      "nut": "bieu:700510",
+      "loai": "DIEU_KIEN",
+      "ve": 2,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "lopTrang7005",
+      "tap": [
+        "có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": [
+        "chuong:70:cg:2:c#1",
+        "chuong:70:cg:2:c#2"
+      ],
+      "moNguonVanTay": {
+        "chuong:70:cg:2:c#1": "f8bf9aca48094e2077d9c181b3ceabe59189e95c194f5a7c1feb187ce0c80989",
+        "chuong:70:cg:2:c#2": "267bd83aee5268713030ef8130a5d80d0aca5d3130dc48edc1806f2ccfe16caa"
+      },
+      "cauHoi": "Kính không cốt lưới thuộc 70.05 có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu (Chú giải 2(c) Chương 70) không?",
+      "nguon": "bieu:700510#1",
+      "trich": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+      "vanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7"
+    },
+    {
+      "id": "hs:bieu:70051010:8101",
+      "nut": "bieu:70051010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangHoc7005",
+      "tap": [
+        "kính quang học, chưa được gia công về mặt quang học"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Kính thuộc 7005.10 có phải là kính quang học chưa được gia công về mặt quang học không?",
+      "nguon": "bieu:70051010#1",
+      "trich": "- - Kính quang học, chưa được gia công về mặt quang học",
+      "vanTay": "f96426f30ce739507f55913380cb09e2b7548121412aee6770e05174743b2061"
+    },
+    {
+      "id": "hs:bieu:70052:8101",
+      "nut": "bieu:70052",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "cotLuoi7005",
+      "tap": [
+        "không có cốt lưới"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70052#1",
+      "moNguonVanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52",
+      "cauHoi": "Kính thuộc 70.05 có không có cốt lưới không?",
+      "nguon": "bieu:70052#1",
+      "trich": "- Kính không có cốt lưới khác:",
+      "vanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52"
+    },
+    {
+      "id": "hs:bieu:70052:8102",
+      "nut": "bieu:70052",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "lopTrang7005",
+      "tap": [
+        "có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu (7005.10)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70052#1",
+      "moNguonVanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52",
+      "cauHoi": "Kính không cốt lưới thuộc 70.05 có tráng lớp hấp thụ/phản chiếu/không phản chiếu (7005.10) không?",
+      "nguon": "bieu:70052#1",
+      "trich": "- Kính không có cốt lưới khác:",
+      "vanTay": "f78b3118b7b08d4d020ed2e4fdbe7639d70b3ec0922fa85b34a8f4794b58fd52"
+    },
+    {
+      "id": "hs:bieu:700521:8101",
+      "nut": "bieu:700521",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "mauMoMai70052",
+      "tap": [
+        "phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7005:ct:3#1",
+        "nhom:7005:ct:4#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7005:ct:3#1": "d20274dfc45c11fc4a3e94fac3386d8c9c0f1061800866cbbfe1070c240752b7",
+        "nhom:7005:ct:4#1": "8c819e3aa0962537620eb2f4b50133b605036bc8b07cdfe45ccce86cdee0582a"
+      },
+      "cauHoi": "Kính không cốt lưới thuộc 7005.2 có phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt (chưa đánh bóng) không?",
+      "nguon": "bieu:700521#1",
+      "trich": "- - Phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt:",
+      "vanTay": "ceefdcbc41c3b37f5d9d79e2c029592966adda2164daca14bf584ffed573ece3"
+    },
+    {
+      "id": "hs:bieu:700521:8301",
+      "nut": "bieu:700521",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70052110",
+        "bieu:70052120"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "nguon": "bieu:70052120#1",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:70052110:8101",
+      "nut": "bieu:70052110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangHoc7005",
+      "tap": [
+        "kính quang học, chưa được gia công về mặt quang học"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Kính thuộc 7005.21 có phải là kính quang học chưa được gia công về mặt quang học không?",
+      "nguon": "bieu:70052110#1",
+      "trich": "- - - Kính quang học, chưa được gia công về mặt quang học",
+      "vanTay": "6505c3db1e6745882809cc80a89972f0895a9c797299a4c75d5693a3abd90673"
+    },
+    {
+      "id": "hs:bieu:70052120:8101",
+      "nut": "bieu:70052120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangHoc7005",
+      "tap": [
+        "kính quang học chưa gia công quang học (7005.21.10)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70052120#1",
+      "moNguonVanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae",
+      "cauHoi": "Kính thuộc 7005.21 có phải là kính quang học chưa gia công quang học (7005.21.10) không?",
+      "nguon": "bieu:70052120#1",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:70052120:8102",
+      "nut": "bieu:70052120",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDangCat7005",
+      "tap": [
+        "hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:7005:1#1",
+      "moNguonVanTay": "2ae3a0bcb31eec3832317898f4be571d706882be6bf1e4f7f9105108a8b86310",
+      "cauHoi": "Kính thuộc 7005.21 (ngoài .10) có dạng hình vuông hoặc hình chữ nhật (đã hoặc chưa cắt một hoặc nhiều góc) không?",
+      "nguon": "bieu:70052120#1",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:700529:8301",
+      "nut": "bieu:700529",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70052910",
+        "bieu:70052920"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "nguon": "bieu:70052920#1",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:70052910:8101",
+      "nut": "bieu:70052910",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangHoc7005",
+      "tap": [
+        "kính quang học, chưa được gia công về mặt quang học"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Kính thuộc 7005.29 có phải là kính quang học chưa được gia công về mặt quang học không?",
+      "nguon": "bieu:70052910#1",
+      "trich": "- - - Kính quang học, chưa được gia công về mặt quang học",
+      "vanTay": "6505c3db1e6745882809cc80a89972f0895a9c797299a4c75d5693a3abd90673"
+    },
+    {
+      "id": "hs:bieu:70052920:8101",
+      "nut": "bieu:70052920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangHoc7005",
+      "tap": [
+        "kính quang học chưa gia công quang học (7005.29.10)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70052920#1",
+      "moNguonVanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae",
+      "cauHoi": "Kính thuộc 7005.29 có phải là kính quang học chưa gia công quang học (7005.29.10) không?",
+      "nguon": "bieu:70052920#1",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:70052920:8102",
+      "nut": "bieu:70052920",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDangCat7005",
+      "tap": [
+        "hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:7005:1#1",
+      "moNguonVanTay": "2ae3a0bcb31eec3832317898f4be571d706882be6bf1e4f7f9105108a8b86310",
+      "cauHoi": "Kính thuộc 7005.29 (ngoài .10) có dạng hình vuông hoặc hình chữ nhật (đã hoặc chưa cắt một hoặc nhiều góc) không?",
+      "nguon": "bieu:70052920#1",
+      "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+    },
+    {
+      "id": "hs:bieu:700530:8101",
+      "nut": "bieu:700530",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "cotLuoi7005",
+      "tap": [
+        "có cốt lưới"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:700530#1",
+      "moNguonVanTay": "53588350c9647d2692a1efdddc823a53d607b360e74757f29d9c6d33f1b97b32",
+      "cauHoi": "Kính thuộc 70.05 có cốt lưới bên trong không?",
+      "nguon": "bieu:700530#1",
+      "trich": "- Kính có cốt lưới:",
+      "vanTay": "53588350c9647d2692a1efdddc823a53d607b360e74757f29d9c6d33f1b97b32"
+    },
+    {
+      "id": "hs:bieu:70053010:8101",
+      "nut": "bieu:70053010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDangCat7005",
+      "tap": [
+        "hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:7005:1#1",
+      "moNguonVanTay": "2ae3a0bcb31eec3832317898f4be571d706882be6bf1e4f7f9105108a8b86310",
+      "cauHoi": "Kính có cốt lưới thuộc 7005.30 có dạng hình vuông hoặc hình chữ nhật (đã hoặc chưa cắt một hoặc nhiều góc) không?",
+      "nguon": "bieu:70053010#1",
+      "trich": "- - Hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "vanTay": "cea076876f3001cb26fa76351263d0d3ccdffe76a13f7cebcc0a28abe827ec78"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:700510",
+      "maSo": "7005.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính không cốt lưới có tráng lớp hấp thụ, phản chiếu hoặc không phản chiếu.",
+      "dieuKienIds": [
+        "hs:bieu:700510:8101",
+        "hs:bieu:700510:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700510#1",
+          "trich": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+          "vanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700521",
+      "maSo": "7005.21",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính không cốt lưới khác (không tráng lớp 7005.10), phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt.",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:700521:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700521#1",
+          "trich": "- - Phủ màu toàn bộ, mờ, sáng hoặc chỉ mài bề mặt:",
+          "vanTay": "ceefdcbc41c3b37f5d9d79e2c029592966adda2164daca14bf584ffed573ece3"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700529",
+      "maSo": "7005.29",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7005.21: kính nổi/đánh bóng không cốt lưới trong suốt, không màu, không tráng lớp.",
+      "cauHoi": "Kính không cốt lưới không tráng lớp thuộc 7005.2 có không thuộc 7005.21 (tức kính trong không màu đã đánh bóng hoặc kính nổi thường) không?",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:700521"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700529#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700530",
+      "maSo": "7005.30",
+      "cap": "PHAN_NHOM",
+      "ten": "- Kính có cốt lưới:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính nổi/mài đánh bóng có cốt lưới.",
+      "dieuKienIds": [
+        "hs:bieu:700530:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700530#1",
+          "trich": "- Kính có cốt lưới:",
+          "vanTay": "53588350c9647d2692a1efdddc823a53d607b360e74757f29d9c6d33f1b97b32"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70051010",
+      "maSo": "7005.10.10",
+      "cap": "DONG",
+      "ten": "- - Kính quang học, chưa được gia công về mặt quang học",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính quang học chưa gia công quang học thuộc 7005.10.",
+      "dieuKienIds": [
+        "hs:bieu:700510:8101",
+        "hs:bieu:700510:8102",
+        "hs:bieu:70051010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70051010#1",
+          "trich": "- - Kính quang học, chưa được gia công về mặt quang học",
+          "vanTay": "f96426f30ce739507f55913380cb09e2b7548121412aee6770e05174743b2061"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70051090",
+      "maSo": "7005.10.90",
+      "cap": "DONG",
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7005.10.10.",
+      "cauHoi": "Kính thuộc 7005.10 có không phải kính quang học (7005.10.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:700510:8101",
+        "hs:bieu:700510:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:70051010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70051090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052110",
+      "maSo": "7005.21.10",
+      "cap": "DONG",
+      "ten": "- - - Kính quang học, chưa được gia công về mặt quang học",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính quang học chưa gia công quang học thuộc 7005.21.",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:700521:8101",
+        "hs:bieu:70052110:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052110#1",
+          "trich": "- - - Kính quang học, chưa được gia công về mặt quang học",
+          "vanTay": "6505c3db1e6745882809cc80a89972f0895a9c797299a4c75d5693a3abd90673"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052120",
+      "maSo": "7005.21.20",
+      "cap": "DONG",
+      "ten": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính khác (trừ .10) hình vuông/chữ nhật thuộc 7005.21.",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:700521:8101",
+        "hs:bieu:70052120:8101",
+        "hs:bieu:70052120:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:70052110"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052120#1",
+          "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+          "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052190",
+      "maSo": "7005.21.90",
+      "cap": "DONG",
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7005.21.10 và 7005.21.20.",
+      "cauHoi": "Kính thuộc 7005.21 có nằm ngoài .10 và .20 không?",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:700521:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:70052110",
+        "bieu:70052120"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052910",
+      "maSo": "7005.29.10",
+      "cap": "DONG",
+      "ten": "- - - Kính quang học, chưa được gia công về mặt quang học",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính quang học chưa gia công quang học thuộc 7005.29.",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:70052910:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:700521"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052910#1",
+          "trich": "- - - Kính quang học, chưa được gia công về mặt quang học",
+          "vanTay": "6505c3db1e6745882809cc80a89972f0895a9c797299a4c75d5693a3abd90673"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052920",
+      "maSo": "7005.29.20",
+      "cap": "DONG",
+      "ten": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính khác (trừ .10) hình vuông/chữ nhật thuộc 7005.29.",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102",
+        "hs:bieu:70052920:8101",
+        "hs:bieu:70052920:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:700521",
+        "bieu:70052910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052920#1",
+          "trich": "- - - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+          "vanTay": "bd9288b57c109cfe60d768205471de6e41fe796cc42eeb2c5a50d16820c2a7ae"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70052990",
+      "maSo": "7005.29.90",
+      "cap": "DONG",
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7005.29.10 và 7005.29.20.",
+      "cauHoi": "Kính thuộc 7005.29 có nằm ngoài .10 và .20 không?",
+      "dieuKienIds": [
+        "hs:bieu:70052:8101",
+        "hs:bieu:70052:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:700510",
+        "bieu:700521",
+        "bieu:70052910",
+        "bieu:70052920"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70052990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70053010",
+      "maSo": "7005.30.10",
+      "cap": "DONG",
+      "ten": "- - Hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Kính có cốt lưới hình vuông/chữ nhật thuộc 7005.30.",
+      "dieuKienIds": [
+        "hs:bieu:700530:8101",
+        "hs:bieu:70053010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70053010#1",
+          "trich": "- - Hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
+          "vanTay": "cea076876f3001cb26fa76351263d0d3ccdffe76a13f7cebcc0a28abe827ec78"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70053090",
+      "maSo": "7005.30.90",
+      "cap": "DONG",
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7005.30.10.",
+      "cauHoi": "Kính có cốt lưới thuộc 7005.30 có không phải hình vuông/chữ nhật (7005.30.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:700530:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:70053010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70053090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:7005:1",
+      "nut": "bieu:700510",
+      "cauHoi": "Kính nổi Low-E (phủ oxit kim loại cực mỏng phát xạ thấp, vừa giảm bức xạ hồng ngoại vừa trong suốt) hay kính phủ phản quang có tính phản chiếu cao phân ranh giữa 7005.10 (tráng lớp hấp thụ/phản chiếu/không phản chiếu theo Chú giải 2(c)) và 70.09 (gương) như thế nào?",
+      "cachHieu": [
+        "Cách hiểu 1: Nếu lớp phủ cực mỏng tăng tính phản chiếu hoặc hấp thụ hồng ngoại nhưng kính vẫn giữ độ trong suốt hoặc mờ nhìn xuyên qua được thì thuộc 7005.10 theo Chú giải 2(c) Chương 70.",
+        "Cách hiểu 2: Nếu phủ lớp bạc/nhôm phản chiếu mờ đục một mặt dùng để soi hình ảnh thì thuộc nhóm 70.09 (gương)."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:70:cg:2:c#1",
+          "trich": "(c) Khái niệm \"lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu\" có nghĩa là lớp phủ cực mỏng bằng kim loại hoặc bằng hợp chất hoá học (ví dụ oxit kim loại) mà lớp đó có tác dụng hấp thụ, ví dụ, hấp thụ tia hồng ngoại hoặc để tăng tính phản chiếu của kính trong khi vẫn giữ được độ trong suốt hoặc mờ; ",
+          "vanTay": "f8bf9aca48094e2077d9c181b3ceabe59189e95c194f5a7c1feb187ce0c80989"
+        },
+        {
+          "idCau": "bieu:700510#1",
+          "trich": "- Kính không có cốt lưới, có tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu:",
+          "vanTay": "c709c0623d8de528f63c213e77b3d8e9a4f3b933920c9ce73439b8e3bd0812d7"
+        }
+      ]
+    }
+  ]
+}

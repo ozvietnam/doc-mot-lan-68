@@ -1,0 +1,556 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7016",
+    "nut": "bieu:7016",
+    "chuong": "70",
+    "ten": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "ced0c6a7d37868e3f1db875a8d4bc01a4d161ec19be22c336571fb9a24861acd",
+    "canCu": [
+      {
+        "idCau": "bieu:7016#1",
+        "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+        "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Bốn nhóm sản phẩm bằng thủy tinh: (1) khối lát, tấm, gạch kính đặc/rỗng, tấm vuông, tấm lát, đồ trang trí kiến trúc bằng thủy tinh ép/đúc (có hoặc không cốt lưới) dùng trong xây dựng; (2) khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác (có hoặc không có lớp lót nền) dùng để khảm hoặc trang trí tương tự; (3) đèn phủ chì (cửa sổ kính màu ghép khung chì/đồng cho nhà thờ, nhà riêng); (4) thủy tinh đa phân tử hoặc thủy tinh bọt (trọng lượng riêng ≤ 0,5) dạng khối, panel, tấm, lớp, vỏ dùng cách âm/cách nhiệt.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          },
+          {
+            "idCau": "nhom:7016:ct:1#1",
+            "trich": "Nhóm này bao gồm một loạt các sản phẩm thủy tinh thu được bằng phương pháp ép hoặc phương pháp đúc khuôn (có hoặc không kết hợp với phương pháp thổi), chúng chủ yếu được sử dụng làm mái nhà, vòm mái nhà hoặc lối đi có mái vòm, nhưng khi kết hợp với bê tông chứng cũng thường được sử dụng để ốp các vách bọc lót của các hầm chứa, tầng hầm, hành lang dưới mặt đất,...",
+            "vanTay": "2349a2eae2ce2898b250a07879d7b7de549a87874f76215784d2961bd15a3dd8"
+          },
+          {
+            "idCau": "nhom:7016:ct:2#1",
+            "trich": "Vì vậy nhóm này bao gồm cả gạch đặc hoặc rỗng, tấm vuông, tấm lát, phiến và các sản phẩm đúc khác nhau (có hai đầu, ...). ",
+            "vanTay": "2700915e0a392c21be537ca9c32f0b01e58bca540d1ff8ff586f63209f9c92a5"
+          },
+          {
+            "idCau": "nhom:7016:ct:5#1",
+            "trich": "(1) Các khối khảm, thường được phủ màu hoặc một mặt được mạ vàng, và các hình chữ nhật nhỏ bằng thủy tinh và các hình phẳng khác, có hoặc không được mạ bạc, được sử dụng như vật liệu ốp tường, đồ nội thất, ... ",
+            "vanTay": "4b3e480acfc056e64cb21a8807ec0802b9eb826e612fdb0071e257b89720a1ee"
+          },
+          {
+            "idCau": "nhom:7016:ct:6#1",
+            "trich": "(2) Đèn phủ chì dùng cho các nhà riêng, cửa sổ có kính màu cho nhà thờ,... ",
+            "vanTay": "3a083d9e20ef47f0ff440dc33aa5c8fb877c7d0ff4a78ab09679697e33b3cf20"
+          },
+          {
+            "idCau": "nhom:7016:ct:8#1",
+            "trich": "(3) Kính nhiều ô hoặc kính bọt ở dạng khối, ván, tấm, vỏ hoặc các dạng tương tự, thường thu được từ thủy tinh nóng chảy, khí nén được thổi vào hoặc các tác nhân tách khí (hốc khí) được đưa vào trong thủy tinh nóng chảy này. ",
+            "vanTay": "428f1b92b267433285173e2e9006c6368d3978614228307a333bcd8efa360377"
+          },
+          {
+            "idCau": "nhom:7016:ct:8#2",
+            "trich": "Điều này sẽ làm cho kính không màu hoặc nhuộm màu có cấu trúc tương tự với cấu trúc của đá bọt, nó có trọng lượng riêng không quá 0,5 (do đó công dụng của nó như một sản phẩm thay thế cho lie), và được khoan, cưa, giũa, ... một cách dễ dàng. ",
+            "vanTay": "3aa20f50a54c649874be62d30e09fd56d221f8b92529d6977c159219df156e3a"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Kính phẳng thuộc các nhóm 70.04 đến 70.06 và kính hộp nhiều lớp (70.08)",
+        "dich": "bieu:7008",
+        "canCu": [
+          {
+            "idCau": "nhom:7016:ct:11#1",
+            "trich": "(a) Kính thuộc các nhóm 70.04 đến 70.06",
+            "vanTay": "3330ced5e2bf7295e7881195d9de72e269c78c2204b6fa89f38f20cb93705b13"
+          },
+          {
+            "idCau": "nhom:7016:ct:12#1",
+            "trich": "(b) Kính hộp nhiều lớp (nhóm 70.08).",
+            "vanTay": "1daf61adcc8cd72c62f1565ab4e8ec794dd127b3dc22abeaa7300610c0cb9b04"
+          }
+        ]
+      },
+      {
+        "moTa": "Panen hoàn thiện và hoa văn trang trí hoàn chỉnh làm từ khối khảm (nhóm 70.20)",
+        "dich": "bieu:7020",
+        "canCu": [
+          {
+            "idCau": "nhom:7016:ct:13#1",
+            "trich": "(c) Các panen hoàn thiện và các hoa văn trang trí khác được làm từ các khối khảm (nhóm 70.20).",
+            "vanTay": "4b25265134dfd3f9d0564f0f8048e52385c7766b9b5c11aecfaf71f4f3d33648"
+          }
+        ]
+      },
+      {
+        "moTa": "Sản phẩm từ thủy tinh bọt làm đai cứu sinh, phao cứu hộ, đồ trang trí (70.13, 70.17, 70.20) và kính ghép chì cổ trên 100 năm (97.06)",
+        "dich": "bieu:7020",
+        "canCu": [
+          {
+            "idCau": "nhom:7016:ct:9#1",
+            "trich": "Loại thủy tinh này cũng được sử dụng để sản xuất đai cứu sinh, phao cứu hộ, các đồ trang trí, ... ở những dạng như vậy, nó bị loại trừ khỏi nhóm này và được phân loại trong các nhóm có thể áp dụng cho các sản phẩm tương tự bằng các thủy tinh khác (cụ thể là các nhóm 70.13, 70.17 hoặc 70.20).",
+            "vanTay": "c83b333f506e38cae76466bc4da68818b0a157ef5f01d2e56bb449321910dfc2"
+          },
+          {
+            "idCau": "nhom:7016:ct:14#1",
+            "trich": "(d) Đèn phủ chì có tuổi trên 100 năm (nhóm 97.06).",
+            "vanTay": "e239777488e448bc1b09b055179614ab926de68616d5f99206c01d0d5fb54aa8"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:7008",
+        "tenNhom": "Kính hộp nhiều lớp",
+        "phanRanh": "Kính hộp nhiều lớp cách nhiệt từ kính tấm hàn kín khí thuộc 70.08 (nhom:7016:ct:12#1); gạch kính rỗng/đặc ép đúc và tấm thủy tinh bọt cách nhiệt thuộc 70.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:7008#1",
+            "trich": "Kính hộp nhiều lớp",
+            "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+          },
+          {
+            "idCau": "nhom:7016:ct:12#1",
+            "trich": "(b) Kính hộp nhiều lớp (nhóm 70.08).",
+            "vanTay": "1daf61adcc8cd72c62f1565ab4e8ec794dd127b3dc22abeaa7300610c0cb9b04"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6806",
+        "tenNhom": "Sợi xỉ, bông len đá (rock wool) và các loại sợi khoáng tương tự; vermiculite nung nở, đất sét trương nở, xỉ bọt và các loại vật liệu khoáng trương nở tương tự; các hỗn hợp và các sản phẩm cách nhiệt, cách âm hoặc các vật liệu khoáng hấp thụ âm, trừ các sản phẩm thuộc nhóm 68.11 hoặc 68.12 hoặc Chương 69",
+        "phanRanh": "Vật liệu cách nhiệt từ sợi xỉ/bông len đá/vermiculit nở thuộc 68.06; thủy tinh đa phân tử/thủy tinh bọt dạng khối, panel, tấm, vỏ thuộc 7016.90 (nhom:7016:ct:8#1–#3).",
+        "canCu": [
+          {
+            "idCau": "bieu:6806#1",
+            "trich": "Sợi xỉ, bông len đá (rock wool) và các loại sợi khoáng tương tự; vermiculite nung nở, đất sét trương nở, xỉ bọt và các loại vật liệu khoáng trương nở tương tự; các hỗn hợp và các sản phẩm cách nhiệt, cách âm hoặc các vật liệu khoáng hấp thụ âm, trừ các sản phẩm thuộc nhóm 68.11 hoặc 68.12 hoặc Chương 69",
+            "vanTay": "e7974c053123717eeafa10ab5c3966e8f2adfc26e22a07822379af2a326389e2"
+          },
+          {
+            "idCau": "nhom:7016:ct:8#1",
+            "trich": "(3) Kính nhiều ô hoặc kính bọt ở dạng khối, ván, tấm, vỏ hoặc các dạng tương tự, thường thu được từ thủy tinh nóng chảy, khí nén được thổi vào hoặc các tác nhân tách khí (hốc khí) được đưa vào trong thủy tinh nóng chảy này. ",
+            "vanTay": "428f1b92b267433285173e2e9006c6368d3978614228307a333bcd8efa360377"
+          },
+          {
+            "idCau": "nhom:7016:ct:8#3",
+            "trich": "Nó là một vật liệu cách nhiệt, cách âm và hấp thụ âm thanh, được sử dụng, ở những dạng được đề cập ở trên, trong xây dựng,...",
+            "vanTay": "39f37cb14f13750ad51411b620189f66848a33539a200f18fda0220618f0fc0d"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7016",
+        "truc": "Thủy tinh dạng khối/đồ thủy tinh nhỏ dùng khảm (7016.10) hay sản phẩm xây dựng, kính ghép chì, thủy tinh bọt khác (7016.90)",
+        "cacNhanh": [
+          "7016.10 — Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc trang trí tương tự",
+          "7016.90 — Loại khác (gạch kính/khối lát xây dựng, đèn phủ chì, thủy tinh bọt)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:701610#1",
+            "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+            "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+          },
+          {
+            "idCau": "bieu:701690#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7016:8201",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiVatLieuXayDungKinh7016",
+      "tap": [
+        "khối lát/gạch kính ép đúc dùng xây dựng; khối và mảnh thủy tinh nhỏ dùng khảm (có/không lớp lót nền); kính ghép chì (đèn phủ chì); thủy tinh đa phân tử/thủy tinh bọt dạng khối, panel, tấm, vỏ"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7016:ct:1#1",
+        "nhom:7016:ct:5#1",
+        "nhom:7016:ct:6#1",
+        "nhom:7016:ct:8#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7016:ct:1#1": "2349a2eae2ce2898b250a07879d7b7de549a87874f76215784d2961bd15a3dd8",
+        "nhom:7016:ct:5#1": "4b3e480acfc056e64cb21a8807ec0802b9eb826e612fdb0071e257b89720a1ee",
+        "nhom:7016:ct:6#1": "3a083d9e20ef47f0ff440dc33aa5c8fb877c7d0ff4a78ab09679697e33b3cf20",
+        "nhom:7016:ct:8#1": "428f1b92b267433285173e2e9006c6368d3978614228307a333bcd8efa360377"
+      },
+      "cauHoi": "Sản phẩm bằng thủy tinh có phải là gạch kính/khối lát xây dựng ép đúc, khối thủy tinh khảm, kính màu ghép chì hoặc thủy tinh bọt dạng khối/panel/tấm/vỏ không?",
+      "nguon": "bieu:7016#1",
+      "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+      "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+    },
+    {
+      "id": "hs:bieu:7016:8202",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7016",
+      "tap": [
+        "kính phẳng 70.04–70.06, kính hộp nhiều lớp (70.08), panen hoàn thiện làm từ khối khảm (70.20), thành phẩm từ thủy tinh bọt (70.13/70.17/70.20), kính ghép chì cổ >100 năm (97.06)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7016:ct:9#1",
+        "nhom:7016:ct:11#1",
+        "nhom:7016:ct:12#1",
+        "nhom:7016:ct:13#1",
+        "nhom:7016:ct:14#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7016:ct:9#1": "c83b333f506e38cae76466bc4da68818b0a157ef5f01d2e56bb449321910dfc2",
+        "nhom:7016:ct:11#1": "3330ced5e2bf7295e7881195d9de72e269c78c2204b6fa89f38f20cb93705b13",
+        "nhom:7016:ct:12#1": "1daf61adcc8cd72c62f1565ab4e8ec794dd127b3dc22abeaa7300610c0cb9b04",
+        "nhom:7016:ct:13#1": "4b25265134dfd3f9d0564f0f8048e52385c7766b9b5c11aecfaf71f4f3d33648",
+        "nhom:7016:ct:14#1": "e239777488e448bc1b09b055179614ab926de68616d5f99206c01d0d5fb54aa8"
+      },
+      "cauHoi": "Sản phẩm có thuộc 70.04–70.06, 70.08, là panen khảm hoàn thiện/phao thủy tinh bọt (70.20), hoặc kính ghép chì cổ >100 năm (97.06) không?",
+      "nguon": "nhom:7016:ct:13#1",
+      "trich": "(c) Các panen hoàn thiện và các hoa văn trang trí khác được làm từ các khối khảm (nhóm 70.20).",
+      "vanTay": "4b25265134dfd3f9d0564f0f8048e52385c7766b9b5c11aecfaf71f4f3d33648"
+    },
+    {
+      "id": "hs:bieu:7016:8203",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7016:8204",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7016:8205",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7016:8206",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7016:8207",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7016:8208",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7016:8209",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7016:8210",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7016:8211",
+      "nut": "bieu:7016",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7016",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:701610:8101",
+      "nut": "bieu:701610",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham7016",
+      "tap": [
+        "thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7016:ct:5#1",
+        "nhom:7016:ct:5#2",
+        "nhom:7016:ct:5#3"
+      ],
+      "moNguonVanTay": {
+        "nhom:7016:ct:5#1": "4b3e480acfc056e64cb21a8807ec0802b9eb826e612fdb0071e257b89720a1ee",
+        "nhom:7016:ct:5#2": "0cb594c16f620e74cda6bfe81840ec13f7290c7f73b8163bbec67604d2022437",
+        "nhom:7016:ct:5#3": "adad9cfb9a2d6a12c2b9098e3fc71e697a5a3df26ca062dbb7f48376686935b9"
+      },
+      "cauHoi": "Sản phẩm thuộc 70.16 có phải là khối thủy tinh nhỏ hoặc mảnh thủy tinh nhỏ (có hoặc không có lớp lót nền giấy/lưới) dùng để khảm hoặc trang trí tương tự không?",
+      "nguon": "bieu:701610#1",
+      "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+      "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+    },
+    {
+      "id": "hs:bieu:70161000:8101",
+      "nut": "bieu:70161000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham7016",
+      "tap": [
+        "thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7016:ct:5#1",
+      "moNguonVanTay": "4b3e480acfc056e64cb21a8807ec0802b9eb826e612fdb0071e257b89720a1ee",
+      "cauHoi": "Sản phẩm thuộc 70.16 có phải là khối thủy tinh khảm hoặc đồ thủy tinh nhỏ dùng khảm không?",
+      "nguon": "bieu:70161000#1",
+      "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+      "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:701610",
+      "maSo": "7016.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Thủy tinh dạng khối và đồ thủy tinh nhỏ dùng khảm (có hoặc không lớp lót nền).",
+      "dieuKienIds": [
+        "hs:bieu:701610:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:701610#1",
+          "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+          "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:701690",
+      "maSo": "7016.90",
+      "cap": "PHAN_NHOM",
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7016.10: gạch kính/khối lát xây dựng ép đúc, kính màu ghép chì (đèn phủ chì), thủy tinh đa phân tử/thủy tinh bọt.",
+      "cauHoi": "Sản phẩm thuộc 70.16 có phải là gạch kính xây dựng, kính ghép chì hoặc thủy tinh bọt (không phải khối khảm 7016.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:7016:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701610"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:701690#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70161000",
+      "maSo": "7016.10.00",
+      "cap": "DONG",
+      "ten": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7016.10.",
+      "dieuKienIds": [
+        "hs:bieu:70161000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70161000#1",
+          "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
+          "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70169000",
+      "maSo": "7016.90.00",
+      "cap": "DONG",
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Dòng 8 số phần bù duy nhất của 7016.90.",
+      "cauHoi": "Sản phẩm thuộc 70.16 có nằm ngoài khối thủy tinh khảm (7016.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:7016:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701610"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70169000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

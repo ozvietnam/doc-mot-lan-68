@@ -1,0 +1,1357 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7002",
+    "nut": "bieu:7002",
+    "chuong": "70",
+    "ten": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "2a7156a355dcde34827646dab2212bde59e163e840840a65dd6c5a7d3191ade0",
+    "canCu": [
+      {
+        "idCau": "bieu:7002#1",
+        "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+        "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Thủy tinh ở dạng hình cầu đặc (trừ vi cầu ≤ 1 mm thuộc 70.18), dạng thanh hoặc dạng ống (kể cả thủy tinh \"tráng men\" và ống có pha vật liệu phát huỳnh quang trong khối thủy tinh), ở trạng thái chưa gia công (như thu trực tiếp từ quá trình kéo/đúc hoặc chỉ cắt đoạn, làm nhẵn sơ đầu đoạn).",
+        "canCu": [
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          },
+          {
+            "idCau": "nhom:7002:ct:2#1",
+            "trich": "(1) Thủy tinh ở dạng hình cầu đặc, thường được sản xuất bằng cách đúc hoặc ép hoặc bằng máy đùn trục vít đôi, và những loại mà không kể đến các mục đích khác có thể được sử dụng như nguyên liệu thô để sản xuất sợi, hoặc cho việc chuẩn bị các bản in litô.",
+            "vanTay": "649a55b406abf8d532bda2eefd93796aa3801713f1665335dd399bdc8d62751f"
+          },
+          {
+            "idCau": "nhom:7002:ct:3#1",
+            "trich": "(2) Các thanh và ống thủy tinh có đường kính khác nhau, là những loại thường thu được bằng quy trình kéo (kết hợp với phương pháp thổi trong trường hợp làm thành ống), chúng có thể được sử dụng cho nhiều mục đích (ví dụ, làm dụng cụ thí nghiệm hoá học hoặc thiết bị công nghiệp; ",
+            "vanTay": "77008da8a3ed0aad6bd07f313538b6241e493ce7d834b9e41a27d68e2f14c09c"
+          },
+          {
+            "idCau": "nhom:7002:ct:4#1",
+            "trich": "Nhóm này bao gồm cả thủy tinh “tráng men”, ở dạng thanh, que hoặc ống (thủy tinh \"tráng men\" được định nghĩa trong chú giải nhóm 70.01). ",
+            "vanTay": "a6c9e948d2d50da80217f8b8b2d6caab9e46632cd90bdd1de620b42c5b1bdba5"
+          },
+          {
+            "idCau": "nhom:7002:ct:4#3",
+            "trich": "Tương tự, dạng thanh và dạng ống phải là loại chưa được gia công (như thu được trực tiếp từ quá trình kéo hoặc chi được cắt thành các đoạn mà các đầu đoạn có thể chỉ đơn giản được làm nhẵn).",
+            "vanTay": "90f91c2c1a2a9c9d02f271e4ae8c97d01b336ab93e4ba9ceb9d35e1cde361eec"
+          },
+          {
+            "idCau": "nhom:7002:ct:6#1",
+            "trich": "Nhóm này bao gồm các dạng ống (đã hoặc chưa được cắt thành đoạn) bằng thủy tinh đã được thêm vật liệu phát huỳnh quang. ",
+            "vanTay": "984b36da6aa3b5f7817bb8c5c74e39e86b1f86540548c56a7c46e4f14bcd9618"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Vi cầu thủy tinh đường kính ≤ 1 mm (nhóm 70.18)",
+        "dich": "bieu:7018",
+        "canCu": [
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          },
+          {
+            "idCau": "nhom:7002:ct:8#1",
+            "trich": "Nhóm này cũng không bao gồm vi cầu thủy tinh (đường kính không quá lmm) được sử dụng như để sản xuất các biển báo hiệu giao thông, các biển phản quang hoặc các màn hình chiếu bóng hoặc được sử dụng trong việc làm sạch động cơ phản lực của máy bay hoặc bề mặt kim loại (nhóm 70.18).",
+            "vanTay": "21f9d329af5cbfd393183b3a4637f9678f410386e1c5785c125592134db094fb"
+          }
+        ]
+      },
+      {
+        "moTa": "Thành phẩm hoặc bộ phận thành phẩm nhận biết được ở dạng hình cầu, thanh, ống (70.11, 70.17, 70.18, Chương 90)",
+        "dich": "bieu:7011",
+        "canCu": [
+          {
+            "idCau": "nhom:7002:ct:5#1",
+            "trich": "Nhóm này không bao gồm các thành phẩm hoặc bộ phận của các thành phẩm có thể nhận biết được ở dạng hình cầu, dạng thanh và ống, chúng được phân loại theo nhóm thích hợp (ví dụ, nhóm 70.11, 70.17, 70.18 hoặc Chương 90). ",
+            "vanTay": "201591dace5247176931972655bcfcc481c62f2819a8f8a87923c212e13717db"
+          }
+        ]
+      },
+      {
+        "moTa": "Ống được phủ vật liệu phát huỳnh quang bên trong, đã hoặc chưa gia công cách khác (nhóm 70.11)",
+        "dich": "bieu:7011",
+        "canCu": [
+          {
+            "idCau": "nhom:7002:ct:6#2",
+            "trich": "Mặt khác, các ống được phủ vật liệu phát huỳnh quang bên trong, đã hoặc chưa được gia công cách khác, bị loại trừ (nhóm 70.11).",
+            "vanTay": "8d5170b16e66167060b802605ec788e6f9ebaeb96dc90facfed9db742446507e"
+          }
+        ]
+      },
+      {
+        "moTa": "Hình cầu thủy tinh có đặc tính đồ chơi như bi ve (nhóm 95.03)",
+        "dich": "bieu:9503",
+        "canCu": [
+          {
+            "idCau": "nhom:7002:ct:7#1",
+            "trich": "Thủy tinh ở dạng hình cầu có đặc tính của đồ chơi (thủy tinh có vân cẩm thạch ở bất kỳ dạng nào, và Thủy tinh ở dạng hình cầu được đóng trong các gói nhỏ dùng cho việc vui chơi giải trí của trẻ con) được phân loại vào nhóm 95.03. ",
+            "vanTay": "9d539da50bdd8e1b588d3e49cb6155b4d610efaa5a18b662b145433cd2637166"
+          }
+        ]
+      },
+      {
+        "moTa": "Hình cầu thủy tinh mài nhẵn sau tạo hình dùng làm nút chai (nhóm 70.10)",
+        "dich": "bieu:7010",
+        "canCu": [
+          {
+            "idCau": "nhom:7002:ct:7#2",
+            "trich": "Thủy tinh ở dạng hình cầu được mài nhẵn sau khi tạo hình, sử dụng làm nút chai sẽ được xếp vào nhóm 70.10.",
+            "vanTay": "2676ff28550cf42f5dae0f51ad6654aba19ec4b29b099400f9f2533270f6c529"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:7018",
+        "tenNhom": "Hạt bi thủy tinh, thủy tinh giả ngọc trai, thủy tinh giả đá quý hoặc đá bán quý và các đồ vật nhỏ tương tự bằng thủy tinh, và các sản phẩm làm từ các loại trên trừ đồ trang sức làm bằng chất liệu khác; mắt thủy tinh trừ các bộ phận cơ thể giả khác; tượng nhỏ và các đồ trang trí khác bằng thủy tinh được gia công bằng đèn xì (lamp-worked), trừ đồ trang sức làm bằng chất liệu khác; vi cầu thủy tinh có đường kính không quá 1 mm",
+        "phanRanh": "Hình cầu đặc chưa gia công đường kính > 1 mm thuộc 7002.10; vi cầu thủy tinh đường kính ≤ 1 mm thuộc 7018.20 (nhom:7002:ct:8#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:7018#1",
+            "trich": "Hạt bi thủy tinh, thủy tinh giả ngọc trai, thủy tinh giả đá quý hoặc đá bán quý và các đồ vật nhỏ tương tự bằng thủy tinh, và các sản phẩm làm từ các loại trên trừ đồ trang sức làm bằng chất liệu khác; mắt thủy tinh trừ các bộ phận cơ thể giả khác; tượng nhỏ và các đồ trang trí khác bằng thủy tinh được gia công bằng đèn xì (lamp-worked), trừ đồ trang sức làm bằng chất liệu khác; vi cầu thủy tinh có đường kính không quá 1 mm",
+            "vanTay": "ca767f4a50e807cc05945cf5e23f96638bce0694efe9a6c26d92a9292e219828"
+          },
+          {
+            "idCau": "nhom:7002:ct:8#1",
+            "trich": "Nhóm này cũng không bao gồm vi cầu thủy tinh (đường kính không quá lmm) được sử dụng như để sản xuất các biển báo hiệu giao thông, các biển phản quang hoặc các màn hình chiếu bóng hoặc được sử dụng trong việc làm sạch động cơ phản lực của máy bay hoặc bề mặt kim loại (nhóm 70.18).",
+            "vanTay": "21f9d329af5cbfd393183b3a4637f9678f410386e1c5785c125592134db094fb"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7011",
+        "tenNhom": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+        "phanRanh": "Ống thủy tinh chưa gia công (kể cả đã pha chất huỳnh quang vào khối thủy tinh) thuộc 7002.3; ống đã phủ lớp huỳnh quang bên trong hoặc đã gia công thành vỏ bóng đèn thuộc 70.11 (nhom:7002:ct:6#1–#2).",
+        "canCu": [
+          {
+            "idCau": "bieu:7011#1",
+            "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+            "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+          },
+          {
+            "idCau": "nhom:7002:ct:6#1",
+            "trich": "Nhóm này bao gồm các dạng ống (đã hoặc chưa được cắt thành đoạn) bằng thủy tinh đã được thêm vật liệu phát huỳnh quang. ",
+            "vanTay": "984b36da6aa3b5f7817bb8c5c74e39e86b1f86540548c56a7c46e4f14bcd9618"
+          },
+          {
+            "idCau": "nhom:7002:ct:6#2",
+            "trich": "Mặt khác, các ống được phủ vật liệu phát huỳnh quang bên trong, đã hoặc chưa được gia công cách khác, bị loại trừ (nhóm 70.11).",
+            "vanTay": "8d5170b16e66167060b802605ec788e6f9ebaeb96dc90facfed9db742446507e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7010",
+        "tenNhom": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+        "phanRanh": "Ống thủy tinh chưa gia công dùng sản xuất phial/ampoule thuộc 7002.32.30; ống phial/ampoule thành phẩm và hình cầu mài nhẵn làm nút chai thuộc 70.10 (nhom:7002:ct:7#2).",
+        "canCu": [
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          },
+          {
+            "idCau": "nhom:7002:ct:7#2",
+            "trich": "Thủy tinh ở dạng hình cầu được mài nhẵn sau khi tạo hình, sử dụng làm nút chai sẽ được xếp vào nhóm 70.10.",
+            "vanTay": "2676ff28550cf42f5dae0f51ad6654aba19ec4b29b099400f9f2533270f6c529"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7002",
+        "truc": "Hình dạng: hình cầu (7002.10), thanh (7002.20), ống (7002.3)",
+        "cacNhanh": [
+          "7002.10 — Dạng hình cầu",
+          "7002.20 — Dạng thanh",
+          "7002.3 — Dạng ống (7002.31 thạch anh/SiO2 nung chảy; 7002.32 hệ số giãn nở ≤ 5×10⁻⁶ K⁻¹; 7002.39 loại khác)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:700210#1",
+            "trich": "- Dạng hình cầu",
+            "vanTay": "f8e8c89351c607d5e36c5dfb4901b65a1fe1a2c4aed129593e971bd5276213c1"
+          },
+          {
+            "idCau": "bieu:700220#1",
+            "trich": "- Dạng thanh",
+            "vanTay": "b4dc5003a749636dd5d69518aca6eb4d4aabb2bd370ab075c863161292c963be"
+          },
+          {
+            "idCau": "bieu:70023#1",
+            "trich": "- Dạng ống:",
+            "vanTay": "820290295a6bc197a5fb404a62ad14a9ae366599e0f795f5ac17d018e1d0b2fa"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:70023",
+        "truc": "Vật liệu ống và hệ số giãn nở tuyến tính (0°C đến 300°C)",
+        "cacNhanh": [
+          "7002.31 — Thạch anh nung chảy hoặc SiO2 nung chảy khác",
+          "7002.32 — Thủy tinh khác có hệ số giãn nở ≤ 5×10⁻⁶ K⁻¹",
+          "7002.39 — Loại khác"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:700231#1",
+            "trich": "- - Bằng thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác:",
+            "vanTay": "5bd9df1b3c1d867cb94b2dde84ef7cc36458fc828f44376ac6bc715531090a7b"
+          },
+          {
+            "idCau": "bieu:700232#1",
+            "trich": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+            "vanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc"
+          },
+          {
+            "idCau": "bieu:700239#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7002:8201",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiPhoiThuyTinh7002",
+      "tap": [
+        "thủy tinh ở dạng hình cầu đặc (trừ vi cầu ≤ 1 mm thuộc 70.18), dạng thanh hoặc dạng ống, chưa gia công"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7002:ct:2#1",
+        "nhom:7002:ct:3#1",
+        "nhom:7002:ct:4#2",
+        "nhom:7002:ct:4#3"
+      ],
+      "moNguonVanTay": {
+        "nhom:7002:ct:2#1": "649a55b406abf8d532bda2eefd93796aa3801713f1665335dd399bdc8d62751f",
+        "nhom:7002:ct:3#1": "77008da8a3ed0aad6bd07f313538b6241e493ce7d834b9e41a27d68e2f14c09c",
+        "nhom:7002:ct:4#2": "cba92a6e9f57c9d4aef2d540529b5276f322acab18d12a730d0ee74a3114fcfd",
+        "nhom:7002:ct:4#3": "90f91c2c1a2a9c9d02f271e4ae8c97d01b336ab93e4ba9ceb9d35e1cde361eec"
+      },
+      "cauHoi": "Sản phẩm có phải là thủy tinh chưa gia công ở dạng hình cầu đặc (> 1 mm), dạng thanh hoặc dạng ống không?",
+      "nguon": "bieu:7002#1",
+      "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+      "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+    },
+    {
+      "id": "hs:bieu:7002:8202",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7002",
+      "tap": [
+        "vi cầu thủy tinh có đường kính không quá 1 mm thuộc nhóm 70.18"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": [
+        "bieu:7002#1",
+        "nhom:7002:ct:8#1"
+      ],
+      "moNguonVanTay": {
+        "bieu:7002#1": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de",
+        "nhom:7002:ct:8#1": "21f9d329af5cbfd393183b3a4637f9678f410386e1c5785c125592134db094fb"
+      },
+      "cauHoi": "Sản phẩm có phải là vi cầu thủy tinh đường kính ≤ 1 mm thuộc nhóm 70.18 không?",
+      "nguon": "nhom:7002:ct:8#1",
+      "trich": "Nhóm này cũng không bao gồm vi cầu thủy tinh (đường kính không quá lmm) được sử dụng như để sản xuất các biển báo hiệu giao thông, các biển phản quang hoặc các màn hình chiếu bóng hoặc được sử dụng trong việc làm sạch động cơ phản lực của máy bay hoặc bề mặt kim loại (nhóm 70.18).",
+      "vanTay": "21f9d329af5cbfd393183b3a4637f9678f410386e1c5785c125592134db094fb"
+    },
+    {
+      "id": "hs:bieu:7002:8203",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7002",
+      "tap": [
+        "thành phẩm hoặc bộ phận thành phẩm nhận biết được (70.11, 70.17, 70.18, Chương 90) hoặc ống phủ huỳnh quang bên trong (70.11)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7002:ct:5#1",
+        "nhom:7002:ct:6#2"
+      ],
+      "moNguonVanTay": {
+        "nhom:7002:ct:5#1": "201591dace5247176931972655bcfcc481c62f2819a8f8a87923c212e13717db",
+        "nhom:7002:ct:6#2": "8d5170b16e66167060b802605ec788e6f9ebaeb96dc90facfed9db742446507e"
+      },
+      "cauHoi": "Sản phẩm có đã là thành phẩm/bộ phận thành phẩm nhận biết được hoặc là ống phủ vật liệu phát huỳnh quang bên trong (70.11) không?",
+      "nguon": "nhom:7002:ct:6#2",
+      "trich": "Mặt khác, các ống được phủ vật liệu phát huỳnh quang bên trong, đã hoặc chưa được gia công cách khác, bị loại trừ (nhóm 70.11).",
+      "vanTay": "8d5170b16e66167060b802605ec788e6f9ebaeb96dc90facfed9db742446507e"
+    },
+    {
+      "id": "hs:bieu:7002:8204",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7002",
+      "tap": [
+        "hình cầu có đặc tính đồ chơi (95.03) hoặc hình cầu mài nhẵn làm nút chai (70.10)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7002:ct:7#1",
+        "nhom:7002:ct:7#2"
+      ],
+      "moNguonVanTay": {
+        "nhom:7002:ct:7#1": "9d539da50bdd8e1b588d3e49cb6155b4d610efaa5a18b662b145433cd2637166",
+        "nhom:7002:ct:7#2": "2676ff28550cf42f5dae0f51ad6654aba19ec4b29b099400f9f2533270f6c529"
+      },
+      "cauHoi": "Hình cầu thủy tinh có phải là đồ chơi/bi ve (95.03) hoặc hình cầu mài nhẵn làm nút chai (70.10) không?",
+      "nguon": "nhom:7002:ct:7#2",
+      "trich": "Thủy tinh ở dạng hình cầu được mài nhẵn sau khi tạo hình, sử dụng làm nút chai sẽ được xếp vào nhóm 70.10.",
+      "vanTay": "2676ff28550cf42f5dae0f51ad6654aba19ec4b29b099400f9f2533270f6c529"
+    },
+    {
+      "id": "hs:bieu:7002:8205",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7002:8206",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7002:8207",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7002:8208",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7002:8209",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7002:8210",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7002:8211",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7002:8212",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7002:8213",
+      "nut": "bieu:7002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7002",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:700210:8101",
+      "nut": "bieu:700210",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDang7002",
+      "tap": [
+        "dạng hình cầu đặc chưa gia công"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7002:ct:2#1",
+      "moNguonVanTay": "649a55b406abf8d532bda2eefd93796aa3801713f1665335dd399bdc8d62751f",
+      "cauHoi": "Thủy tinh chưa gia công thuộc 70.02 có ở dạng hình cầu đặc không?",
+      "nguon": "bieu:700210#1",
+      "trich": "- Dạng hình cầu",
+      "vanTay": "f8e8c89351c607d5e36c5dfb4901b65a1fe1a2c4aed129593e971bd5276213c1"
+    },
+    {
+      "id": "hs:bieu:70021000:8101",
+      "nut": "bieu:70021000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDang7002",
+      "tap": [
+        "dạng hình cầu đặc chưa gia công"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7002:ct:2#1",
+      "moNguonVanTay": "649a55b406abf8d532bda2eefd93796aa3801713f1665335dd399bdc8d62751f",
+      "cauHoi": "Thủy tinh chưa gia công thuộc 70.02 có ở dạng hình cầu không?",
+      "nguon": "bieu:70021000#1",
+      "trich": "- Dạng hình cầu",
+      "vanTay": "f8e8c89351c607d5e36c5dfb4901b65a1fe1a2c4aed129593e971bd5276213c1"
+    },
+    {
+      "id": "hs:bieu:700220:8101",
+      "nut": "bieu:700220",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDang7002",
+      "tap": [
+        "dạng thanh chưa gia công"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7002:ct:3#1",
+      "moNguonVanTay": "77008da8a3ed0aad6bd07f313538b6241e493ce7d834b9e41a27d68e2f14c09c",
+      "cauHoi": "Thủy tinh chưa gia công thuộc 70.02 có ở dạng thanh không?",
+      "nguon": "bieu:700220#1",
+      "trich": "- Dạng thanh",
+      "vanTay": "b4dc5003a749636dd5d69518aca6eb4d4aabb2bd370ab075c863161292c963be"
+    },
+    {
+      "id": "hs:bieu:70022000:8101",
+      "nut": "bieu:70022000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDang7002",
+      "tap": [
+        "dạng thanh chưa gia công"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7002:ct:3#1",
+      "moNguonVanTay": "77008da8a3ed0aad6bd07f313538b6241e493ce7d834b9e41a27d68e2f14c09c",
+      "cauHoi": "Thủy tinh chưa gia công thuộc 70.02 có ở dạng thanh không?",
+      "nguon": "bieu:70022000#1",
+      "trich": "- Dạng thanh",
+      "vanTay": "b4dc5003a749636dd5d69518aca6eb4d4aabb2bd370ab075c863161292c963be"
+    },
+    {
+      "id": "hs:bieu:70023:8101",
+      "nut": "bieu:70023",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hinhDang7002",
+      "tap": [
+        "dạng ống chưa gia công"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7002:ct:3#1",
+      "moNguonVanTay": "77008da8a3ed0aad6bd07f313538b6241e493ce7d834b9e41a27d68e2f14c09c",
+      "cauHoi": "Thủy tinh chưa gia công thuộc 70.02 có ở dạng ống không?",
+      "nguon": "bieu:70023#1",
+      "trich": "- Dạng ống:",
+      "vanTay": "820290295a6bc197a5fb404a62ad14a9ae366599e0f795f5ac17d018e1d0b2fa"
+    },
+    {
+      "id": "hs:bieu:70023:8301",
+      "nut": "bieu:70023",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:700231",
+        "bieu:700232"
+      ],
+      "cach": "TRU",
+      "trich": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+      "nguon": "bieu:700232#1",
+      "vanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc"
+    },
+    {
+      "id": "hs:bieu:700231:8101",
+      "nut": "bieu:700231",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "chatLieuOng70023",
+      "tap": [
+        "thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:5#1",
+      "moNguonVanTay": "393fc4d7c61b709cce9b297d3f99c6d114bcfab3a95529ea19efd44f3feb6fb1",
+      "cauHoi": "Ống thủy tinh chưa gia công thuộc 7002.3 có làm bằng thạch anh nung chảy hoặc các dạng SiO2 nung chảy khác không?",
+      "nguon": "bieu:700231#1",
+      "trich": "- - Bằng thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác:",
+      "vanTay": "5bd9df1b3c1d867cb94b2dde84ef7cc36458fc828f44376ac6bc715531090a7b"
+    },
+    {
+      "id": "hs:bieu:70023110:8101",
+      "nut": "bieu:70023110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "loại sử dụng để sản xuất ống chân không (chịu áp lực dưới 10³ Pa)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "sen:70023110:1#1",
+        "sen:70023110:1#2"
+      ],
+      "moNguonVanTay": {
+        "sen:70023110:1#1": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510",
+        "sen:70023110:1#2": "acefa219e1c277991eee0d881b069106c9e567070656f7ec9c255fe6c4b5afd1"
+      },
+      "cauHoi": "Ống thạch anh/SiO2 nung chảy thuộc 7002.31 có phải loại sử dụng để sản xuất ống chân không (chịu được áp lực dưới 10³ Pa) không?",
+      "nguon": "bieu:70023110#1",
+      "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+    },
+    {
+      "id": "hs:bieu:700232:8101",
+      "nut": "bieu:700232",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "chatLieuOng70023",
+      "tap": [
+        "thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác (7002.31)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:700232#1",
+      "moNguonVanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc",
+      "cauHoi": "Ống thủy tinh thuộc 7002.3 có phải bằng thạch anh/SiO2 nung chảy (7002.31) không?",
+      "nguon": "bieu:700232#1",
+      "trich": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+      "vanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc"
+    },
+    {
+      "id": "hs:bieu:700232:8102",
+      "nut": "bieu:700232",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:700232:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Ống bằng thủy tinh khác thuộc 7002.3 có hệ số giãn nở tuyến tính không quá 5 × 10⁻⁶ K⁻¹ ở nhiệt độ từ 0°C đến 300°C không?",
+      "nguon": "bieu:700232#1",
+      "trich": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+      "vanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc"
+    },
+    {
+      "id": "hs:bieu:700232:8301",
+      "nut": "bieu:700232",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70023210",
+        "bieu:70023240"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "nguon": "bieu:70023240#1",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:700232:8302",
+      "nut": "bieu:700232",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70023230",
+        "bieu:70023240"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "nguon": "bieu:70023240#1",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023210:8101",
+      "nut": "bieu:70023210",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "loại sử dụng để sản xuất ống chân không (chịu áp lực dưới 10³ Pa)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "sen:70023210:1#1",
+        "sen:70023210:1#2"
+      ],
+      "moNguonVanTay": {
+        "sen:70023210:1#1": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510",
+        "sen:70023210:1#2": "acefa219e1c277991eee0d881b069106c9e567070656f7ec9c255fe6c4b5afd1"
+      },
+      "cauHoi": "Ống thủy tinh thuộc 7002.32 có phải loại sử dụng để sản xuất ống chân không (chịu áp lực dưới 10³ Pa) không?",
+      "nguon": "bieu:70023210#1",
+      "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+    },
+    {
+      "id": "hs:bieu:70023230:8101",
+      "nut": "bieu:70023230",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "ống thủy tinh borosilicate của loại sử dụng để sản xuất ống dạng phial/ampoule"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Ống thủy tinh thuộc 7002.32 có phải là ống thủy tinh borosilicate dùng để sản xuất ống dạng phial/ampoule không?",
+      "nguon": "bieu:70023230#1",
+      "trich": "- - - Ống thủy tinh borosilicate của loại sử dụng để sản xuất ống dạng phial/ampoule",
+      "vanTay": "7ebdc6964743ee3079771ff6a125f0fff936590086e2b37f1fdf959332af9f6c"
+    },
+    {
+      "id": "hs:bieu:70023240:8101",
+      "nut": "bieu:70023240",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "loại sản xuất ống chân không (7002.32.10) hoặc ống borosilicate sản xuất phial/ampoule (7002.32.30)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70023240#1",
+      "moNguonVanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218",
+      "cauHoi": "Ống thủy tinh thuộc 7002.32 có thuộc 7002.32.10 hoặc 7002.32.30 không?",
+      "nguon": "bieu:70023240#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023240:8102",
+      "nut": "bieu:70023240",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiBorosilicate70023",
+      "tap": [
+        "thủy tinh borosilicate trung tính trong suốt"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Ống thủy tinh thuộc 7002.32 (ngoài .10 và .30) có làm từ thủy tinh borosilicate trung tính trong suốt không?",
+      "nguon": "bieu:70023240#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023240:8103",
+      "nut": "bieu:70023240",
+      "loai": "DIEU_KIEN",
+      "ve": 2,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:70023240:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Ống thủy tinh borosilicate trung tính trong suốt thuộc 7002.32 có đường kính từ 3 mm đến 22 mm không?",
+      "nguon": "bieu:70023240#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:700239:8301",
+      "nut": "bieu:700239",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70023910",
+        "bieu:70023920"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "nguon": "bieu:70023920#1",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023910:8101",
+      "nut": "bieu:70023910",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "loại sử dụng để sản xuất ống chân không (chịu áp lực dưới 10³ Pa)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "sen:70023910:1#1",
+        "sen:70023910:1#2"
+      ],
+      "moNguonVanTay": {
+        "sen:70023910:1#1": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510",
+        "sen:70023910:1#2": "acefa219e1c277991eee0d881b069106c9e567070656f7ec9c255fe6c4b5afd1"
+      },
+      "cauHoi": "Ống thủy tinh thuộc 7002.39 có phải loại sử dụng để sản xuất ống chân không (chịu áp lực dưới 10³ Pa) không?",
+      "nguon": "bieu:70023910#1",
+      "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+    },
+    {
+      "id": "hs:bieu:70023920:8101",
+      "nut": "bieu:70023920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "congDungOng70023",
+      "tap": [
+        "loại sản xuất ống chân không (7002.39.10)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "bieu:70023920#1",
+      "moNguonVanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218",
+      "cauHoi": "Ống thủy tinh thuộc 7002.39 có thuộc 7002.39.10 (sản xuất ống chân không) không?",
+      "nguon": "bieu:70023920#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023920:8102",
+      "nut": "bieu:70023920",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiBorosilicate70023",
+      "tap": [
+        "thủy tinh borosilicate trung tính trong suốt"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Ống thủy tinh thuộc 7002.39 (ngoài .10) có làm từ thủy tinh borosilicate trung tính trong suốt không?",
+      "nguon": "bieu:70023920#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    },
+    {
+      "id": "hs:bieu:70023920:8103",
+      "nut": "bieu:70023920",
+      "loai": "DIEU_KIEN",
+      "ve": 2,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:70023920:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Ống thủy tinh borosilicate trung tính trong suốt thuộc 7002.39 có đường kính từ 3 mm đến 22 mm không?",
+      "nguon": "bieu:70023920#1",
+      "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:700210",
+      "maSo": "7002.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Dạng hình cầu",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Thủy tinh chưa gia công dạng hình cầu đặc (> 1 mm).",
+      "dieuKienIds": [
+        "hs:bieu:700210:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700210#1",
+          "trich": "- Dạng hình cầu",
+          "vanTay": "f8e8c89351c607d5e36c5dfb4901b65a1fe1a2c4aed129593e971bd5276213c1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700220",
+      "maSo": "7002.20",
+      "cap": "PHAN_NHOM",
+      "ten": "- Dạng thanh",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Thủy tinh chưa gia công dạng thanh.",
+      "dieuKienIds": [
+        "hs:bieu:700220:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700220#1",
+          "trich": "- Dạng thanh",
+          "vanTay": "b4dc5003a749636dd5d69518aca6eb4d4aabb2bd370ab075c863161292c963be"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700231",
+      "maSo": "7002.31",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Bằng thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh chưa gia công bằng thạch anh nung chảy hoặc SiO2 nung chảy khác.",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700231:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:700231#1",
+          "trich": "- - Bằng thạch anh nung chảy hoặc các dạng dioxit silic nung chảy khác:",
+          "vanTay": "5bd9df1b3c1d867cb94b2dde84ef7cc36458fc828f44376ac6bc715531090a7b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700232",
+      "maSo": "7002.32",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống bằng thủy tinh khác (trừ 7002.31) có hệ số giãn nở tuyến tính ≤ 5×10⁻⁶ K⁻¹ (0°C–300°C).",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700232:8101",
+        "hs:bieu:700232:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:700231"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700232#1",
+          "trich": "- - Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC:",
+          "vanTay": "3de60f18b3d3788b3a6750b0e21028574f8f7320dc58463d17d068550c69b5cc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:700239",
+      "maSo": "7002.39",
+      "cap": "PHAN_NHOM",
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7002.31 và 7002.32: ống bằng thủy tinh khác có hệ số giãn nở tuyến tính > 5×10⁻⁶ K⁻¹.",
+      "cauHoi": "Ống thủy tinh chưa gia công thuộc 7002.3 có không phải thạch anh/SiO2 nung chảy và có hệ số giãn nở > 5×10⁻⁶ K⁻¹ không?",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700231",
+        "bieu:700232"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:700239#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70021000",
+      "maSo": "7002.10.00",
+      "cap": "DONG",
+      "ten": "- Dạng hình cầu",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7002.10.",
+      "dieuKienIds": [
+        "hs:bieu:70021000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70021000#1",
+          "trich": "- Dạng hình cầu",
+          "vanTay": "f8e8c89351c607d5e36c5dfb4901b65a1fe1a2c4aed129593e971bd5276213c1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70022000",
+      "maSo": "7002.20.00",
+      "cap": "DONG",
+      "ten": "- Dạng thanh",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7002.20.",
+      "dieuKienIds": [
+        "hs:bieu:70022000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70022000#1",
+          "trich": "- Dạng thanh",
+          "vanTay": "b4dc5003a749636dd5d69518aca6eb4d4aabb2bd370ab075c863161292c963be"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023110",
+      "maSo": "7002.31.10",
+      "cap": "DONG",
+      "ten": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thạch anh/SiO2 nung chảy dùng sản xuất ống chân không (SEN 7002.31.10).",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700231:8101",
+        "hs:bieu:70023110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70023110#1",
+          "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+          "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+        },
+        {
+          "idCau": "sen:70023110:1#1",
+          "trich": "7002.31.10 7002.32.10 7002.39.10\nLOẠI SỬ DỤNG ĐỂ SẢN XUẤT ỐNG CHÂN KHÔNG\nỐng thủy tinh, loại sử dụng để sản xuất ống chân không, là các ống chịu được áp lực dưới 103 Pa. ",
+          "vanTay": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023190",
+      "maSo": "7002.31.90",
+      "cap": "DONG",
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7002.31.10: ống thạch anh/SiO2 nung chảy khác.",
+      "cauHoi": "Ống thạch anh/SiO2 nung chảy thuộc 7002.31 có không phải loại sản xuất ống chân không (7002.31.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700231:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:70023110"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023210",
+      "maSo": "7002.32.10",
+      "cap": "DONG",
+      "ten": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh giãn nở thấp dùng sản xuất ống chân không.",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700232:8101",
+        "hs:bieu:700232:8102",
+        "hs:bieu:70023210:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70023210#1",
+          "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+          "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+        },
+        {
+          "idCau": "sen:70023210:1#1",
+          "trich": "7002.31.10 7002.32.10 7002.39.10\nLOẠI SỬ DỤNG ĐỂ SẢN XUẤT ỐNG CHÂN KHÔNG\nỐng thủy tinh, loại sử dụng để sản xuất ống chân không, là các ống chịu được áp lực dưới 103 Pa. ",
+          "vanTay": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023230",
+      "maSo": "7002.32.30",
+      "cap": "DONG",
+      "ten": "- - - Ống thủy tinh borosilicate của loại sử dụng để sản xuất ống dạng phial/ampoule",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh borosilicate dùng sản xuất ống phial/ampoule thuộc 7002.32.",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700232:8101",
+        "hs:bieu:700232:8102",
+        "hs:bieu:70023230:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70023230#1",
+          "trich": "- - - Ống thủy tinh borosilicate của loại sử dụng để sản xuất ống dạng phial/ampoule",
+          "vanTay": "7ebdc6964743ee3079771ff6a125f0fff936590086e2b37f1fdf959332af9f6c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023240",
+      "maSo": "7002.32.40",
+      "cap": "DONG",
+      "ten": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh borosilicate trung tính trong suốt, đường kính 3–22 mm (trừ .10 và .30).",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700232:8101",
+        "hs:bieu:700232:8102",
+        "hs:bieu:70023240:8101",
+        "hs:bieu:70023240:8102",
+        "hs:bieu:70023240:8103"
+      ],
+      "loaiAnhEm": [
+        "bieu:70023210",
+        "bieu:70023230"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023240#1",
+          "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+          "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023290",
+      "maSo": "7002.32.90",
+      "cap": "DONG",
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7002.32.10, 7002.32.30, 7002.32.40.",
+      "cauHoi": "Ống thủy tinh giãn nở thấp thuộc 7002.32 có nằm ngoài .10, .30 và .40 không?",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:700232:8101",
+        "hs:bieu:700232:8102"
+      ],
+      "loaiAnhEm": [
+        "bieu:70023210",
+        "bieu:70023230",
+        "bieu:70023240"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023290#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023910",
+      "maSo": "7002.39.10",
+      "cap": "DONG",
+      "ten": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh loại khác dùng sản xuất ống chân không.",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:70023910:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700231",
+        "bieu:700232"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023910#1",
+          "trich": "- - - Loại sử dụng để sản xuất ống chân không(SEN)",
+          "vanTay": "d588f3d4ec6f5dad25d056e2454e27fbda6d4e98cf4c4a232e007aabea949bea"
+        },
+        {
+          "idCau": "sen:70023910:1#1",
+          "trich": "7002.31.10 7002.32.10 7002.39.10\nLOẠI SỬ DỤNG ĐỂ SẢN XUẤT ỐNG CHÂN KHÔNG\nỐng thủy tinh, loại sử dụng để sản xuất ống chân không, là các ống chịu được áp lực dưới 103 Pa. ",
+          "vanTay": "6a272e9e94aefef77d4d88086f9c8cea25f6ec86abd032a791e2e8aee95a7510"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023920",
+      "maSo": "7002.39.20",
+      "cap": "DONG",
+      "ten": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Ống thủy tinh borosilicate trung tính trong suốt đường kính 3–22 mm thuộc 7002.39 (trừ .10).",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101",
+        "hs:bieu:70023920:8101",
+        "hs:bieu:70023920:8102",
+        "hs:bieu:70023920:8103"
+      ],
+      "loaiAnhEm": [
+        "bieu:700231",
+        "bieu:700232",
+        "bieu:70023910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023920#1",
+          "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+          "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70023990",
+      "maSo": "7002.39.90",
+      "cap": "DONG",
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7002.39.10 và 7002.39.20.",
+      "cauHoi": "Ống thủy tinh thuộc 7002.39 có nằm ngoài .10 và .20 không?",
+      "dieuKienIds": [
+        "hs:bieu:70023:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:700231",
+        "bieu:700232",
+        "bieu:70023910",
+        "bieu:70023920"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:7002:1",
+      "nut": "bieu:700232",
+      "cauHoi": "Ống thủy tinh borosilicate trung tính trong suốt đường kính 3–22 mm dùng để sản xuất phial/ampoule xếp vào 7002.32.30 (đích danh sản xuất phial/ampoule) hay 7002.32.40 (\"Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, đường kính 3 mm đến 22 mm\")?",
+      "cachHieu": [
+        "Cách hiểu 1: Chữ \"Loại khác\" ở đầu 7002.32.40 loại trừ 7002.32.30, nên ống borosilicate dùng sản xuất phial/ampoule thuộc 7002.32.30 dù đường kính nằm trong khoảng 3–22 mm.",
+        "Cách hiểu 2: Nếu ống chưa có dấu hiệu chuyên biệt cho phial/ampoule mà chỉ khai là ống borosilicate trung tính đường kính 3–22 mm thì xếp 7002.32.40."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70023230#1",
+          "trich": "- - - Ống thủy tinh borosilicate của loại sử dụng để sản xuất ống dạng phial/ampoule",
+          "vanTay": "7ebdc6964743ee3079771ff6a125f0fff936590086e2b37f1fdf959332af9f6c"
+        },
+        {
+          "idCau": "bieu:70023240#1",
+          "trich": "- - - Loại khác, của loại thủy tinh borosilicate trung tính trong suốt, có đường kính từ 3 mm đến 22 mm",
+          "vanTay": "27f48d2c7e81cbb6cc5205683fc6e279c31acb5f4630554409a034fdb3d62218"
+        }
+      ]
+    }
+  ]
+}

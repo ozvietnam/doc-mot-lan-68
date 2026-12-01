@@ -1,0 +1,596 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "7011",
+    "nut": "bieu:7011",
+    "chuong": "70",
+    "ten": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "f577356388ff0b42432235074669b42d71ae8b93aa9101c0bd53c6ba96af7523",
+    "canCu": [
+      {
+        "idCau": "bieu:7011#1",
+        "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+        "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Vỏ bóng đèn thủy tinh dạng hở (bầu hoặc ống) và các bộ phận bằng thủy tinh của vỏ bóng đèn (tấm mặt/ống CRT, gương phản xạ bóng đèn chiếu, trụ stem giữ dây tóc, ống đèn có đầu làm hẹp/uốn biển quảng cáo, ống có lót huỳnh quang bên trong), chưa có các bộ phận lắp ghép (dây tóc, điện cực, đui đèn), dùng cho đèn điện, nguồn sáng, ống đèn tia ca-tốt hoặc đèn điện tử/tia X/hồng ngoại.",
+        "canCu": [
+          {
+            "idCau": "bieu:7011#1",
+            "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+            "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+          },
+          {
+            "idCau": "nhom:7011:ct:2#1",
+            "trich": "(A) Tất cả các vỏ bóng đèn thủy tinh dạng hở (kể cả bóng dạng bầu và dạng ống) có hình dạng và kích thước bất kỳ, không có các bộ phận phụ trợ, dùng để sản xuất đèn điện, đèn điện tử và đèn ống, là những loại để chiếu sáng hoặc cho các mục đích khác (đèn làm nóng hoặc các đèn phóng điện bằng hơi, ống tia X (ống Rơnghen), đèn điện tử radio, ống đèn tia catot, đèn chân không hoặc các đèn ống điện tử hay đèn điện tử khác, đèn hồng ngoại, ...). ",
+            "vanTay": "781b1be2be274ab36cc57f03e20f259439f65271486687329f4154505cb01f06"
+          },
+          {
+            "idCau": "nhom:7011:ct:3#1",
+            "trich": "Các-bộ phận bằng thủy tinh của vỏ bóng đèn (ví dụ như các tấm mặt hay các chi tiết hình ống của đèn ống tia catôt cho các máy thu hình, các gương phản xạ của bóng đèn chiếu) vẫn thuộc nhóm này.",
+            "vanTay": "25cfee4ac55a6bc54fa2caaffeb1a532cad6991e0db102dac8a7018e978b3f97"
+          },
+          {
+            "idCau": "nhom:7011:ct:4#1",
+            "trich": "(B) Ống đèn có đầu được làm hẹp lại rõ ràng dùng cho đèn điện và các nguồn sáng, hoặc được uốn thành hình dùng cho biển quảng cáo.",
+            "vanTay": "fdb00ea1e0691194e8891b8eadfd4990e950baa92c3d5d0e277132a4142eed0a"
+          },
+          {
+            "idCau": "nhom:7011:ct:5#1",
+            "trich": "(C) Ống được lót huỳnh quang (ví dụ, silicat kẽm, borat cađimi, worrframat canxi).",
+            "vanTay": "c78a8a0f8bba2675206bb6e39bec0084021351988ca6bd262a9ba30597e0baf1"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Ống thủy tinh mới chỉ cắt đoạn (chưa làm hẹp đầu/chưa phủ lớp huỳnh quang bên trong, kể cả có chất huỳnh quang pha trong khối thủy tinh) thuộc nhóm 70.02",
+        "dich": "bieu:7002",
+        "canCu": [
+          {
+            "idCau": "nhom:7011:ct:9#1",
+            "trich": "(a) Ống thủy tinh mới chỉ được cắt thành đoạn, các đầu có hoặc không được mài bóng hoặc được làm nhẵn bằng cách khác, hoặc các ống có các vật liệu phát huỳnh quang (ví dụ, uranate natri) được vào thủy tinh ở dạng ống (nhóm 70.02).",
+            "vanTay": "eccdbae2caafa5d74db8e972de640916fa6db77f3b8e4dc1c00c3d9e32c87e22"
+          }
+        ]
+      },
+      {
+        "moTa": "Bóng dạng bầu, ống và vỏ bóng đèn đã hàn kín hoặc có bộ phận phụ trợ; bóng đèn và đèn điện tử hoàn thiện (85.39, 85.40, 90.22...)",
+        "dich": "bieu:8539",
+        "canCu": [
+          {
+            "idCau": "nhom:7011:ct:10#1",
+            "trich": "(b) Bóng dạng bầu, dạng ống và vỏ bóng đèn, kín hoặc có các bộ phận phụ trợ, và đèn dạng bầu, dạng ống và đèn điện tử đã hoàn thiện (xem nhóm 85.39, 85.40, 90.22,...).",
+            "vanTay": "aed53da5ea40f0edb180e75ced2c477ea6cd622eeb034853c09e0a45c24e6778"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:7011",
+        "truc": "Mục đích sử dụng của vỏ bóng đèn thủy tinh dạng hở",
+        "cacNhanh": [
+          "7011.10 — Dùng cho đèn điện (.10 trụ stem giữ dây tóc bóng đèn; .90 loại khác)",
+          "7011.20 — Dùng cho ống đèn tia ca-tốt",
+          "7011.90 — Loại khác (đèn điện tử, ống tia X, đèn hồng ngoại...)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:701110#1",
+            "trich": "- Dùng cho đèn điện:",
+            "vanTay": "71c74d20e1c38f5637df1a28053accc663ef5bcf092a0e05916e92240a627c68"
+          },
+          {
+            "idCau": "bieu:701120#1",
+            "trich": "- Dùng cho ống đèn tia ca-tốt",
+            "vanTay": "a723b93eaa6ed645a8ae042612a978d63e7fa9415d5f1813c9e542be5389e3a6"
+          },
+          {
+            "idCau": "bieu:701190#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:7011:8201",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiVoBongDen7011",
+      "tap": [
+        "vỏ bóng đèn thủy tinh (bầu hoặc ống) dạng hở và bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có bộ phận lắp ghép, dùng cho đèn điện, nguồn sáng, ống đèn tia ca-tốt hoặc đèn điện tử tương tự"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7011:ct:2#1",
+        "nhom:7011:ct:3#1",
+        "nhom:7011:ct:4#1",
+        "nhom:7011:ct:5#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7011:ct:2#1": "781b1be2be274ab36cc57f03e20f259439f65271486687329f4154505cb01f06",
+        "nhom:7011:ct:3#1": "25cfee4ac55a6bc54fa2caaffeb1a532cad6991e0db102dac8a7018e978b3f97",
+        "nhom:7011:ct:4#1": "fdb00ea1e0691194e8891b8eadfd4990e950baa92c3d5d0e277132a4142eed0a",
+        "nhom:7011:ct:5#1": "c78a8a0f8bba2675206bb6e39bec0084021351988ca6bd262a9ba30597e0baf1"
+      },
+      "cauHoi": "Sản phẩm có phải là vỏ bóng đèn thủy tinh dạng hở (hoặc bộ phận thủy tinh của vỏ bóng đèn, ống đèn có lót huỳnh quang/đầu hẹp) chưa có dây tóc, điện cực hay đui lắp ghép không?",
+      "nguon": "bieu:7011#1",
+      "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+      "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+    },
+    {
+      "id": "hs:bieu:7011:8202",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruNhom7011",
+      "tap": [
+        "ống thủy tinh chưa gia công chỉ cắt đoạn (70.02) hoặc vỏ bóng đã hàn kín/có bộ phận phụ trợ/bóng đèn hoàn thiện (85.39, 85.40, 90.22)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7011:ct:9#1",
+        "nhom:7011:ct:10#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7011:ct:9#1": "eccdbae2caafa5d74db8e972de640916fa6db77f3b8e4dc1c00c3d9e32c87e22",
+        "nhom:7011:ct:10#1": "aed53da5ea40f0edb180e75ced2c477ea6cd622eeb034853c09e0a45c24e6778"
+      },
+      "cauHoi": "Sản phẩm có phải là ống thủy tinh thô chưa gia công (70.02) hoặc đã hàn kín/lắp bộ phận phụ trợ thành đèn hoàn chỉnh (85.39, 85.40, 90.22) không?",
+      "nguon": "nhom:7011:ct:10#1",
+      "trich": "(b) Bóng dạng bầu, dạng ống và vỏ bóng đèn, kín hoặc có các bộ phận phụ trợ, và đèn dạng bầu, dạng ống và đèn điện tử đã hoàn thiện (xem nhóm 85.39, 85.40, 90.22,...).",
+      "vanTay": "aed53da5ea40f0edb180e75ced2c477ea6cd622eeb034853c09e0a45c24e6778"
+    },
+    {
+      "id": "hs:bieu:7011:8203",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Hàng hóa thuộc nhóm 32.07 (men kính/men sứ, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:a#1",
+      "moNguonVanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df",
+      "cauHoi": "Mặt hàng có thuộc nhóm 32.07 (men, frit thủy tinh, thủy tinh dạng bột, hạt hoặc vẩy) không?",
+      "nguon": "chuong:70:cg:1:a#1",
+      "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+      "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+    },
+    {
+      "id": "hs:bieu:7011:8204",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Các sản phẩm thuộc Chương 71 (đồ trang sức...)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:b#1",
+      "moNguonVanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991",
+      "cauHoi": "Mặt hàng có thuộc Chương 71 (đồ trang sức làm bằng chất liệu khác...) không?",
+      "nguon": "chuong:70:cg:1:b#1",
+      "trich": "(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);",
+      "vanTay": "d2f9f4adad2503101eddc4eacefa81473c87368366c8ef183b5da2b9cf76c991"
+    },
+    {
+      "id": "hs:bieu:7011:8205",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:c#1",
+      "moNguonVanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5",
+      "cauHoi": "Mặt hàng có phải là cáp sợi quang (85.44), vật cách điện (85.46) hoặc phụ kiện cách điện (85.47) không?",
+      "nguon": "chuong:70:cg:1:c#1",
+      "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+      "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+    },
+    {
+      "id": "hs:bieu:7011:8206",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Kính chắn gió, cửa sổ có khung dùng cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:d#1",
+      "moNguonVanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió hoặc cửa sổ có khung dùng cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:d#1",
+      "trich": "(d) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có khung, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "f295a39e46e656aae42b5cffd28af4062f8e0342d6f40e9275c0735fd1d312f4"
+    },
+    {
+      "id": "hs:bieu:7011:8207",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Kính chắn gió, cửa sổ (có hoặc không có khung) có gắn thiết bị sưởi hoặc điện/điện tử cho phương tiện Chương 86 đến 88"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:e#1",
+      "moNguonVanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4",
+      "cauHoi": "Mặt hàng có phải là kính chắn gió/cửa sổ có gắn thiết bị sưởi hoặc thiết bị điện/điện tử cho phương tiện Chương 86–88 không?",
+      "nguon": "chuong:70:cg:1:e#1",
+      "trich": "(e) Kính chắn gió phía trước (kính chắn gió), cửa sổ phía sau và các cửa sổ khác, có hoặc không có khung, có gắn thiết bị sưởi hoặc các thiết bị điện hoặc điện tử khác, dùng cho các loại phương tiện thuộc Chương 86 đến Chương 88;",
+      "vanTay": "641b17f8e79d5388f9e0f19a60abb0ae5cd9e7dfec5ae897a6df0a4a53b899f4"
+    },
+    {
+      "id": "hs:bieu:7011:8208",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Sợi quang học, bộ phận quang học đã gia công quang học, ống tiêm, mắt giả, nhiệt kế, khí áp kế, tỷ trọng kế và sản phẩm Chương 90"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:f#1",
+      "moNguonVanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3",
+      "cauHoi": "Mặt hàng có phải là sợi quang học, bộ phận quang học đã gia công quang học hoặc dụng cụ/sản phẩm thuộc Chương 90 không?",
+      "nguon": "chuong:70:cg:1:f#1",
+      "trich": "(f) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;",
+      "vanTay": "c2e04a694d8eaf7993ff31bfc4af5ce4ac81479062237b45bf632225ab467fa3"
+    },
+    {
+      "id": "hs:bieu:7011:8209",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Đèn (luminaires), bộ đèn, biển hộp/biển đề tên được chiếu sáng và bộ phận thuộc nhóm 94.05"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:g#1",
+      "moNguonVanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb",
+      "cauHoi": "Mặt hàng có phải là đèn, bộ đèn, biển chiếu sáng hoặc bộ phận thuộc nhóm 94.05 không?",
+      "nguon": "chuong:70:cg:1:g#1",
+      "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+      "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+    },
+    {
+      "id": "hs:bieu:7011:8210",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Đồ chơi, trò chơi, dụng cụ thể thao, đồ trang trí Nô-en và sản phẩm Chương 95 (trừ mắt thủy tinh không cơ cấu điều khiển)"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:h#1",
+      "moNguonVanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9",
+      "cauHoi": "Mặt hàng có thuộc Chương 95 (đồ chơi, trò chơi, đồ trang trí Nô-en..., trừ mắt thủy tinh không có cơ cấu điều khiển) không?",
+      "nguon": "chuong:70:cg:1:h#1",
+      "trich": "(h) Đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao, các đồ trang trí cây thông Nô-en hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thủy tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); ",
+      "vanTay": "18bf31503f7490d59108aff3132f1765cf56d305b85a6295a37df2c49a9114e9"
+    },
+    {
+      "id": "hs:bieu:7011:8211",
+      "nut": "bieu:7011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiTruChuong70_7011",
+      "tap": [
+        "Khuy, bình chân không, bình xịt dầu thơm và sản phẩm Chương 96"
+      ],
+      "daTri": true,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:70:cg:1:ij#1",
+      "moNguonVanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf",
+      "cauHoi": "Mặt hàng có phải là khuy, bình chân không, bình xịt dầu thơm hoặc sản phẩm thuộc Chương 96 không?",
+      "nguon": "chuong:70:cg:1:ij#1",
+      "trich": "(ij) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.",
+      "vanTay": "2456c51d39c2f55c8ffcd88403bc2643634e4056a2c914028c53b91cfbca72bf"
+    },
+    {
+      "id": "hs:bieu:701110:8101",
+      "nut": "bieu:701110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "mucDichVoBong7011",
+      "tap": [
+        "dùng cho đèn điện (chiếu sáng)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7011:ct:2#1",
+        "nhom:7011:ct:4#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7011:ct:2#1": "781b1be2be274ab36cc57f03e20f259439f65271486687329f4154505cb01f06",
+        "nhom:7011:ct:4#1": "fdb00ea1e0691194e8891b8eadfd4990e950baa92c3d5d0e277132a4142eed0a"
+      },
+      "cauHoi": "Vỏ bóng đèn hoặc bộ phận thủy tinh thuộc 70.11 có dùng cho đèn điện chiếu sáng không?",
+      "nguon": "bieu:701110#1",
+      "trich": "- Dùng cho đèn điện:",
+      "vanTay": "71c74d20e1c38f5637df1a28053accc663ef5bcf092a0e05916e92240a627c68"
+    },
+    {
+      "id": "hs:bieu:70111010:8101",
+      "nut": "bieu:70111010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "boPhanDenDien701110",
+      "tap": [
+        "trụ (stem) giữ dây tóc bóng đèn"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Bộ phận thủy tinh cho đèn điện thuộc 7011.10 có phải là trụ (stem) giữ dây tóc bóng đèn không?",
+      "nguon": "bieu:70111010#1",
+      "trich": "- - Trụ (stem) giữ dây tóc bóng đèn",
+      "vanTay": "9d9a40b7256d9f7a7a94cbb214280ff7fd79be523e2bbc3aa97414b2ade9c940"
+    },
+    {
+      "id": "hs:bieu:701120:8101",
+      "nut": "bieu:701120",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "mucDichVoBong7011",
+      "tap": [
+        "dùng cho ống đèn tia ca-tốt (CRT)"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:7011:ct:2#1",
+        "nhom:7011:ct:3#1"
+      ],
+      "moNguonVanTay": {
+        "nhom:7011:ct:2#1": "781b1be2be274ab36cc57f03e20f259439f65271486687329f4154505cb01f06",
+        "nhom:7011:ct:3#1": "25cfee4ac55a6bc54fa2caaffeb1a532cad6991e0db102dac8a7018e978b3f97"
+      },
+      "cauHoi": "Vỏ bóng hoặc bộ phận thủy tinh thuộc 70.11 có dùng cho ống đèn tia ca-tốt (CRT) không?",
+      "nguon": "bieu:701120#1",
+      "trich": "- Dùng cho ống đèn tia ca-tốt",
+      "vanTay": "a723b93eaa6ed645a8ae042612a978d63e7fa9415d5f1813c9e542be5389e3a6"
+    },
+    {
+      "id": "hs:bieu:70112000:8101",
+      "nut": "bieu:70112000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "mucDichVoBong7011",
+      "tap": [
+        "dùng cho ống đèn tia ca-tốt"
+      ],
+      "daTri": true,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:7011:ct:3#1",
+      "moNguonVanTay": "25cfee4ac55a6bc54fa2caaffeb1a532cad6991e0db102dac8a7018e978b3f97",
+      "cauHoi": "Vỏ bóng hoặc bộ phận thủy tinh thuộc 70.11 có dùng cho ống đèn tia ca-tốt không?",
+      "nguon": "bieu:70112000#1",
+      "trich": "- Dùng cho ống đèn tia ca-tốt",
+      "vanTay": "a723b93eaa6ed645a8ae042612a978d63e7fa9415d5f1813c9e542be5389e3a6"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:701110",
+      "maSo": "7011.10",
+      "cap": "PHAN_NHOM",
+      "ten": "- Dùng cho đèn điện:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Vỏ bóng đèn thủy tinh dạng hở và bộ phận thủy tinh dùng cho đèn điện.",
+      "dieuKienIds": [
+        "hs:bieu:701110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:701110#1",
+          "trich": "- Dùng cho đèn điện:",
+          "vanTay": "71c74d20e1c38f5637df1a28053accc663ef5bcf092a0e05916e92240a627c68"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:701120",
+      "maSo": "7011.20",
+      "cap": "PHAN_NHOM",
+      "ten": "- Dùng cho ống đèn tia ca-tốt",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Vỏ bóng và bộ phận thủy tinh dùng cho ống đèn tia ca-tốt (CRT).",
+      "dieuKienIds": [
+        "hs:bieu:701120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:701120#1",
+          "trich": "- Dùng cho ống đèn tia ca-tốt",
+          "vanTay": "a723b93eaa6ed645a8ae042612a978d63e7fa9415d5f1813c9e542be5389e3a6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:701190",
+      "maSo": "7011.90",
+      "cap": "PHAN_NHOM",
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7011.10 và 7011.20: vỏ bóng dùng cho ống tia X, đèn điện tử chân không, đèn hồng ngoại, đèn phóng điện không dùng chiếu sáng...",
+      "cauHoi": "Vỏ bóng đèn thủy tinh dạng hở thuộc 70.11 có không dùng cho đèn điện chiếu sáng (7011.10) và không dùng cho ống tia ca-tốt (7011.20) không?",
+      "dieuKienIds": [
+        "hs:bieu:7011:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701110",
+        "bieu:701120"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:701190#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:70111010",
+      "maSo": "7011.10.10",
+      "cap": "DONG",
+      "ten": "- - Trụ (stem) giữ dây tóc bóng đèn",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Trụ (stem) giữ dây tóc bóng đèn điện.",
+      "dieuKienIds": [
+        "hs:bieu:701110:8101",
+        "hs:bieu:70111010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70111010#1",
+          "trich": "- - Trụ (stem) giữ dây tóc bóng đèn",
+          "vanTay": "9d9a40b7256d9f7a7a94cbb214280ff7fd79be523e2bbc3aa97414b2ade9c940"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70111090",
+      "maSo": "7011.10.90",
+      "cap": "DONG",
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Phần bù của 7011.10.10: vỏ bóng bầu/ống và bộ phận thủy tinh khác dùng cho đèn điện.",
+      "cauHoi": "Sản phẩm thuộc 7011.10 có không phải trụ giữ dây tóc bóng đèn (7011.10.10) không?",
+      "dieuKienIds": [
+        "hs:bieu:701110:8101"
+      ],
+      "loaiAnhEm": [
+        "bieu:70111010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70111090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70112000",
+      "maSo": "7011.20.00",
+      "cap": "DONG",
+      "ten": "- Dùng cho ống đèn tia ca-tốt",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Dòng 8 số duy nhất của 7011.20.",
+      "dieuKienIds": [
+        "hs:bieu:70112000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:70112000#1",
+          "trich": "- Dùng cho ống đèn tia ca-tốt",
+          "vanTay": "a723b93eaa6ed645a8ae042612a978d63e7fa9415d5f1813c9e542be5389e3a6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:70119000",
+      "maSo": "7011.90.00",
+      "cap": "DONG",
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDo": "Dòng 8 số phần bù duy nhất của 7011.90.",
+      "cauHoi": "Vỏ bóng đèn thuộc 70.11 có nằm ngoài 7011.10 và 7011.20 không?",
+      "dieuKienIds": [
+        "hs:bieu:7011:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:701110",
+        "bieu:701120"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:70119000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
