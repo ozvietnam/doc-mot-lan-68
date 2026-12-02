@@ -168,6 +168,50 @@
             "vanTay": "02185a294197827af81b82307fadedd73829733ad4659b758f52a997ac3157a1"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Hàng hóa thuộc nhóm 32.07 (men kính, men sứ, frit thủy tinh, thủy tinh dạng bột/hạt/mảnh) bị loại khỏi Chương 70 (và 70.17) theo Chú giải 1(a) Chương 70.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          },
+          {
+            "idCau": "bieu:7017#1",
+            "trich": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+            "vanTay": "94caf12c4fb8c97ab6d432758dc293f87f7575089e2ca2cf7fe11ab24553d240"
+          },
+          {
+            "idCau": "chuong:70:cg:1:a#1",
+            "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+            "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9026",
+        "tenNhom": "Dụng cụ và máy đo hoặc kiểm tra lưu lượng, mức, áp suất hoặc biến số khác của chất lỏng hoặc chất khí (ví dụ, dụng cụ đo lưu lượng, dụng cụ đo mức, áp kế, nhiệt kế), trừ các dụng cụ và thiết bị thuộc nhóm 90.14, 90.15, 90.28 hoặc 90.32",
+        "phanRanh": "Đồ thủy tinh dùng cho phòng thí nghiệm, vệ sinh hoặc dược phẩm thuộc 70.17; các ống thông dò chuyên dụng và dụng cụ đo/kiểm tra lưu lượng, mức, áp suất thuộc nhóm 90.26 (Chương 90) bị loại khỏi 70.17 theo nhom:7017:ct:7#2.",
+        "canCu": [
+          {
+            "idCau": "bieu:9026#1",
+            "trich": "Dụng cụ và máy đo hoặc kiểm tra lưu lượng, mức, áp suất hoặc biến số khác của chất lỏng hoặc chất khí (ví dụ, dụng cụ đo lưu lượng, dụng cụ đo mức, áp kế, nhiệt kế), trừ các dụng cụ và thiết bị thuộc nhóm 90.14, 90.15, 90.28 hoặc 90.32",
+            "vanTay": "2ff5aabc3936b631a5e6377c9d8337e27060beeb7940b3aba225dc1ae87a4a80"
+          },
+          {
+            "idCau": "bieu:7017#1",
+            "trich": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+            "vanTay": "94caf12c4fb8c97ab6d432758dc293f87f7575089e2ca2cf7fe11ab24553d240"
+          },
+          {
+            "idCau": "nhom:7017:ct:7#2",
+            "trich": "ống thông dò chuyên dụng và các sản phẩm khác là các dụng cụ hoặc thiết bị y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18), tỷ trọng kế và các dụng cụ nổi, nhiệt kế, hoả kế và khí áp kế thuộc nhóm 90.25 dụng cụ và thiết bị thuộc nhóm 90.26 (để đo và kiểm tra lưu lượng chất lỏng,...) và các dụng cụ và thiết bị phân tích hoá hoặc lý,... thuộc nhóm 90.27.",
+            "vanTay": "02185a294197827af81b82307fadedd73829733ad4659b758f52a997ac3157a1"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [],

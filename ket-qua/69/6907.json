@@ -97,8 +97,134 @@
         ]
       }
     ],
-    "canhTranh": [],
-    "khongCanhTranh": [],
+    "canhTranh": [
+      {
+        "nhom": "bieu:3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Nhóm 32.07 là men kính, men sứ, frit và thuốc màu đã pha chế ở dạng nguyên liệu (bột, hạt, mảnh, hỗn dịch) dùng trong công nghiệp gốm sứ; còn nhóm 69.07 là gạch lát, gạch ốp và khối khảm bằng gốm sứ đã tạo hình và nung (đã hoặc chưa tráng lớp men từ 32.07).",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          },
+          {
+            "idCau": "nhom:3207:ct:2#3",
+            "trich": "Chúng có thể được kết hợp trong men sứ hoặc men tráng, hoặc được sử dụng như chất phủ trước khi tráng men.",
+            "vanTay": "f2cfbc31f290ac8b6caa065729c7be01e0bca6fff0b34e1ba84dc49704fa9b58"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2528",
+        "tenNhom": "Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+        "lyDo": "Nhóm 25.28 là quặng borat tự nhiên và tinh quặng borat ở trạng thái khoáng nguyên khai (Chương 25), không phải sản phẩm gạch lát/ốp bằng gốm sứ đã tạo hình và nung thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:2528#1",
+            "trich": "Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+            "vanTay": "233ebe1e8ab684e324cffc19ec4d4b3e3ea5fdbe308e4b5f942264a1737f3f14"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3105",
+        "tenNhom": "Phân khoáng hoặc phân hóa học chứa hai hoặc ba nguyên tố cấu thành phân bón là nitơ, phospho và ka li; phân bón khác; các mặt hàng của Chương này ở dạng viên (tablet) hoặc các dạng tương tự hoặc đóng gói với trọng lượng cả bì không quá 10 kg",
+        "lyDo": "Nhóm 31.05 là phân khoáng hoặc phân hóa học thuộc Chương 31, khác hẳn bản chất và công dụng với gạch lát đường, gạch ốp tường bằng gốm sứ thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:3105#1",
+            "trich": "Phân khoáng hoặc phân hóa học chứa hai hoặc ba nguyên tố cấu thành phân bón là nitơ, phospho và ka li; phân bón khác; các mặt hàng của Chương này ở dạng viên (tablet) hoặc các dạng tương tự hoặc đóng gói với trọng lượng cả bì không quá 10 kg",
+            "vanTay": "3597932da3c65dd42d43499aeabae688f4de2892a07e386b99942fef2c66f17f"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3401",
+        "tenNhom": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+        "lyDo": "Nhóm 34.01 là xà phòng và chế phẩm hoạt động bề mặt dùng như xà phòng (Chương 34), không cạnh tranh với gạch lát/ốp bằng gốm sứ thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4420",
+        "tenNhom": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+        "lyDo": "Nhóm 44.20 là sản phẩm bằng gỗ khảm, dát, tráp hộp và tượng trang trí bằng gỗ (Chương 44), khác vật liệu hoàn toàn với gạch lát/ốp và khối khảm bằng gốm sứ thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:4420#1",
+            "trich": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+            "vanTay": "089c4d64290872a6aebb9cb31b01ec309a81df09cc234fd7b8875f46d508716a"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8544",
+        "tenNhom": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối",
+        "lyDo": "Nhóm 85.44 là dây điện, cáp điện có cách điện và cáp sợi quang (Chương 85), không giao thoa về bản chất hay công dụng với gạch lát/ốp bằng gốm sứ thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:8544#1",
+            "trich": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối",
+            "vanTay": "6164a9da48a25450ebfb4c446a1114d4ff1c70864698be6f0d8d0ee41f4ba7e0"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3206",
+        "tenNhom": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "lyDo": "Nhóm 32.06 là chất màu vô cơ khác và chế phẩm tạo màu (Chương 32), không phải sản phẩm gạch lát/ốp bằng gốm sứ đã tạo hình và nung thuộc nhóm 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:3206#1",
+            "trich": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "bf2358b21bbc10d24669af81c732b68cf9ce54964b4ad8516a49cd6292f45423"
+          },
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:6907",

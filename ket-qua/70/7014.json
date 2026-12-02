@@ -153,7 +153,110 @@
         ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8704",
+        "tenNhom": "Xe có động cơ dùng để chở hàng",
+        "lyDo": "Nhóm 87.04 là xe có động cơ dùng để chở hàng nguyên chiếc (Chương 87), không cạnh tranh với dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh chưa gia công quang học thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8704#1",
+            "trich": "Xe có động cơ dùng để chở hàng",
+            "vanTay": "2de24e1560fce8c82fc6e39f5f3323d8d08321ad2bc50c5418913d688181d8e6"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8705",
+        "tenNhom": "Xe chuyên dùng có động cơ, trừ các loại được thiết kế chủ yếu dùng để chở người hoặc hàng hóa (ví dụ, xe cứu hộ, xe cần cẩu, xe chữa cháy, xe trộn bê tông, xe quét đường, xe phun tưới, xe sửa chữa lưu động, xe chụp X-quang)",
+        "lyDo": "Nhóm 87.05 là xe chuyên dùng có động cơ nguyên chiếc (Chương 87), không cạnh tranh với dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8705#1",
+            "trich": "Xe chuyên dùng có động cơ, trừ các loại được thiết kế chủ yếu dùng để chở người hoặc hàng hóa (ví dụ, xe cứu hộ, xe cần cẩu, xe chữa cháy, xe trộn bê tông, xe quét đường, xe phun tưới, xe sửa chữa lưu động, xe chụp X-quang)",
+            "vanTay": "7a06a6055461f951126565f2d9a60ed700e0578bcf3e47aff5d2de6c5e3bc66f"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8706",
+        "tenNhom": "Khung gầm đã lắp động cơ, dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+        "lyDo": "Nhóm 87.06 là khung gầm đã lắp động cơ của xe có động cơ (Chương 87), không cạnh tranh với dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8706#1",
+            "trich": "Khung gầm đã lắp động cơ, dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+            "vanTay": "78bc3007b4471cf6ad9f5232646a4f535ddc53bbc300c7b3b1b2750109415ca2"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8702",
+        "tenNhom": "Xe có động cơ chở 10 người trở lên, kể cả lái xe",
+        "lyDo": "Nhóm 87.02 là xe có động cơ chở từ 10 người trở lên (Chương 87), không cạnh tranh với dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8702#1",
+            "trich": "Xe có động cơ chở 10 người trở lên, kể cả lái xe",
+            "vanTay": "024886cbd07f5c6c062962cc3d1cab3aa3a44ae4df73d655a2396a423c6f67e7"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8707",
+        "tenNhom": "Thân xe (kể cả ca-bin), dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+        "lyDo": "Nhóm 87.07 là thân xe và ca-bin dùng cho xe có động cơ (Chương 87), không phải dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8707#1",
+            "trich": "Thân xe (kể cả ca-bin), dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+            "vanTay": "51dc12656923a9d1734fe9a999e8f3ab0d1fea2031f6edef3aed38b3048855fe"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8708",
+        "tenNhom": "Bộ phận và phụ kiện của xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+        "lyDo": "Nhóm 87.08 là bộ phận và phụ kiện cơ khí của xe có động cơ (Chương 87), không bao gồm dụng cụ tín hiệu bằng thủy tinh hoặc bộ phận quang học thủy tinh chưa gia công quang học thuộc nhóm 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:8708#1",
+            "trich": "Bộ phận và phụ kiện của xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+            "vanTay": "f6802827239f4b0dd77fb48e93b9f141c3ee6892d45d6514a5a2bfeca0fb3d3d"
+          },
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:701400",

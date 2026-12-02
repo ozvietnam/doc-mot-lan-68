@@ -130,9 +130,166 @@
             "vanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7015",
+        "tenNhom": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+        "phanRanh": "Kính phẳng nổi/mài đánh bóng chưa đổ khuôn hoặc uốn cong thành kính đồng hồ/kính mắt thuộc 70.05 (nhom:7015:ct:13#2, nhom:7015:ct:15#1); kính đồng hồ, kính mắt cong/uốn/rỗng chưa gia công quang học thuộc 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          },
+          {
+            "idCau": "nhom:7015:ct:13#2",
+            "trich": "Trước khi đổ khuôn, dạng kính này tùy theo sẽ thuộc nhóm 70.03, 70.04, 70.05 hoặc 70.06.",
+            "vanTay": "56a402ce7fbea2fed32654392d703b1ad39f3cffbe6d0e5fbae52c8e69abfdcc"
+          },
+          {
+            "idCau": "nhom:7015:ct:15#1",
+            "trich": "(a) Kính phẳng dùng cho các công dụng tương tự (đặc biệt các nhóm 70.05, 70.06 và 70.07).",
+            "vanTay": "86850fdb5bf96168c99f6e070be9bdb13343caf49e118242b99fc1d16aea9a35"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7016",
+        "tenNhom": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+        "phanRanh": "Kính nổi và kính mài/đánh bóng bề mặt dạng tấm thuộc 70.05; khối lát, gạch, tấm đúc/ép dùng xây dựng và thủy tinh đa bào (nhiều ô/kính bọt) thuộc 70.16 theo chuong:70:kq:16#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          },
+          {
+            "idCau": "chuong:70:kq:16#1",
+            "trich": "Đối với thủy tinh đa bào, xem Chú giải Chi tiết của nhóm 70.16.",
+            "vanTay": "b027785c968aedbd3c289314e40af0b86a2a4dc3c46b35201d111753303049fe"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "phanRanh": "Kính nổi/mài đánh bóng dạng tấm chưa gia công cách khác thuộc 70.05; dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh chưa gia công quang học thuộc 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          },
+          {
+            "idCau": "nhom:7005:ct:6#1",
+            "trich": "Kính ở dạng tấm đã trải qua quá trình gia công không được đề cập trong nội dung nhóm hoặc trong Chú giải 2 (b) của chương này, kể cả kính lồi hoặc lõm, sẽ bị loại trừ (các nhóm 70.06, 70.07, 70.09,...).",
+            "vanTay": "df68fa185d2064d668b6177d09f729f8a48ccc374705e366b82dc754fe0d4f4d"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2506",
+        "tenNhom": "Thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đẽo thô hoặc mới chỉ được cắt, bằng cưa hoặc cách khác, thành khối hoặc tấm hình chữ nhật (kể cả hình vuông)",
+        "lyDo": "Nhóm 25.06 là khoáng thạch anh và quartzite tự nhiên (Chương 25), không phải kính nổi hoặc kính mài đánh bóng bề mặt dạng tấm thuộc nhóm 70.05.",
+        "canCu": [
+          {
+            "idCau": "bieu:2506#1",
+            "trich": "Thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đẽo thô hoặc mới chỉ được cắt, bằng cưa hoặc cách khác, thành khối hoặc tấm hình chữ nhật (kể cả hình vuông)",
+            "vanTay": "be9a4e7a49416f61e21c4eb5812aecae7299ed362d500e977307160a0ac888e6"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4811",
+        "tenNhom": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, đã tráng, thấm tẩm, phủ, nhuộm màu bề mặt, trang trí hoặc in bề mặt, ở dạng cuộn hoặc tờ hình chữ nhật (kể cả hình vuông), với kích thước bất kỳ, trừ các loại thuộc các nhóm 48.03, 48.09 hoặc 48.10",
+        "lyDo": "Nhóm 48.11 là giấy, bìa và màng xenlulo đã tráng, thấm tẩm, phủ (Chương 48), khác vật liệu hoàn toàn với kính nổi/mài đánh bóng dạng tấm thuộc nhóm 70.05.",
+        "canCu": [
+          {
+            "idCau": "bieu:4811#1",
+            "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, đã tráng, thấm tẩm, phủ, nhuộm màu bề mặt, trang trí hoặc in bề mặt, ở dạng cuộn hoặc tờ hình chữ nhật (kể cả hình vuông), với kích thước bất kỳ, trừ các loại thuộc các nhóm 48.03, 48.09 hoặc 48.10",
+            "vanTay": "7e4b9b25ea88f5621dbbd01a407a1d5437032724ad2fca35b1fdfdff46de69a3"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3214",
+        "tenNhom": "Ma tít để gắn kính, để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; các chất bả bề mặt trước khi sơn; các vật liệu phủ bề mặt không chịu nhiệt, dùng để phủ bề mặt chính nhà, tường trong nhà, sàn, trần nhà hoặc tương tự",
+        "lyDo": "Nhóm 32.14 là ma tít gắn kính và chất bịt kín (Chương 32), là vật tư lắp đặt chứ không phải bản thân tấm kính nổi/mài đánh bóng thuộc nhóm 70.05.",
+        "canCu": [
+          {
+            "idCau": "bieu:3214#1",
+            "trich": "Ma tít để gắn kính, để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; các chất bả bề mặt trước khi sơn; các vật liệu phủ bề mặt không chịu nhiệt, dùng để phủ bề mặt chính nhà, tường trong nhà, sàn, trần nhà hoặc tương tự",
+            "vanTay": "fb5587f80f9b7848f6105467dbcf6362a897647fb3da095551809e8f4ee03f72"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4810",
+        "tenNhom": "Giấy và bìa, đã tráng một hoặc cả hai mặt bằng cao lanh (China clay) hoặc bằng các chất vô cơ khác, có hoặc không có chất kết dính, và không có lớp phủ tráng nào khác, có hoặc không nhuộm màu bề mặt, có hoặc không trang trí hoặc in bề mặt, ở dạng cuộn hoặc tờ hình chữ nhật (kể cả hình vuông), với mọi kích cỡ",
+        "lyDo": "Nhóm 48.10 là giấy và bìa tráng cao lanh (Chương 48), khác vật liệu hoàn toàn với kính nổi/mài đánh bóng dạng tấm thuộc nhóm 70.05.",
+        "canCu": [
+          {
+            "idCau": "bieu:4810#1",
+            "trich": "Giấy và bìa, đã tráng một hoặc cả hai mặt bằng cao lanh (China clay) hoặc bằng các chất vô cơ khác, có hoặc không có chất kết dính, và không có lớp phủ tráng nào khác, có hoặc không nhuộm màu bề mặt, có hoặc không trang trí hoặc in bề mặt, ở dạng cuộn hoặc tờ hình chữ nhật (kể cả hình vuông), với mọi kích cỡ",
+            "vanTay": "6ed9f6be4e34ba3064135a918abb0e5e62874b3238cb1bd2da7fd83bc491e3cf"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6804",
+        "tenNhom": "Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác",
+        "lyDo": "Nhóm 68.04 là đá nghiền, đá mài dùng để gia công mài (Chương 68), không phải sản phẩm kính nổi/mài đánh bóng dạng tấm thuộc nhóm 70.05.",
+        "canCu": [
+          {
+            "idCau": "bieu:6804#1",
+            "trich": "Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác",
+            "vanTay": "8c6b806d3be5d2d19059b09daff38337d46aebfc5b67662ddbfba74783433664"
+          },
+          {
+            "idCau": "bieu:7005#1",
+            "trich": "Kính nổi và kính đã mài hoặc đánh bóng bề mặt, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "663aab73feaf1fd2c89cc5c36ba79ff706582e01ca46aece5d776c82d69836ac"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7005",

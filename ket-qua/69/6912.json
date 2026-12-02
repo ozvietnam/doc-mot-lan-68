@@ -220,7 +220,59 @@
         ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7020",
+        "tenNhom": "Các sản phẩm khác bằng thủy tinh",
+        "lyDo": "Nhóm 70.20 là các sản phẩm khác bằng thủy tinh (Chương 70), khác vật liệu hoàn toàn với bộ đồ ăn, đồ nhà bếp, đồ gia dụng và đồ vệ sinh bằng gốm (trừ sứ) thuộc nhóm 69.12.",
+        "canCu": [
+          {
+            "idCau": "bieu:7020#1",
+            "trich": "Các sản phẩm khác bằng thủy tinh",
+            "vanTay": "645d630ceb7be8fe0f084e97514bdc6158126297b2cdfd5a3686396b89915ac6"
+          },
+          {
+            "idCau": "bieu:6912#1",
+            "trich": "Bộ đồ ăn, bộ đồ nhà bếp, đồ gia dụng và đồ vệ sinh bằng gốm, trừ loại bằng sứ",
+            "vanTay": "e6de1dc5c5ebb346152ffbbb658001965db7d580b2168a6fd3309ac1678fd964"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3922",
+        "tenNhom": "Bồn tắm, bồn tắm vòi sen, bồn rửa, chậu rửa, bệ rửa vệ sinh (bidets), bệ và nắp xí bệt, bình xả nước và các thiết bị vệ sinh tương tự, bằng plastic",
+        "lyDo": "Nhóm 39.22 là bồn tắm, chậu rửa, bệ xí và thiết bị vệ sinh tương tự bằng plastic (Chương 39), khác cả vật liệu lẫn phạm vi với đồ gia dụng/vệ sinh bằng gốm (trừ sứ) thuộc nhóm 69.12.",
+        "canCu": [
+          {
+            "idCau": "bieu:3922#1",
+            "trich": "Bồn tắm, bồn tắm vòi sen, bồn rửa, chậu rửa, bệ rửa vệ sinh (bidets), bệ và nắp xí bệt, bình xả nước và các thiết bị vệ sinh tương tự, bằng plastic",
+            "vanTay": "6e1d9bfaad593521ec9b6bff920a06d15d27be1c2ac320719dae00b22992a408"
+          },
+          {
+            "idCau": "bieu:6912#1",
+            "trich": "Bộ đồ ăn, bộ đồ nhà bếp, đồ gia dụng và đồ vệ sinh bằng gốm, trừ loại bằng sứ",
+            "vanTay": "e6de1dc5c5ebb346152ffbbb658001965db7d580b2168a6fd3309ac1678fd964"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4420",
+        "tenNhom": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+        "lyDo": "Nhóm 44.20 là sản phẩm gỗ khảm dát, hộp trang sức và đồ trang trí bằng gỗ (Chương 44), khác vật liệu với bộ đồ ăn, đồ nhà bếp và đồ gia dụng bằng gốm (trừ sứ) thuộc nhóm 69.12.",
+        "canCu": [
+          {
+            "idCau": "bieu:4420#1",
+            "trich": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+            "vanTay": "089c4d64290872a6aebb9cb31b01ec309a81df09cc234fd7b8875f46d508716a"
+          },
+          {
+            "idCau": "bieu:6912#1",
+            "trich": "Bộ đồ ăn, bộ đồ nhà bếp, đồ gia dụng và đồ vệ sinh bằng gốm, trừ loại bằng sứ",
+            "vanTay": "e6de1dc5c5ebb346152ffbbb658001965db7d580b2168a6fd3309ac1678fd964"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:6912",

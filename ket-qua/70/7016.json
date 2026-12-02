@@ -140,6 +140,50 @@
             "vanTay": "39f37cb14f13750ad51411b620189f66848a33539a200f18fda0220618f0fc0d"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7006",
+        "tenNhom": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+        "phanRanh": "Kính thuộc các nhóm 70.04 đến 70.06 bị loại khỏi nhóm 70.16 theo nhom:7016:ct:11#1 (những sản phẩm kể đến trong 70.06 vẫn ở lại 70.06 theo Chú giải 3 Chương 70); còn nhóm 70.16 gồm khối lát, gạch, tấm đúc/ép dùng xây dựng, khối khảm thủy tinh, kính ghép chì và thủy tinh đa bào.",
+        "canCu": [
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          },
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          },
+          {
+            "idCau": "nhom:7016:ct:11#1",
+            "trich": "(a) Kính thuộc các nhóm 70.04 đến 70.06",
+            "vanTay": "3330ced5e2bf7295e7881195d9de72e269c78c2204b6fa89f38f20cb93705b13"
+          },
+          {
+            "idCau": "chuong:70:cg:3#1",
+            "trich": "3. Những sản phẩm được kể đến trong nhóm 70.06 vẫn được phân loại trong nhóm đó cho dù có hoặc không có đặc trưng của hàng hóa.",
+            "vanTay": "690603383c96ad208ec798ac118bdf2d8ee0a8e8779c5e8b8c120ebc8bd02301"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7007",
+        "tenNhom": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+        "phanRanh": "Kính an toàn tôi hoặc dán nhiều lớp thuộc nhóm 70.07; khối lát, gạch, tấm ép/đúc dùng xây dựng, khối khảm và thủy tinh đa bào/kính bọt thuộc nhóm 70.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [],

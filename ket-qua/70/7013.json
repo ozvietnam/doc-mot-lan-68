@@ -198,9 +198,215 @@
             "vanTay": "ef04eaf15b63c9d668b9db445df406cf61dd6ddecc73fedb4884679e1b524f61"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7017",
+        "tenNhom": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+        "phanRanh": "Đồ thủy tinh dùng cho bàn ăn, nhà bếp, vệ sinh gia đình, văn phòng và trang trí nội thất thuộc 70.13; đồ thủy tinh chuyên dùng cho phòng thí nghiệm, vệ sinh y tế hoặc dược phẩm (như vòi phun bơm tiêm, ống chuẩn độ) thuộc 70.17.",
+        "canCu": [
+          {
+            "idCau": "bieu:7017#1",
+            "trich": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+            "vanTay": "94caf12c4fb8c97ab6d432758dc293f87f7575089e2ca2cf7fe11ab24553d240"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "nhom:7017:ct:3#1",
+            "trich": "Khái niệm \"đồ thủy tinh dùng cho vệ sinh hoặc dược phẩm\" đề cập đến các sản phẩm có mục đích sử dụng chung không yêu cầu phục vụ cho một nghề nhất đinh. ",
+            "vanTay": "ec6fd1f2661b44b04f010ee377ca8de7cc141050b91bae62fa8a0ebba07ec7ec"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7016",
+        "tenNhom": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+        "phanRanh": "Đồ thủy tinh gia dụng và trang trí nội thất thuộc 70.13; đèn phủ chì (leaded lights) và các sản phẩm tương tự, khối/gạch kính xây dựng và thủy tinh đa bào thuộc 70.16 theo nhom:7013:ct:12#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "nhom:7013:ct:12#1",
+            "trich": "(c) Đèn phủ chì và các loại tương tự (nhóm 70.16).",
+            "vanTay": "16a59dd7a5626da241e4b5e3f7d0da4072559fbabfeab37d75823aa87fbf7648"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9112",
+        "tenNhom": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+        "phanRanh": "Vỏ đồng hồ thời gian (dù bằng thủy tinh hoặc pha lê trang trí) bị loại khỏi nhóm 70.13 sang nhóm 91.12 theo nhom:7013:ct:14#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9112#1",
+            "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+            "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "nhom:7013:ct:14#1",
+            "trich": "(e) Vỏ đồng hồ thời gian (nhóm 91.12).",
+            "vanTay": "f1e08e3356d9bd059519148d62b89bdd8bbbd309effb61c6b3d8960a40f3a8a4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9405",
+        "tenNhom": "Đèn (luminaires) và bộ đèn kể cả đèn pha và đèn rọi và bộ phận của chúng, chưa được chi tiết hoặc ghi ở nơi khác; biển hiệu được chiếu sáng, biển đề tên được chiếu sáng và các loại tương tự, có nguồn sáng cố định thường xuyên, và bộ phận của chúng chưa được chi tiết hoặc ghi ở nơi khác",
+        "phanRanh": "Đèn (luminaires), bộ đèn và bộ phận của chúng thuộc nhóm 94.05 bị loại khỏi nhóm 70.13 theo Chú giải 1(g) Chương 70 và nhom:7013:ct:15#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9405#1",
+            "trich": "Đèn (luminaires) và bộ đèn kể cả đèn pha và đèn rọi và bộ phận của chúng, chưa được chi tiết hoặc ghi ở nơi khác; biển hiệu được chiếu sáng, biển đề tên được chiếu sáng và các loại tương tự, có nguồn sáng cố định thường xuyên, và bộ phận của chúng chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "63d5dd5aecc3a8404ee8b29ccba885cd5811fc9dc1fd04f9deca06f1a4bfbd2c"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "chuong:70:cg:1:g#1",
+            "trich": "(g) Đèn (luminaires) hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;",
+            "vanTay": "38243e05e8e7ce38a5b0f65dc8a7bb4936cdd66f7e7c7a19b68d625c85e86bdb"
+          },
+          {
+            "idCau": "nhom:7013:ct:15#1",
+            "trich": "(f) Đèn và bộ đèn và bộ phận của chúng thuộc nhóm 94.05.",
+            "vanTay": "6e6cf604ab3f006607c8ffdc114d9cf8ebfd4e58429bdc6b9e6b8776ba893ac6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9617",
+        "tenNhom": "Phích chân không và các loại bình chân không khác, hoàn chỉnh; bộ phận của chúng trừ ruột thủy tinh",
+        "phanRanh": "Phích chân không và các loại bình chân không hoàn chỉnh khác thuộc nhóm 96.17 bị loại khỏi nhóm 70.13 theo nhom:7013:ct:17#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9617#1",
+            "trich": "Phích chân không và các loại bình chân không khác, hoàn chỉnh; bộ phận của chúng trừ ruột thủy tinh",
+            "vanTay": "4159aa6f52ae8d6ad496838adf4c9c2f35107caae654866440f115bf52574e3e"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "nhom:7013:ct:17#1",
+            "trich": "(h) Phích chân không và các loại bình chân không khác thuộc nhóm 96.17.",
+            "vanTay": "717a3da4fd36af8f1fd1e366e65d1d168abdb62ef06d2fad2e04e8cd79a8ad3e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7020",
+        "tenNhom": "Các sản phẩm khác bằng thủy tinh",
+        "phanRanh": "Đồ thủy tinh dùng cho bàn ăn, nhà bếp, vệ sinh, văn phòng, trang trí nội thất thuộc 70.13; các sản phẩm thủy tinh khác không thuộc 70.01–70.19 (như ruột phích chân không, bảng hiệu thủy tinh, phao lưới) xếp vào nhóm vét 70.20.",
+        "canCu": [
+          {
+            "idCau": "bieu:7020#1",
+            "trich": "Các sản phẩm khác bằng thủy tinh",
+            "vanTay": "645d630ceb7be8fe0f084e97514bdc6158126297b2cdfd5a3686396b89915ac6"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "nhom:7020:ct:7#1",
+            "trich": "(4) Ruột thủy tinh của phích chân không hoặc các loại bình chân không khác, ngoài những loại được biến đổi bởi lớp phủ hay bất kỳ loại vỏ bảo vệ nào khác (hoàn toàn hay một phần) vào phích chân không hoặc các loại bình chân không khác thuộc nhóm 96.17. ",
+            "vanTay": "f4f7679b6b286785d9b995deecf452cf72c01fb263c6ad3cd14f3480510f8bc1"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "lyDo": "Nhóm 70.14 là dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh chưa gia công quang học, khác công năng với đồ thủy tinh bàn ăn, nhà bếp, vệ sinh, văn phòng và trang trí nội thất thuộc nhóm 70.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7323",
+        "tenNhom": "Bộ đồ ăn, đồ nhà bếp hoặc các loại đồ gia dụng khác và các bộ phận của chúng, bằng sắt hoặc thép; bùi nhùi bằng sắt hoặc thép; miếng cọ nồi và cọ rửa hoặc đánh bóng, găng tay và các loại tương tự, bằng sắt hoặc thép",
+        "lyDo": "Nhóm 73.23 là bộ đồ ăn, đồ nhà bếp và đồ gia dụng bằng sắt hoặc thép (Chương 73), khác vật liệu hoàn toàn với đồ thủy tinh thuộc nhóm 70.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:7323#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp hoặc các loại đồ gia dụng khác và các bộ phận của chúng, bằng sắt hoặc thép; bùi nhùi bằng sắt hoặc thép; miếng cọ nồi và cọ rửa hoặc đánh bóng, găng tay và các loại tương tự, bằng sắt hoặc thép",
+            "vanTay": "290ff75061a341b7bd3c4244af24b37efb225eb7116bd057b4680ddbaf5707f3"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6813",
+        "tenNhom": "Vật liệu ma sát và các sản phẩm từ vật liệu ma sát (ví dụ, tấm mỏng, cuộn, dải, đoạn, đĩa, vòng đệm, tấm lót), chưa lắp ráp, để làm phanh, côn hoặc các sản phẩm tương tự, với thành phần cơ bản là amiăng, các chất khoáng khác hoặc xenlulo, đã hoặc chưa kết hợp với vật liệu dệt hoặc các vật liệu khác",
+        "lyDo": "Nhóm 68.13 là vật liệu ma sát và sản phẩm ma sát dùng làm phanh, ly hợp (Chương 68), không liên quan đến đồ thủy tinh gia dụng/trang trí thuộc nhóm 70.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:6813#1",
+            "trich": "Vật liệu ma sát và các sản phẩm từ vật liệu ma sát (ví dụ, tấm mỏng, cuộn, dải, đoạn, đĩa, vòng đệm, tấm lót), chưa lắp ráp, để làm phanh, côn hoặc các sản phẩm tương tự, với thành phần cơ bản là amiăng, các chất khoáng khác hoặc xenlulo, đã hoặc chưa kết hợp với vật liệu dệt hoặc các vật liệu khác",
+            "vanTay": "8e11e8f4009fe8d1084a95380f2c607d119e92989a1907026b18190c8b7fb2e6"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8475",
+        "tenNhom": "Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh; máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh",
+        "lyDo": "Nhóm 84.75 là máy sản xuất hoặc gia công nóng thủy tinh (Chương 84), là máy móc chứ không phải đồ thủy tinh gia dụng/trang trí thuộc nhóm 70.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:8475#1",
+            "trich": "Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh; máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh",
+            "vanTay": "a5b1332d53b17c8914de6a2b355db0bfb1b6b972075582471bc4956d8d9e176e"
+          },
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7013",

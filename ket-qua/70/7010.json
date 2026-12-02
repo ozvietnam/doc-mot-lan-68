@@ -184,7 +184,93 @@
         ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7611",
+        "tenNhom": "Các loại bể chứa, két, bình chứa và các loại tương tự, dùng để chứa các loại vật liệu (trừ khí nén hoặc khí hóa lỏng), có dung tích trên 300 lít, bằng nhôm, đã hoặc chưa lót hoặc cách nhiệt, nhưng chưa lắp ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+        "lyDo": "Nhóm 76.11 là bể chứa, két, bình chứa bằng nhôm dung tích > 300 lít (Chương 76), khác vật liệu hoàn toàn với chai, lọ, bình, ống bằng thủy tinh thuộc nhóm 70.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7611#1",
+            "trich": "Các loại bể chứa, két, bình chứa và các loại tương tự, dùng để chứa các loại vật liệu (trừ khí nén hoặc khí hóa lỏng), có dung tích trên 300 lít, bằng nhôm, đã hoặc chưa lót hoặc cách nhiệt, nhưng chưa lắp ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+            "vanTay": "1b27fcb93eb113561ce8ced4b9ac5341a2e1725c0045ccb12af951a25890349f"
+          },
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7309",
+        "tenNhom": "Các loại bể chứa, két, bình chứa và các thùng chứa tương tự dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, có dung tích trên 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được lắp ráp với thiết bị cơ khí hoặc thiết bị nhiệt",
+        "lyDo": "Nhóm 73.09 là bể chứa, két, bình chứa bằng sắt hoặc thép dung tích > 300 lít (Chương 73), khác vật liệu hoàn toàn với chai, lọ, bình chứa bằng thủy tinh thuộc nhóm 70.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7309#1",
+            "trich": "Các loại bể chứa, két, bình chứa và các thùng chứa tương tự dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, có dung tích trên 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được lắp ráp với thiết bị cơ khí hoặc thiết bị nhiệt",
+            "vanTay": "28407ffb1961ae7643e33f877a3813a01aae675236d7ccda6bc970c0f6f6e0e0"
+          },
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7310",
+        "tenNhom": "Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+        "lyDo": "Nhóm 73.10 là két, thùng phuy, lon, hộp bằng sắt hoặc thép dung tích <= 300 lít (Chương 73), khác vật liệu hoàn toàn với chai, lọ, bình bằng thủy tinh thuộc nhóm 70.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7310#1",
+            "trich": "Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+            "vanTay": "a77c59d77ba98398e86d503237bc533fd71dc980afe746a7fd63f12dd04b9f51"
+          },
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7612",
+        "tenNhom": "Thùng phuy, thùng hình trống, lon, hộp và các loại đồ chứa tương tự (kể cả các loại thùng chứa hình ống cứng hoặc có thể xếp lại được), dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), dung tích không quá 300 lít, đã hoặc chưa lót hoặc cách nhiệt, nhưng chưa lắp ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+        "lyDo": "Nhóm 76.12 là thùng phuy, lon, hộp, đồ chứa bằng nhôm dung tích <= 300 lít (Chương 76), khác vật liệu hoàn toàn với chai, lọ, bình bằng thủy tinh thuộc nhóm 70.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7612#1",
+            "trich": "Thùng phuy, thùng hình trống, lon, hộp và các loại đồ chứa tương tự (kể cả các loại thùng chứa hình ống cứng hoặc có thể xếp lại được), dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), dung tích không quá 300 lít, đã hoặc chưa lót hoặc cách nhiệt, nhưng chưa lắp ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+            "vanTay": "98ec213d6a975087933a3ecb93b57047866402c837ab163d09b6766853057747"
+          },
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7311",
+        "tenNhom": "Các loại thùng chứa khí nén hoặc khí hóa lỏng, bằng sắt hoặc thép",
+        "lyDo": "Nhóm 73.11 là thùng chứa khí nén hoặc khí hóa lỏng bằng sắt hoặc thép (Chương 73), khác vật liệu hoàn toàn với đồ chứa vận chuyển/đóng gói bằng thủy tinh thuộc nhóm 70.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7311#1",
+            "trich": "Các loại thùng chứa khí nén hoặc khí hóa lỏng, bằng sắt hoặc thép",
+            "vanTay": "5161fa4f0f1d45061843ac84fa64c4f028931dfa61336e9414d64a60c8ad8f39"
+          },
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7010",

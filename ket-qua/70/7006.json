@@ -166,9 +166,105 @@
             "vanTay": "cc7bba151586430c93fd1d6827bdc120fdf289e49f3271d45fc295b6bc5e26cd"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3701",
+        "tenNhom": "Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+        "phanRanh": "Kính thuộc 70.03–70.05 đã gia công cạnh, khắc, khoan, tráng men nhưng chưa phủ lớp nhạy sáng ảnh thuộc 70.06; các tấm kính ảnh dạng phẳng đã phủ lớp chất nhạy sáng chưa phơi sáng thuộc Chương 37 (nhóm 37.01) theo nhom:7006:ct:10#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:3701#1",
+            "trich": "Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+            "vanTay": "7100a4a54975bb8c85a68da4d4190717c2e4bec38665a2cd430150e02cfc6671"
+          },
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          },
+          {
+            "idCau": "nhom:7006:ct:10#1",
+            "trich": "Các tấm kính ảnh (đã phủ lớp nhạy sáng, được phơi sáng hoặc được tráng) thuộc Chương 37. ",
+            "vanTay": "aebeda8fa82f9a278f424c6b64dbd73452a669e35df0e139e7229659953ccba0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3705",
+        "tenNhom": "Tấm và phim để tạo ảnh, đã phơi sáng và đã tráng, trừ phim dùng trong điện ảnh",
+        "phanRanh": "Các tấm kính ảnh đã phơi sáng và đã tráng thuộc nhóm 37.05 (Chương 37), bị loại khỏi nhóm 70.06 theo nhom:7006:ct:10#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:3705#1",
+            "trich": "Tấm và phim để tạo ảnh, đã phơi sáng và đã tráng, trừ phim dùng trong điện ảnh",
+            "vanTay": "8f8fc2ada1ecce8c227645d2b35e5671ff4887fd5026155f013755f8e4068431"
+          },
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          },
+          {
+            "idCau": "nhom:7006:ct:10#1",
+            "trich": "Các tấm kính ảnh (đã phủ lớp nhạy sáng, được phơi sáng hoặc được tráng) thuộc Chương 37. ",
+            "vanTay": "aebeda8fa82f9a278f424c6b64dbd73452a669e35df0e139e7229659953ccba0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "phanRanh": "Kính tấm 70.03–70.05 đã uốn cong, gia công cạnh, khắc, khoan, tráng men hoặc gia công khác (chưa lắp khung/vật liệu khác) thuộc 70.06; dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh chưa gia công quang học thuộc 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3702",
+        "tenNhom": "Phim để tạo ảnh ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng",
+        "lyDo": "Nhóm 37.02 là phim nhạy sáng dạng cuộn chưa phơi sáng (Chương 37), không phải kính dạng tấm thuộc nhóm 70.06.",
+        "canCu": [
+          {
+            "idCau": "bieu:3702#1",
+            "trich": "Phim để tạo ảnh ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng",
+            "vanTay": "100f30fb1ef833dd83f59d78427dc65abee2fdab5b946f017b6fae7ac5c0212f"
+          },
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3703",
+        "tenNhom": "Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+        "lyDo": "Nhóm 37.03 là giấy, bìa và vật liệu dệt nhạy sáng chưa phơi sáng (Chương 37), khác vật liệu hoàn toàn với kính đã gia công thuộc nhóm 70.06.",
+        "canCu": [
+          {
+            "idCau": "bieu:3703#1",
+            "trich": "Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+            "vanTay": "9bdd6f0796f9801ac4ebd9ce688f4e5dc321d4d1244e3d4615fbd7f4346852f7"
+          },
+          {
+            "idCau": "bieu:7006#1",
+            "trich": "Kính thuộc các nhóm 70.03, 70.04 hoặc 70.05, đã uốn cong, gia công cạnh, khắc, khoan, tráng hoặc gia công cách khác, nhưng chưa làm khung hoặc lắp với các vật liệu khác",
+            "vanTay": "2247caf556a3f2113da67b2b6d2301f44347f3cdfca9eb8d5a336f07a538cc22"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:700600",

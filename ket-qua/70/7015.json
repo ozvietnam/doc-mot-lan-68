@@ -156,9 +156,93 @@
             "vanTay": "83e7dfc1d59336ca3371f9b6dc1f7120d39bdb99b0310684954fdf57a8836166"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "phanRanh": "Kính đồng hồ và kính mắt cong, uốn, rỗng chưa gia công quang học thuộc 70.15 (loại trừ khỏi 70.14 theo nhom:7014:ct:11#1); ngược lại các bộ phận quang học bằng thủy tinh thuộc 70.14 bị loại khỏi 70.15 theo nhom:7015:ct:16#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "nhom:7015:ct:16#1",
+            "trich": "(b) Các bộ phận quang học thuộc nhóm 70.14.",
+            "vanTay": "8cae10d7603b262aa6be32f5d9c688c3c565d170e8891b54051a22c310738785"
+          },
+          {
+            "idCau": "nhom:7014:ct:11#1",
+            "trich": "(a) Các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh (chưa được gia công về mặt quang học) (xem Chú giải cho nhóm 70.15).",
+            "vanTay": "e015a0246c8885aa18199f7182f9c3524e13d7b8e7633d4952d9cbeaafe06c04"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7016",
+        "tenNhom": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+        "lyDo": "Nhóm 70.16 là khối lát, gạch, tấm thủy tinh dùng trong xây dựng và thủy tinh đa bào (chuong:70:kq:16#1), khác hoàn toàn với kính đồng hồ và kính mắt cong/uốn/rỗng thuộc nhóm 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          },
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "chuong:70:kq:16#1",
+            "trich": "Đối với thủy tinh đa bào, xem Chú giải Chi tiết của nhóm 70.16.",
+            "vanTay": "b027785c968aedbd3c289314e40af0b86a2a4dc3c46b35201d111753303049fe"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7020",
+        "tenNhom": "Các sản phẩm khác bằng thủy tinh",
+        "lyDo": "Nhóm 70.20 là nhóm vét các sản phẩm khác bằng thủy tinh (như chữ cái, bảng hiệu, ruột phích chân không), chỉ áp dụng khi hàng không thuộc phạm vi kính đồng hồ/kính mắt/hình cầu rỗng của nhóm 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7020#1",
+            "trich": "Các sản phẩm khác bằng thủy tinh",
+            "vanTay": "645d630ceb7be8fe0f084e97514bdc6158126297b2cdfd5a3686396b89915ac6"
+          },
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9025",
+        "tenNhom": "Tỷ trọng kế và các dụng cụ đo dạng nổi tương tự, nhiệt kế, hỏa kế, khí áp kế, ẩm kế, có hoặc không ghi, và tổ hợp của chúng",
+        "lyDo": "Nhóm 90.25 là nhiệt kế, tỷ trọng kế, khí áp kế hoàn chỉnh thuộc Chương 90; còn nhóm 70.15 chỉ bao gồm mặt kính cong/uốn/rỗng chưa gia công quang học lắp cho đồng hồ hoặc dụng cụ đo.",
+        "canCu": [
+          {
+            "idCau": "bieu:9025#1",
+            "trich": "Tỷ trọng kế và các dụng cụ đo dạng nổi tương tự, nhiệt kế, hỏa kế, khí áp kế, ẩm kế, có hoặc không ghi, và tổ hợp của chúng",
+            "vanTay": "c2999b95f2ce46554eabff58052cfa28f133a697053a5bf7380a7d8edd08603f"
+          },
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7015",

@@ -103,9 +103,93 @@
             "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
           }
         ]
+      },
+      {
+        "nhom": "bieu:6909",
+        "tenNhom": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+        "phanRanh": "Thiết bị vệ sinh cố định lắp đặt vào hệ thống cấp thoát nước (bồn rửa, chậu rửa, bồn tắm, bệ xí, bồn tiểu) bằng gốm sứ thuộc 69.10; đồ gốm sứ dùng trong phòng thí nghiệm, hóa học, kỹ thuật và máng/chậu nông nghiệp thuộc 69.09.",
+        "canCu": [
+          {
+            "idCau": "bieu:6909#1",
+            "trich": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+            "vanTay": "e0b98bf1733a921fc1eae7da622aeb0c8dba95513289b1b21cbc587a8d32cd50"
+          },
+          {
+            "idCau": "bieu:6910#1",
+            "trich": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+            "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
+          },
+          {
+            "idCau": "nhom:6909:ct:1#1",
+            "trich": "Nhóm này gồm toàn bộ các sản phẩm khác nhau thường được làm từ gốm đã được thủy tinh hóa (đồ gốm, sứ hoặc đồ sứ, gốm steatit, v.v) đã tráng men hoặc chưa tráng men. ",
+            "vanTay": "2e8b525ac5c45418c3bede04b3c7ac404f042876fcadf8b335b4d9817234c21b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6907",
+        "tenNhom": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+        "phanRanh": "Thiết bị vệ sinh cố định bằng gốm sứ thuộc 69.10; phiến lát đường, gạch lát nền và gạch ốp tường bằng gốm sứ (kể cả ốp lát nhà vệ sinh) thuộc 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          },
+          {
+            "idCau": "bieu:6910#1",
+            "trich": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+            "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
+          },
+          {
+            "idCau": "nhom:6907:ct:1#1",
+            "trich": "Nhóm này bao gồm phiến lát đường và tấm lát bằng gốm, sứ, bao gồm cả gạch lát nền, thường được sử dụng để lát hoặc ốp tường, lát nền và lòng lò, v.v.",
+            "vanTay": "cdb78a963b5d7705785840e86408ae89eea04aec5a77c40c65baf006e23a6bde"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6914",
+        "tenNhom": "Các sản phẩm bằng gốm, sứ khác",
+        "phanRanh": "Thiết bị vệ sinh cố định bằng gốm sứ thuộc 69.10; các sản phẩm gốm sứ khác không phải thiết bị vệ sinh cố định (và không thuộc các nhóm 69.04–69.13) xếp vào nhóm vét 69.14 theo Chú giải 1(a) Chương 69.",
+        "canCu": [
+          {
+            "idCau": "bieu:6914#1",
+            "trich": "Các sản phẩm bằng gốm, sứ khác",
+            "vanTay": "937c1b9109cdea39f52455be7f97d18575892e73bce58209eebe349b88c05476"
+          },
+          {
+            "idCau": "bieu:6910#1",
+            "trich": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+            "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
+          },
+          {
+            "idCau": "chuong:69:cg:1:a#1",
+            "trich": "(a) Các nhóm từ 69.04 đến 69.14 chỉ áp dụng đối với những sản phẩm như vậy trừ những sản phẩm được phân loại trong các nhóm từ 69.01 đến 69.03;",
+            "vanTay": "db7c30551c639a4311078068995581ceea759155279900243fed289d0965913d"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "lyDo": "Nhóm 32.07 là men sứ, men kính và chất màu pha chế ở dạng nguyên liệu tráng phủ (Chương 32), không phải thiết bị vệ sinh hoàn chỉnh bằng gốm sứ đã nung thuộc nhóm 69.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          },
+          {
+            "idCau": "bieu:6910#1",
+            "trich": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+            "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:6910",

@@ -70,8 +70,54 @@
         ]
       }
     ],
-    "canhTranh": [],
-    "khongCanhTranh": [],
+    "canhTranh": [
+      {
+        "nhom": "bieu:8540",
+        "tenNhom": "Đèn điện tử và ống điện tử dùng nhiệt điện tử, ca-tốt lạnh hoặc ca-tốt quang điện (ví dụ, đèn điện tử và ống đèn chân không hoặc nạp khí hoặc hơi, đèn và ống điện tử chỉnh lưu hồ quang thủy ngân, ống điện tử dùng tia ca-tốt, ống điện tử camera truyền hình)",
+        "phanRanh": "Vỏ thủy tinh dạng bầu, dạng ống để mở (chưa có phụ kiện lắp ráp) và bộ phận thủy tinh như tấm chắn/hình nón vỏ ống tia catốt thuộc 70.11 (nhom:8540:ct:18#1); bóng/vỏ đã bịt kín hoặc gắn bộ phận phụ trợ của đèn/ống điện tử thuộc 85.40 theo nhom:7011:ct:10#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:8540#1",
+            "trich": "Đèn điện tử và ống điện tử dùng nhiệt điện tử, ca-tốt lạnh hoặc ca-tốt quang điện (ví dụ, đèn điện tử và ống đèn chân không hoặc nạp khí hoặc hơi, đèn và ống điện tử chỉnh lưu hồ quang thủy ngân, ống điện tử dùng tia ca-tốt, ống điện tử camera truyền hình)",
+            "vanTay": "48cb92f14727d72bf1ef27f10e35f28f166ccea49449421e654a92a160205f78"
+          },
+          {
+            "idCau": "bieu:7011#1",
+            "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+            "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+          },
+          {
+            "idCau": "nhom:7011:ct:10#1",
+            "trich": "(b) Bóng dạng bầu, dạng ống và vỏ bóng đèn, kín hoặc có các bộ phận phụ trợ, và đèn dạng bầu, dạng ống và đèn điện tử đã hoàn thiện (xem nhóm 85.39, 85.40, 90.22,...).",
+            "vanTay": "aed53da5ea40f0edb180e75ced2c477ea6cd622eeb034853c09e0a45c24e6778"
+          },
+          {
+            "idCau": "nhom:8540:ct:18#1",
+            "trich": "(a) Các tấm chắn và vật hình nón bằng thủy tinh của vỏ các ống tia catốt (nhóm 70.11).",
+            "vanTay": "120513c1f679fb9bca454300209874d7ac78a27518205f38c39ff9f636847daa"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8475",
+        "tenNhom": "Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh; máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh",
+        "lyDo": "Nhóm 84.75 là máy để lắp ráp đèn điện/đèn điện tử hoặc máy sản xuất/gia công nóng thủy tinh (Chương 84), là thiết bị sản xuất chứ không phải vỏ bóng đèn thủy tinh thuộc nhóm 70.11.",
+        "canCu": [
+          {
+            "idCau": "bieu:8475#1",
+            "trich": "Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh; máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh",
+            "vanTay": "a5b1332d53b17c8914de6a2b355db0bfb1b6b972075582471bc4956d8d9e176e"
+          },
+          {
+            "idCau": "bieu:7011#1",
+            "trich": "Vỏ bóng đèn thủy tinh (kể cả bóng dạng bầu và dạng ống), dạng hở, và các bộ phận bằng thủy tinh của vỏ bóng đèn, chưa có các bộ phận lắp ghép, dùng cho đèn điện và các nguồn sáng, ống đèn tia ca-tốt hoặc các loại tương tự",
+            "vanTay": "dbbd3f5459cf2c8d2ab07941e3d632a0a8c1894eb12bab8473b366910e4506ab"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7011",

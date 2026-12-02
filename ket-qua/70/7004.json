@@ -120,9 +120,188 @@
             "vanTay": "54f0b3d2a1a95f40bcb3d3bbed0ae73eadd06d1747d055b0889d96f166d71009"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7015",
+        "tenNhom": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+        "phanRanh": "Kính kéo/thổi dạng tấm trước khi đổ khuôn hoặc uốn thành kính đồng hồ/kính mắt thuộc 70.04 (nhom:7015:ct:13#2); đã uốn, tạo cong hoặc đổ khuôn làm kính đồng hồ/kính mắt chưa gia công quang học thuộc 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7015:ct:13#2",
+            "trich": "Trước khi đổ khuôn, dạng kính này tùy theo sẽ thuộc nhóm 70.03, 70.04, 70.05 hoặc 70.06.",
+            "vanTay": "56a402ce7fbea2fed32654392d703b1ad39f3cffbe6d0e5fbae52c8e69abfdcc"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7007",
+        "tenNhom": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+        "phanRanh": "Kính kéo/thổi dạng tấm chưa mài đánh bóng và chưa gia công cách khác thuộc 70.04; đã tôi nhiệt hoặc dán nhiều lớp thành kính an toàn bị loại khỏi 70.04 (nhom:7004:ct:5#1) sang nhóm 70.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7004:ct:5#1",
+            "trich": "Nhóm này không bao gồm loại kính kéo và kính thổi đã được mài, mài bóng bề mặt hoặc gia công cách khác (xem Chú giải Chi tiết các nhóm 70.05, 70.06, 70.09,...).",
+            "vanTay": "54f0b3d2a1a95f40bcb3d3bbed0ae73eadd06d1747d055b0889d96f166d71009"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "phanRanh": "Kính kéo/thổi dạng tấm chưa gia công thuộc 70.04; dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh đã tạo hình (nhưng chưa gia công quang học) thuộc 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7004:ct:5#1",
+            "trich": "Nhóm này không bao gồm loại kính kéo và kính thổi đã được mài, mài bóng bề mặt hoặc gia công cách khác (xem Chú giải Chi tiết các nhóm 70.05, 70.06, 70.09,...).",
+            "vanTay": "54f0b3d2a1a95f40bcb3d3bbed0ae73eadd06d1747d055b0889d96f166d71009"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9001",
+        "tenNhom": "Sợi quang và bó sợi quang; cáp sợi quang trừ các loại thuộc nhóm 85.44; vật liệu phân cực dạng tấm và lá; thấu kính (kể cả thấu kính áp tròng), lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, chưa lắp ráp, trừ loại bằng thủy tinh chưa gia công về mặt quang học",
+        "phanRanh": "Kính kéo/thổi dạng tấm chưa gia công quang học thuộc 70.04; bộ phận quang học bằng thủy tinh đã gia công về mặt quang học (chưa lắp ráp) thuộc nhóm 90.01 (Chương 90).",
+        "canCu": [
+          {
+            "idCau": "bieu:9001#1",
+            "trich": "Sợi quang và bó sợi quang; cáp sợi quang trừ các loại thuộc nhóm 85.44; vật liệu phân cực dạng tấm và lá; thấu kính (kể cả thấu kính áp tròng), lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, chưa lắp ráp, trừ loại bằng thủy tinh chưa gia công về mặt quang học",
+            "vanTay": "fd8967b936a86b56806579026279b4dcfbdc66d6c307a1e7a3aa9cafaf2ed0fa"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7004:ct:5#1",
+            "trich": "Nhóm này không bao gồm loại kính kéo và kính thổi đã được mài, mài bóng bề mặt hoặc gia công cách khác (xem Chú giải Chi tiết các nhóm 70.05, 70.06, 70.09,...).",
+            "vanTay": "54f0b3d2a1a95f40bcb3d3bbed0ae73eadd06d1747d055b0889d96f166d71009"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9002",
+        "tenNhom": "Thấu kính, lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, đã lắp ráp, là các bộ phận hoặc phụ kiện để lắp ráp cho các dụng cụ hoặc thiết bị, trừ loại làm bằng thủy tinh chưa được gia công quang học",
+        "phanRanh": "Kính kéo/thổi dạng tấm chưa gia công thuộc 70.04; thấu kính, lăng kính, gương và bộ phận quang học đã gia công quang học và đã lắp ráp thuộc nhóm 90.02 (Chương 90).",
+        "canCu": [
+          {
+            "idCau": "bieu:9002#1",
+            "trich": "Thấu kính, lăng kính, gương và các bộ phận quang học khác, bằng vật liệu bất kỳ, đã lắp ráp, là các bộ phận hoặc phụ kiện để lắp ráp cho các dụng cụ hoặc thiết bị, trừ loại làm bằng thủy tinh chưa được gia công quang học",
+            "vanTay": "60ea7ddfe2766c8027615e5061c07c828c68aa9bec42bd242992c6f0f9e9a8c1"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          },
+          {
+            "idCau": "nhom:7004:ct:5#1",
+            "trich": "Nhóm này không bao gồm loại kính kéo và kính thổi đã được mài, mài bóng bề mặt hoặc gia công cách khác (xem Chú giải Chi tiết các nhóm 70.05, 70.06, 70.09,...).",
+            "vanTay": "54f0b3d2a1a95f40bcb3d3bbed0ae73eadd06d1747d055b0889d96f166d71009"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:9004",
+        "tenNhom": "Kính đeo, kính bảo hộ và các loại tương tự, kính thuốc, kính bảo vệ mắt hoặc loại khác",
+        "lyDo": "Nhóm 90.04 là kính đeo mắt, kính bảo hộ hoàn chỉnh đã lắp gọng (Chương 90), khác cấp độ gia công với kính kéo/thổi dạng tấm nguyên liệu thuộc nhóm 70.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:9004#1",
+            "trich": "Kính đeo, kính bảo hộ và các loại tương tự, kính thuốc, kính bảo vệ mắt hoặc loại khác",
+            "vanTay": "c3474b0651110b4347f9138aeca1d0ca9d06d0f2b0b8a120e6cafcd47c848f5c"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9003",
+        "tenNhom": "Khung và gọng cho kính đeo, kính bảo hộ hoặc các loại tương tự, và các bộ phận của chúng",
+        "lyDo": "Nhóm 90.03 là khung và gọng kính đeo mắt (Chương 90), không phải kính kéo hoặc kính thổi dạng tấm thuộc nhóm 70.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:9003#1",
+            "trich": "Khung và gọng cho kính đeo, kính bảo hộ hoặc các loại tương tự, và các bộ phận của chúng",
+            "vanTay": "97af5f52714a86b2b1395c2d83e48bf719fb885123cf97c6c4410041fdd74cbc"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9012",
+        "tenNhom": "Kính hiển vi trừ kính hiển vi quang học; thiết bị nhiễu xạ",
+        "lyDo": "Nhóm 90.12 là kính hiển vi không quang học (như hiển vi điện tử/proton) và thiết bị nhiễu xạ (Chương 90), không liên quan đến kính kéo/thổi dạng tấm thuộc nhóm 70.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:9012#1",
+            "trich": "Kính hiển vi trừ kính hiển vi quang học; thiết bị nhiễu xạ",
+            "vanTay": "0580cff891c32dd45a37d4e85d4671750751db9dd9d8097309da02978cefc890"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2506",
+        "tenNhom": "Thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đẽo thô hoặc mới chỉ được cắt, bằng cưa hoặc cách khác, thành khối hoặc tấm hình chữ nhật (kể cả hình vuông)",
+        "lyDo": "Nhóm 25.06 là khoáng thạch anh và quartzite tự nhiên (Chương 25), không phải kính kéo hoặc kính thổi dạng tấm thuộc nhóm 70.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2506#1",
+            "trich": "Thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đẽo thô hoặc mới chỉ được cắt, bằng cưa hoặc cách khác, thành khối hoặc tấm hình chữ nhật (kể cả hình vuông)",
+            "vanTay": "be9a4e7a49416f61e21c4eb5812aecae7299ed362d500e977307160a0ac888e6"
+          },
+          {
+            "idCau": "bieu:7004#1",
+            "trich": "Kính kéo và kính thổi, ở dạng tấm, đã hoặc chưa tráng lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu, nhưng chưa gia công cách khác",
+            "vanTay": "862da7fe37e3a92b4289c9da3367bf6a6ffd6bb417208202d0f215b2ba7b3bf5"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7004",

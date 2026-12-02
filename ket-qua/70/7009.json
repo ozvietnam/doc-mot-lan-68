@@ -162,9 +162,100 @@
             "vanTay": "238ee7d63e7e45ac93f31ba27c95a397243c5a3ff9d95fe39e78be50413591fa"
           }
         ]
+      },
+      {
+        "nhom": "bieu:8306",
+        "tenNhom": "Chuông, chuông đĩa và các loại tương tự, không dùng điện, bằng kim loại cơ bản; tượng nhỏ và đồ trang trí khác, bằng kim loại cơ bản; khung ảnh, khung tranh hoặc các loại khung tương tự, bằng kim loại cơ bản; gương bằng kim loại cơ bản",
+        "phanRanh": "Khung ảnh/tranh bằng kim loại cơ bản ghép kính phẳng thuộc nhóm 83.06, nhưng nếu khung kim loại cơ bản đã lắp gương thủy tinh thì bị loại khỏi 83.06 và xếp vào nhóm 70.09 theo nhom:8306:ct:22#3.",
+        "canCu": [
+          {
+            "idCau": "bieu:8306#1",
+            "trich": "Chuông, chuông đĩa và các loại tương tự, không dùng điện, bằng kim loại cơ bản; tượng nhỏ và đồ trang trí khác, bằng kim loại cơ bản; khung ảnh, khung tranh hoặc các loại khung tương tự, bằng kim loại cơ bản; gương bằng kim loại cơ bản",
+            "vanTay": "ddce0ec2a360e2a7ae19389644fb80ae19bc6d3a71f40be896b0da7ab3d14209"
+          },
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          },
+          {
+            "idCau": "nhom:8306:ct:22#3",
+            "trich": "Nhóm nhỏ này bao gồm cả khung ghép với kính phẳng, nhưng nếu khung bằng kim loại đã lắp gương thì bị loại trừ (nhóm 70.09)",
+            "vanTay": "97db715524b5c1138ea48f55407715b5e4fcc6dcc94953aaf35de7ea06981d32"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7014",
+        "tenNhom": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+        "phanRanh": "Gương thủy tinh (có hoặc không có khung) chưa gia công quang học thuộc 70.09; dụng cụ tín hiệu và bộ phận quang học bằng thủy tinh (như thấu kính/lăng kính đèn hiệu) chưa gia công quang học thuộc 70.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:7014#1",
+            "trich": "Dụng cụ tín hiệu bằng thủy tinh và các bộ phận quang học bằng thủy tinh (trừ những sản phẩm thuộc nhóm 70.15), chưa được gia công về mặt quang học",
+            "vanTay": "b312533d81692ab63eda60c8a3b63ec94cdf419604879597ea4be58213e76cb6"
+          },
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7015",
+        "tenNhom": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+        "phanRanh": "Gương thủy tinh (có lớp phản xạ kim loại) thuộc 70.09; kính đồng hồ và kính mắt cong, uốn, rỗng chưa gia công quang học (không phải gương) thuộc 70.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          },
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7308",
+        "tenNhom": "Các kết cấu (trừ nhà lắp ghép thuộc nhóm 94.06) và các bộ phận rời của các kết cấu (ví dụ, cầu và nhịp cầu, cửa cống, tháp, cột lưới, mái nhà, khung mái, cửa ra vào, cửa sổ, và các loại khung cửa, ngưỡng cửa ra vào, cửa chớp, lan can, cột trụ và các loại cột khác), bằng sắt hoặc thép; tấm, thanh, góc, khuôn, hình, ống và các loại tương tự, đã được gia công để dùng làm kết cấu, bằng sắt hoặc thép",
+        "lyDo": "Nhóm 73.08 là các kết cấu và bộ phận kết cấu bằng sắt hoặc thép (Chương 73), không phải gương thủy tinh (có hoặc không có khung) thuộc nhóm 70.09.",
+        "canCu": [
+          {
+            "idCau": "bieu:7308#1",
+            "trich": "Các kết cấu (trừ nhà lắp ghép thuộc nhóm 94.06) và các bộ phận rời của các kết cấu (ví dụ, cầu và nhịp cầu, cửa cống, tháp, cột lưới, mái nhà, khung mái, cửa ra vào, cửa sổ, và các loại khung cửa, ngưỡng cửa ra vào, cửa chớp, lan can, cột trụ và các loại cột khác), bằng sắt hoặc thép; tấm, thanh, góc, khuôn, hình, ống và các loại tương tự, đã được gia công để dùng làm kết cấu, bằng sắt hoặc thép",
+            "vanTay": "e146ae058d029263e6e7c81be33b5be6dbe050a76372ec18f4e27f8edaa2b63d"
+          },
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8426",
+        "tenNhom": "Cổng trục của tàu thủy; cần trục, kể cả cần trục cáp; khung nâng di động, xe chuyên chở kiểu khung đỡ cột chống và xe công xưởng có lắp cần cẩu",
+        "lyDo": "Nhóm 84.26 là cổng trục, cần trục và khung nâng cơ khí (Chương 84), không cạnh tranh với gương thủy tinh thuộc nhóm 70.09.",
+        "canCu": [
+          {
+            "idCau": "bieu:8426#1",
+            "trich": "Cổng trục của tàu thủy; cần trục, kể cả cần trục cáp; khung nâng di động, xe chuyên chở kiểu khung đỡ cột chống và xe công xưởng có lắp cần cẩu",
+            "vanTay": "3ffd969fe22abbd031bf66d3c97aa51a9dc8abf69f839f389030c824845b7c82"
+          },
+          {
+            "idCau": "bieu:7009#1",
+            "trich": "Gương thủy tinh, có hoặc không có khung, kể cả gương chiếu hậu",
+            "vanTay": "f9544592445b8912d906ae60121634b90067c0336152c911caf47e6f2ccf03d4"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7009",

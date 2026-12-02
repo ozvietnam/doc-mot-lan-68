@@ -169,9 +169,115 @@
             "vanTay": "2676ff28550cf42f5dae0f51ad6654aba19ec4b29b099400f9f2533270f6c529"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Frit thủy tinh và thủy tinh khác ở dạng bột, hạt hoặc mảnh thuộc nhóm 32.07 (Chú giải 1(a) Chương 70); khi ở dạng bi, thanh, que hoặc ống chưa gia công (trừ dạng bột, hạt, mảnh) thì bị loại khỏi 32.07 và xếp vào 70.02 theo nhom:3207:ct:11#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          },
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          },
+          {
+            "idCau": "chuong:70:cg:1:a#1",
+            "trich": "(a) Hàng hóa thuộc nhóm 32.07 (ví dụ, men kính và men sứ, frit thủy tinh, thủy tinh khác ở dạng bột, hạt hoặc vẩy);",
+            "vanTay": "89d56398e495d3b51cfc8c942a82828b1d63824c2ec508bef8729cce390630df"
+          },
+          {
+            "idCau": "nhom:3207:ct:11#1",
+            "trich": "Khi các sản phẩm đã được mô tả ở đoạn (5) ở trên là ở dạng khác trừ các dạng bột, hạt hoặc mảnh, chúng bị loại trừ, và thường được xếp vào Chương 70. ",
+            "vanTay": "d65bb44a0b1cd7e7ce8cccb608b31b959974b4c75bd66bfcc5bddc68085444c2"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7017",
+        "tenNhom": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+        "phanRanh": "Thanh, que, ống thủy tinh chưa gia công thuộc 70.02; khi đã gia công thành thành phẩm hoặc bộ phận có thể nhận biết dùng cho phòng thí nghiệm, vệ sinh hoặc dược phẩm thì bị loại khỏi 70.02 (nhom:7002:ct:5#1) sang nhóm 70.17.",
+        "canCu": [
+          {
+            "idCau": "bieu:7017#1",
+            "trich": "Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm, đã hoặc chưa được chia độ hoặc định cỡ",
+            "vanTay": "94caf12c4fb8c97ab6d432758dc293f87f7575089e2ca2cf7fe11ab24553d240"
+          },
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          },
+          {
+            "idCau": "nhom:7002:ct:5#1",
+            "trich": "Nhóm này không bao gồm các thành phẩm hoặc bộ phận của các thành phẩm có thể nhận biết được ở dạng hình cầu, dạng thanh và ống, chúng được phân loại theo nhóm thích hợp (ví dụ, nhóm 70.11, 70.17, 70.18 hoặc Chương 90). ",
+            "vanTay": "201591dace5247176931972655bcfcc481c62f2819a8f8a87923c212e13717db"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7013",
+        "tenNhom": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+        "phanRanh": "Thủy tinh ở dạng bi, thanh, que, ống chưa gia công thuộc 70.02; thành phẩm bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, văn phòng, trang trí nội thất bằng thủy tinh (kể cả pha lê chì theo Chú giải phân nhóm 1 Chương 70) thuộc nhóm 70.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          },
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          },
+          {
+            "idCau": "nhom:7002:ct:5#1",
+            "trich": "Nhóm này không bao gồm các thành phẩm hoặc bộ phận của các thành phẩm có thể nhận biết được ở dạng hình cầu, dạng thanh và ống, chúng được phân loại theo nhóm thích hợp (ví dụ, nhóm 70.11, 70.17, 70.18 hoặc Chương 90). ",
+            "vanTay": "201591dace5247176931972655bcfcc481c62f2819a8f8a87923c212e13717db"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7604",
+        "tenNhom": "Nhôm ở dạng thanh, que và hình",
+        "lyDo": "Nhóm 76.04 là nhôm ở dạng thanh, que và dạng hình (Chương 76), khác vật liệu hoàn toàn với thủy tinh dạng bi, thanh, que, ống chưa gia công thuộc nhóm 70.02.",
+        "canCu": [
+          {
+            "idCau": "bieu:7604#1",
+            "trich": "Nhôm ở dạng thanh, que và hình",
+            "vanTay": "e1c86d1d4105e4cb6822027a316d6d69fb63ed69b43488ed8e336990c61e2950"
+          },
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9619",
+        "tenNhom": "Băng vệ sinh (miếng) và băng vệ sinh dạng ống (tampon), khăn (bỉm), tã lót và các vật phẩm tương tự, bằng mọi vật liệu",
+        "lyDo": "Nhóm 96.19 là băng vệ sinh, tampon và tã bỉm (Chương 96), không liên quan về vật liệu hay công dụng với thủy tinh dạng bi, thanh, que, ống chưa gia công thuộc nhóm 70.02.",
+        "canCu": [
+          {
+            "idCau": "bieu:9619#1",
+            "trich": "Băng vệ sinh (miếng) và băng vệ sinh dạng ống (tampon), khăn (bỉm), tã lót và các vật phẩm tương tự, bằng mọi vật liệu",
+            "vanTay": "9554f5e310248971e536feb1dc255481da0b2bb211a7dd1d5842c13cd27b1127"
+          },
+          {
+            "idCau": "bieu:7002#1",
+            "trich": "Thủy tinh ở dạng hình cầu (trừ loại vi cầu thủy tinh thuộc nhóm 70.18), dạng thanh hoặc ống, chưa gia công",
+            "vanTay": "d7b3e51bb1e5f946b096059b06d77c7496ab585800d1d3cc3a9a18afccd0f1de"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7002",

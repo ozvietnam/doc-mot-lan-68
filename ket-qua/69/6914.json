@@ -196,6 +196,28 @@
             "vanTay": "473d30a1ade01e88a7871ae134f4d5809f96386b799e92b4fdf1bae45499bbab"
           }
         ]
+      },
+      {
+        "nhom": "bieu:9506",
+        "tenNhom": "Dụng cụ và thiết bị dùng cho tập luyện thể chất nói chung, thể dục, điền kinh, các môn thể thao khác (kể cả bóng bàn) hoặc trò chơi ngoài trời, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này; bể bơi và bể bơi nông (paddling pools)",
+        "phanRanh": "Dụng cụ, thiết bị tập luyện thể chất và thể thao bằng bất kỳ vật liệu nào (kể cả bằng gốm sứ) thuộc nhóm 95.06 (Chương 95), không xếp vào nhóm vét 69.14.",
+        "canCu": [
+          {
+            "idCau": "bieu:9506#1",
+            "trich": "Dụng cụ và thiết bị dùng cho tập luyện thể chất nói chung, thể dục, điền kinh, các môn thể thao khác (kể cả bóng bàn) hoặc trò chơi ngoài trời, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này; bể bơi và bể bơi nông (paddling pools)",
+            "vanTay": "8fb32b0556dca22261359c759a2d0a11fef337249941f58ddf7d78d2de94ec38"
+          },
+          {
+            "idCau": "bieu:6914#1",
+            "trich": "Các sản phẩm bằng gốm, sứ khác",
+            "vanTay": "937c1b9109cdea39f52455be7f97d18575892e73bce58209eebe349b88c05476"
+          },
+          {
+            "idCau": "chuong:69:cg:2:l#1",
+            "trich": "(l) Các sản phẩm thuộc nhóm 96.06 (ví dụ, khuy) hoặc thuộc nhóm 96.14 (ví dụ, tẩu hút thuốc); ",
+            "vanTay": "9fb4dcb52dc944910df09c5438a305ddf3d0b18bce79fa1f7b4847384f8d66a3"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [

@@ -135,9 +135,115 @@
             "vanTay": "86fb14f0fa0288a07638ae2f44e911124831538de32cb9c9372dbad4754ffc21"
           }
         ]
+      },
+      {
+        "nhom": "bieu:8802",
+        "tenNhom": "Phương tiện bay khác (ví dụ, trực thăng, máy bay); trừ phương tiện bay không người lái thuộc nhóm 88.06; tàu vũ trụ (kể cả vệ tinh) và tàu bay trong quĩ đạo và phương tiện đẩy để phóng tàu vũ trụ",
+        "phanRanh": "Kính an toàn tôi hoặc dán nhiều lớp có kích thước và hình dạng lắp cho phương tiện bay thuộc 70.07 nếu chưa lắp vào khung/cụm bộ phận khác; khi đã lắp vào khung hoặc cấu kiện khác trở thành bộ phận của phương tiện bay (88.02/88.07) thì bị loại khỏi 70.07 theo nhom:7007:ct:12#2.",
+        "canCu": [
+          {
+            "idCau": "bieu:8802#1",
+            "trich": "Phương tiện bay khác (ví dụ, trực thăng, máy bay); trừ phương tiện bay không người lái thuộc nhóm 88.06; tàu vũ trụ (kể cả vệ tinh) và tàu bay trong quĩ đạo và phương tiện đẩy để phóng tàu vũ trụ",
+            "vanTay": "910d37ab1cc0f0cab73e3cbbacf7bc43a95989d359528ed9422e7cb1e8b505d4"
+          },
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "nhom:7007:ct:12#2",
+            "trich": "Kính an toàn được lắp vào các sản phẩm khác và vì vậy ở dạng các bộ phận của máy móc, thiết bị hoặc xe cộ sẽ được phân loại cùng với những máy móc, thiết bị hay xe cộ này, tương tự kính bảo hộ có chứa các thấu kính bằng kính an toàn sẽ thuộc nhóm 90.04",
+            "vanTay": "b1a2d2f9dbbaf842217dcd2ddb0c63ab653095b1f38c2ec4b35fd841f328cd63"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9104",
+        "tenNhom": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+        "phanRanh": "Kính an toàn rời thuộc 70.07; khi đã lắp hoàn chỉnh vào đồng hồ thời gian trên bảng điều khiển phương tiện (nhóm 91.04) thì phân loại theo đồng hồ đó theo nhom:7007:ct:12#2 (còn kính đồng hồ cong/lồi riêng lẻ thuộc 70.15 theo nhom:7007:ct:12#1).",
+        "canCu": [
+          {
+            "idCau": "bieu:9104#1",
+            "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+            "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+          },
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "nhom:7007:ct:12#1",
+            "trich": "Tuy nhiên, kính lồi an toàn có đặc tính của kính đồng hồ thời gian hoặc kính đồng hồ cá nhân hoặc của loại được sử dụng cho kính râm thì sẽ được phân loại trong nhóm 70.15. ",
+            "vanTay": "86fb14f0fa0288a07638ae2f44e911124831538de32cb9c9372dbad4754ffc21"
+          },
+          {
+            "idCau": "nhom:7007:ct:12#2",
+            "trich": "Kính an toàn được lắp vào các sản phẩm khác và vì vậy ở dạng các bộ phận của máy móc, thiết bị hoặc xe cộ sẽ được phân loại cùng với những máy móc, thiết bị hay xe cộ này, tương tự kính bảo hộ có chứa các thấu kính bằng kính an toàn sẽ thuộc nhóm 90.04",
+            "vanTay": "b1a2d2f9dbbaf842217dcd2ddb0c63ab653095b1f38c2ec4b35fd841f328cd63"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9114",
+        "tenNhom": "Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân",
+        "phanRanh": "Kính an toàn rời thuộc 70.07 (kính lồi đặc trưng kính đồng hồ thuộc 70.15 theo nhom:7007:ct:12#1); các bộ phận khác của đồng hồ thời gian/cá nhân thuộc nhóm 91.14 (Chương 91).",
+        "canCu": [
+          {
+            "idCau": "bieu:9114#1",
+            "trich": "Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân",
+            "vanTay": "837d05f1a279858c71c597bd457c63d2de86cde89ae72effec8883476e5b1cc0"
+          },
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "nhom:7007:ct:12#1",
+            "trich": "Tuy nhiên, kính lồi an toàn có đặc tính của kính đồng hồ thời gian hoặc kính đồng hồ cá nhân hoặc của loại được sử dụng cho kính râm thì sẽ được phân loại trong nhóm 70.15. ",
+            "vanTay": "86fb14f0fa0288a07638ae2f44e911124831538de32cb9c9372dbad4754ffc21"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:9110",
+        "tenNhom": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+        "lyDo": "Nhóm 91.10 là máy đồng hồ hoàn chỉnh chưa lắp ráp hoặc lắp ráp từng phần (Chương 91), không phải kính an toàn tôi hoặc dán nhiều lớp thuộc nhóm 70.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:9110#1",
+            "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+            "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+          },
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4823",
+        "tenNhom": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+        "lyDo": "Nhóm 48.23 là giấy, bìa và sản phẩm từ bột giấy cắt theo kích cỡ (Chương 48), khác vật liệu hoàn toàn với kính an toàn thuộc nhóm 70.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:4823#1",
+            "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+            "vanTay": "c8dbc5531236abb9cd16cb7cdaf6b35e00c764f3c51405ff1022796894e9e038"
+          },
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7007",

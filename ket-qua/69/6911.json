@@ -50,7 +50,42 @@
       }
     ],
     "canhTranh": [],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3911",
+        "tenNhom": "Nhựa từ dầu mỏ, nhựa cumaron-inden, polyterpen, polysulphua, polysulphon và các sản phẩm khác đã nêu trong Chú giải 3 của Chương này, chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh",
+        "lyDo": "Nhóm 39.11 là nhựa dầu mỏ, nhựa cumaron-inden, polyterpen và polyme nguyên sinh khác thuộc Chương 39, không liên quan đến bộ đồ ăn, đồ nhà bếp và đồ vệ sinh bằng sứ thuộc nhóm 69.11.",
+        "canCu": [
+          {
+            "idCau": "bieu:3911#1",
+            "trich": "Nhựa từ dầu mỏ, nhựa cumaron-inden, polyterpen, polysulphua, polysulphon và các sản phẩm khác đã nêu trong Chú giải 3 của Chương này, chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh",
+            "vanTay": "0b4380bf9fca2d706d1798c0ef8bd90d85722b795c76741f7d58d28bc08a0be2"
+          },
+          {
+            "idCau": "bieu:6911#1",
+            "trich": "Bộ đồ ăn, bộ đồ nhà bếp, đồ gia dụng và đồ sứ vệ sinh khác, bằng sứ",
+            "vanTay": "dcfef5e106f6e7073f1d105229c185e04ea3b0b9ae7a0c1c6fbc53686a0d7e4d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4805",
+        "tenNhom": "Giấy và bìa không tráng khác, ở dạng cuộn hoặc tờ, chưa được gia công hoặc xử lý hơn mức đã chi tiết trong Chú giải 3 của Chương này",
+        "lyDo": "Nhóm 48.05 là giấy và bìa không tráng ở dạng cuộn hoặc tờ (Chương 48), khác hẳn về vật liệu và công dụng với bộ đồ ăn, đồ nhà bếp, đồ gia dụng bằng sứ thuộc nhóm 69.11.",
+        "canCu": [
+          {
+            "idCau": "bieu:4805#1",
+            "trich": "Giấy và bìa không tráng khác, ở dạng cuộn hoặc tờ, chưa được gia công hoặc xử lý hơn mức đã chi tiết trong Chú giải 3 của Chương này",
+            "vanTay": "fab14c8e71e3a095e63d0e053070ba911f728db71dc4e0d1a67994683b4149f1"
+          },
+          {
+            "idCau": "bieu:6911#1",
+            "trich": "Bộ đồ ăn, bộ đồ nhà bếp, đồ gia dụng và đồ sứ vệ sinh khác, bằng sứ",
+            "vanTay": "dcfef5e106f6e7073f1d105229c185e04ea3b0b9ae7a0c1c6fbc53686a0d7e4d"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:6911",

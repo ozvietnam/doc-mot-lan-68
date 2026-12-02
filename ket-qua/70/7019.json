@@ -213,9 +213,239 @@
             "vanTay": "b136f317ca9b6a7414568e569224c53af779a7440eb676fe9cb47df6febed2b6"
           }
         ]
+      },
+      {
+        "nhom": "bieu:7008",
+        "tenNhom": "Kính hộp nhiều lớp",
+        "phanRanh": "Kính hộp nhiều lớp có một lớp xen giữa bằng sợi thủy tinh bị loại khỏi nhóm 70.19 sang nhóm 70.08 theo nhom:7019:ct:51#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:7008#1",
+            "trich": "Kính hộp nhiều lớp",
+            "vanTay": "8d48b625537ec7599ad906323b4af90db8542963878a61323e490a32f790d7e5"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          },
+          {
+            "idCau": "nhom:7019:ct:51#1",
+            "trich": "(d) Kính hộp nhiều lớp có một lớp xen giữa bằng sợi thủy tinh (nhóm 70.08).",
+            "vanTay": "ab535a1e8da3f2f04c07ad1daf0c73d1cacc86b3a2aebb6cf80aa64a793cffae"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8547",
+        "tenNhom": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện",
+        "phanRanh": "Phụ kiện cách điện làm hoàn toàn bằng vật liệu cách điện (kể cả bằng sợi thủy tinh) dùng cho máy điện, dụng cụ điện thuộc nhóm 85.47 bị loại khỏi nhóm 70.19 theo Chú giải 1(c) Chương 70 và nhom:7019:ct:52#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:8547#1",
+            "trich": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện",
+            "vanTay": "6d3ad8cb482719b6a2f4f6b8752bae99fb2ff41d9bab1639fed1270cafb7af25"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          },
+          {
+            "idCau": "chuong:70:cg:1:c#1",
+            "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+            "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+          },
+          {
+            "idCau": "nhom:7019:ct:52#1",
+            "trich": "(e) Cáp sợi quang học thuộc nhóm 85.44, vật cách điện (nhóm 85.46) và các phụ kiện bằng vật liệu cách điện (nhóm 85.47).",
+            "vanTay": "e854e210d3b4c1d35139080a0810ff380de8d5e2a47ddfd742d13033730a2d82"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8544",
+        "tenNhom": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối",
+        "phanRanh": "Cáp sợi quang làm từ các sợi đã được bọc riêng lẻ thuộc nhóm 85.44 bị loại khỏi nhóm 70.19 theo Chú giải 1(c) Chương 70 và nhom:7019:ct:52#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:8544#1",
+            "trich": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối",
+            "vanTay": "6164a9da48a25450ebfb4c446a1114d4ff1c70864698be6f0d8d0ee41f4ba7e0"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          },
+          {
+            "idCau": "chuong:70:cg:1:c#1",
+            "trich": "(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các phụ kiện bằng vật liệu cách điện thuộc nhóm 85.47;",
+            "vanTay": "97f6e77dca2ca1134a468d85d6b4cdb9fedaa5482928f2a008f81c4fa491d1e5"
+          },
+          {
+            "idCau": "nhom:7019:ct:52#1",
+            "trich": "(e) Cáp sợi quang học thuộc nhóm 85.44, vật cách điện (nhóm 85.46) và các phụ kiện bằng vật liệu cách điện (nhóm 85.47).",
+            "vanTay": "e854e210d3b4c1d35139080a0810ff380de8d5e2a47ddfd742d13033730a2d82"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7007",
+        "tenNhom": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+        "phanRanh": "Kính an toàn tôi hoặc dán nhiều lớp thuộc nhóm 70.07; còn sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:7007#1",
+            "trich": "Kính an toàn, bao gồm kính tôi hoặc kính dán nhiều lớp (laminated glass)",
+            "vanTay": "4bf443f5ea6a0bac6143e44f6f1551ebf57ee7f51c2133767b192bac96166451"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:5806",
+        "tenNhom": "Vải dệt thoi khổ hẹp, trừ các loại hàng thuộc nhóm 58.07; vải khổ hẹp gồm toàn sợi dọc không có sợi ngang liên kết với nhau bằng chất kết dính (bolducs)",
+        "lyDo": "Nhóm 58.06 là vải dệt thoi khổ hẹp từ nguyên liệu dệt Phần XI (Chương 58), không bao gồm vải dệt khổ hẹp từ sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:5806#1",
+            "trich": "Vải dệt thoi khổ hẹp, trừ các loại hàng thuộc nhóm 58.07; vải khổ hẹp gồm toàn sợi dọc không có sợi ngang liên kết với nhau bằng chất kết dính (bolducs)",
+            "vanTay": "458e24907be4c99f8e94c182350aee7f2676ef4c3c1766847045f9fd0ad05969"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6003",
+        "tenNhom": "Vải dệt kim hoặc móc có khổ rộng không quá 30 cm, trừ loại thuộc nhóm 60.01 hoặc 60.02",
+        "lyDo": "Nhóm 60.03 là vải dệt kim/móc khổ không quá 30 cm từ nguyên liệu dệt Phần XI (Chương 60), không bao gồm sản phẩm từ sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:6003#1",
+            "trich": "Vải dệt kim hoặc móc có khổ rộng không quá 30 cm, trừ loại thuộc nhóm 60.01 hoặc 60.02",
+            "vanTay": "990faeefe5a342f2146d1b38a75d00f47269c4f576aad4fd9082e38f181c2bed"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:5311",
+        "tenNhom": "Vải dệt thoi từ các loại sợi dệt gốc thực vật khác; vải dệt thoi từ sợi giấy",
+        "lyDo": "Nhóm 53.11 là vải dệt thoi từ sợi dệt gốc thực vật khác hoặc sợi giấy (Chương 53), khác vật liệu hoàn toàn với sợi thủy tinh và vải sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:5311#1",
+            "trich": "Vải dệt thoi từ các loại sợi dệt gốc thực vật khác; vải dệt thoi từ sợi giấy",
+            "vanTay": "8ed749550ae7bc5db56145b272d0b74a505661b5833b9e5ee4e18ca94b3de41a"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:5507",
+        "tenNhom": "Xơ staple tái tạo, đã chải thô, chải kỹ hoặc gia công cách khác để kéo sợi",
+        "lyDo": "Nhóm 55.07 là xơ staple tái tạo đã chải thô/chải kỹ (Chương 55), khác vật liệu hoàn toàn với sợi thủy tinh và len thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:5507#1",
+            "trich": "Xơ staple tái tạo, đã chải thô, chải kỹ hoặc gia công cách khác để kéo sợi",
+            "vanTay": "9af74a97fb43b12c170977509263c3dd6206e0fbed0ee66a6e8efd5db0fb030c"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6005",
+        "tenNhom": "Vải dệt kim đan dọc (kể cả các loại làm trên máy dệt kim dệt dải trang trí), trừ loại thuộc các nhóm 60.01 đến 60.04",
+        "lyDo": "Nhóm 60.05 là vải dệt kim đan dọc từ nguyên liệu dệt Phần XI (Chương 60), khác vật liệu với sợi thủy tinh và sản phẩm sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:6005#1",
+            "trich": "Vải dệt kim đan dọc (kể cả các loại làm trên máy dệt kim dệt dải trang trí), trừ loại thuộc các nhóm 60.01 đến 60.04",
+            "vanTay": "521d8329f5036902b81568c246bc773c4f1a8a0c2643629fd291bbd9827d4b66"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6002",
+        "tenNhom": "Vải dệt kim hoặc móc có khổ rộng không quá 30 cm, có hàm lượng sợi đàn hồi hoặc sợi cao su chiếm từ 5% trở lên tính theo khối lượng, trừ loại thuộc nhóm 60.01",
+        "lyDo": "Nhóm 60.02 là vải dệt kim/móc khổ <= 30 cm chứa >= 5% sợi đàn hồi hoặc sợi cao su (Chương 60), khác vật liệu với sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:6002#1",
+            "trich": "Vải dệt kim hoặc móc có khổ rộng không quá 30 cm, có hàm lượng sợi đàn hồi hoặc sợi cao su chiếm từ 5% trở lên tính theo khối lượng, trừ loại thuộc nhóm 60.01",
+            "vanTay": "2c48a2849e4067087bd026f222f3940d5d634d37be080efd55e089eb3e67443f"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8447",
+        "tenNhom": "Máy dệt kim, máy khâu đính và máy tạo sợi quấn, sản xuất vải tuyn, ren, thêu, trang trí, dây tết hoặc lưới và máy tạo búi",
+        "lyDo": "Nhóm 84.47 là máy dệt kim, máy khâu đính và máy tạo sợi quấn (Chương 84), là máy công nghiệp chứ không phải sợi thủy tinh và sản phẩm từ sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:8447#1",
+            "trich": "Máy dệt kim, máy khâu đính và máy tạo sợi quấn, sản xuất vải tuyn, ren, thêu, trang trí, dây tết hoặc lưới và máy tạo búi",
+            "vanTay": "8e72983a0c12c3e35b4b3803a501db5e0b6e649619b051fe00aaa81368cd79ab"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8536",
+        "tenNhom": "Thiết bị điện để đóng ngắt mạch hoặc bảo vệ mạch điện, hoặc dùng để đấu nối hoặc lắp trong mạch điện (ví dụ, cầu dao, rơ le, công tắc, chi tiết đóng ngắt mạch, cầu chì, bộ triệt xung điện, phích cắm, ổ cắm, đui đèn và các đầu nối khác, hộp đấu nối), dùng cho điện áp không quá 1.000V; đầu nối dùng cho sợi quang, bó sợi quang hoặc cáp quang",
+        "lyDo": "Nhóm 85.36 là thiết bị điện đóng ngắt, bảo vệ hoặc đấu nối mạch điện <= 1.000 V (Chương 85), không phải sợi thủy tinh và sản phẩm sợi thủy tinh thuộc nhóm 70.19.",
+        "canCu": [
+          {
+            "idCau": "bieu:8536#1",
+            "trich": "Thiết bị điện để đóng ngắt mạch hoặc bảo vệ mạch điện, hoặc dùng để đấu nối hoặc lắp trong mạch điện (ví dụ, cầu dao, rơ le, công tắc, chi tiết đóng ngắt mạch, cầu chì, bộ triệt xung điện, phích cắm, ổ cắm, đui đèn và các đầu nối khác, hộp đấu nối), dùng cho điện áp không quá 1.000V; đầu nối dùng cho sợi quang, bó sợi quang hoặc cáp quang",
+            "vanTay": "b6b4e66756b5a3dc9aae2cedadf4f026fc60356769223e8873ff604e5333a7e1"
+          },
+          {
+            "idCau": "bieu:7019#1",
+            "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
+            "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:7019",

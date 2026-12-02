@@ -198,9 +198,327 @@
             "vanTay": "8196df3fc4e4458f59c091a7fedf0da6ec1f98ab9f343469746b32878d6d351a"
           }
         ]
+      },
+      {
+        "nhom": "bieu:6909",
+        "tenNhom": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+        "phanRanh": "Tượng nhỏ và sản phẩm trang trí bằng gốm sứ thuộc 69.13; đồ gốm sứ dùng trong phòng thí nghiệm, hóa học, kỹ thuật, máng nông nghiệp và bình chứa vận chuyển hàng thuộc 69.09.",
+        "canCu": [
+          {
+            "idCau": "bieu:6909#1",
+            "trich": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+            "vanTay": "e0b98bf1733a921fc1eae7da622aeb0c8dba95513289b1b21cbc587a8d32cd50"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6909:ct:1#1",
+            "trich": "Nhóm này gồm toàn bộ các sản phẩm khác nhau thường được làm từ gốm đã được thủy tinh hóa (đồ gốm, sứ hoặc đồ sứ, gốm steatit, v.v) đã tráng men hoặc chưa tráng men. ",
+            "vanTay": "2e8b525ac5c45418c3bede04b3c7ac404f042876fcadf8b335b4d9817234c21b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6907",
+        "tenNhom": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+        "phanRanh": "Đồ trang trí và tượng nhỏ bằng gốm sứ thuộc 69.13 (được loại trừ rõ khỏi nhóm 69.07 tại nhom:6907:ct:21#1); phiến lát đường, gạch lát nền và gạch ốp tường thuộc 69.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:6907#1",
+            "trich": "Các loại phiến lát đường và gạch lát đường, lát nền và lòng lò hoặc gạch ốp tường bằng gốm, sứ; các khối khảm và các loại sản phẩm tương tự bằng gốm, sứ, có hoặc không có lớp nền; các sản phẩm gốm, sứ để hoàn thiện",
+            "vanTay": "254ea0f844540279f1d6588cb23c3001a2893678177eb2ec49ed080529567bde"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6907:ct:21#1",
+            "trich": "(b) Đồ trang trí và các sản phẩm tương tự thuộc nhóm 69.13.",
+            "vanTay": "6d035990379dec0fa0413a63f320237798d907e8231de02d6be8cb3d34333d2e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6910",
+        "tenNhom": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+        "phanRanh": "Tượng nhỏ và sản phẩm trang trí bằng gốm sứ thuộc 69.13; bồn rửa, chậu rửa, bồn tắm, bệ xí và thiết bị vệ sinh cố định không thấm nước bằng gốm sứ thuộc 69.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:6910#1",
+            "trich": "Bồn rửa, chậu rửa, bệ chậu rửa, bồn tắm, bệ rửa vệ sinh (bidets), bệ xí, bình xối nước, bệ đi tiểu và các sản phẩm vệ sinh tương tự bằng gốm, sứ gắn cố định",
+            "vanTay": "bdbe8826e513a17db8ef9577731d26b0b9141532b9a970f339fce1b88ce20b30"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6910:ct:1#2",
+            "trich": "Do vậy chúng phải được thiết kế không thấm nước bằng cách tráng men hoặc bằng cách nung kéo dài (ví dụ, đồ sứ, đồ gốm, sứ vệ sinh bằng đất sét nung, đồ giả sứ, hoặc đồ sứ dạng thủy tinh). ",
+            "vanTay": "902a283cac1f08ded866665f247b530c5f30e2ba3ef988ba02b31a7453a9fc68"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6906",
+        "tenNhom": "Ống dẫn, máng dẫn, máng thoát nước và các phụ kiện để lắp ráp bằng gốm, sứ",
+        "phanRanh": "Tượng nhỏ và sản phẩm trang trí bằng gốm sứ thuộc 69.13; ống dẫn, máng dẫn, máng thoát nước và phụ kiện lắp ráp bằng gốm sứ thuộc 69.06.",
+        "canCu": [
+          {
+            "idCau": "bieu:6906#1",
+            "trich": "Ống dẫn, máng dẫn, máng thoát nước và các phụ kiện để lắp ráp bằng gốm, sứ",
+            "vanTay": "cc8a1539b78bb0a05adc1e32e883b38e5aabcdf56e44fc3156d88d6143c2060d"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6903",
+        "tenNhom": "Các loại hàng gốm, sứ chịu lửa khác (ví dụ, bình cổ cong, nồi nấu kim loại, lò muffle, nút, phích cắm, giá đỡ, chén thử vàng bạc, các loại ống, ống dẫn, bao vỏ, tay cầm và cửa trượt), trừ các sản phẩm làm bằng bột silic hóa thạch hoặc đất silic tương tự",
+        "phanRanh": "Hàng gốm sứ chịu lửa khác thuộc Phân chương I (nhóm 69.03); còn nhóm 69.13 thuộc Phân chương II chỉ bao gồm tượng nhỏ và sản phẩm trang trí bằng gốm sứ đã nung sau tạo hình theo Chú giải 1(a) Chương 69.",
+        "canCu": [
+          {
+            "idCau": "bieu:6903#1",
+            "trich": "Các loại hàng gốm, sứ chịu lửa khác (ví dụ, bình cổ cong, nồi nấu kim loại, lò muffle, nút, phích cắm, giá đỡ, chén thử vàng bạc, các loại ống, ống dẫn, bao vỏ, tay cầm và cửa trượt), trừ các sản phẩm làm bằng bột silic hóa thạch hoặc đất silic tương tự",
+            "vanTay": "c225665aec533d432ae996948be4b0be226b487c4e483bbadc103dafcc77c2fd"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "chuong:69:cg:1:a#1",
+            "trich": "(a) Các nhóm từ 69.04 đến 69.14 chỉ áp dụng đối với những sản phẩm như vậy trừ những sản phẩm được phân loại trong các nhóm từ 69.01 đến 69.03;",
+            "vanTay": "db7c30551c639a4311078068995581ceea759155279900243fed289d0965913d"
+          },
+          {
+            "idCau": "chuong:69:kq:20#1",
+            "trich": "I. Hàng hóa bằng bột hóa thạch silic hoặc bằng đất silic tương tự và các sản phẩm chịu lửa thuộc phân Chương I (từ nhóm 69.01 đến nhóm 69.03)",
+            "vanTay": "be2a20a71f52ea8b0b19609ded1cebe47b86347f70159e38df12dc0495fbc6e4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7113",
+        "tenNhom": "Đồ trang sức và các bộ phận của đồ trang sức, bằng kim loại quý hoặc kim loại được dát phủ kim loại quý",
+        "phanRanh": "Đồ trang trí gốm sứ có phụ kiện bằng kim loại quý hoặc kim loại mạ kim loại quý vượt quá mức phụ kiện nhỏ bị loại khỏi 69.13 sang Chương 71 (71.13 nếu là đồ trang sức cá nhân bằng kim loại quý) theo nhom:6913:ct:4#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:7113#1",
+            "trich": "Đồ trang sức và các bộ phận của đồ trang sức, bằng kim loại quý hoặc kim loại được dát phủ kim loại quý",
+            "vanTay": "2098bfaa8d55c525d8c3c2c197e86eb8e32c802924bbb27c7bf521876b3ffd96"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6913:ct:4#1",
+            "trich": "(b) Hàng hóa có các phụ kiện nhỏ nhiều hơn được làm bằng kim loại quý hoặc kim loại mạ kim loại quý (Chương 71).",
+            "vanTay": "62c25f8f3581448dae1d3c7567dc33e1d0cb8eff1733664a66ee060a22c773f7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9025",
+        "tenNhom": "Tỷ trọng kế và các dụng cụ đo dạng nổi tương tự, nhiệt kế, hỏa kế, khí áp kế, ẩm kế, có hoặc không ghi, và tổ hợp của chúng",
+        "phanRanh": "Khí áp kế, nhiệt kế và các dụng cụ đo dạng nổi/khí tượng thuộc nhóm 90.25 dù có vỏ hoặc trang trí bằng gốm sứ vẫn bị loại khỏi 69.13 sang Chương 90 theo nhom:6913:ct:6#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9025#1",
+            "trich": "Tỷ trọng kế và các dụng cụ đo dạng nổi tương tự, nhiệt kế, hỏa kế, khí áp kế, ẩm kế, có hoặc không ghi, và tổ hợp của chúng",
+            "vanTay": "c2999b95f2ce46554eabff58052cfa28f133a697053a5bf7380a7d8edd08603f"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6913:ct:6#1",
+            "trich": "(d) Khí áp kế, nhiệt kế và các thiết bị khác thuộc Chương 90.",
+            "vanTay": "a835d5d95c3bbb23e172135d0f7180a3f86d34315090cbb5724e8532ad541bc3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9026",
+        "tenNhom": "Dụng cụ và máy đo hoặc kiểm tra lưu lượng, mức, áp suất hoặc biến số khác của chất lỏng hoặc chất khí (ví dụ, dụng cụ đo lưu lượng, dụng cụ đo mức, áp kế, nhiệt kế), trừ các dụng cụ và thiết bị thuộc nhóm 90.14, 90.15, 90.28 hoặc 90.32",
+        "phanRanh": "Dụng cụ và máy đo hoặc kiểm tra lưu lượng, mức, áp suất thuộc nhóm 90.26 bị loại khỏi 69.13 sang Chương 90 theo nhom:6913:ct:6#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9026#1",
+            "trich": "Dụng cụ và máy đo hoặc kiểm tra lưu lượng, mức, áp suất hoặc biến số khác của chất lỏng hoặc chất khí (ví dụ, dụng cụ đo lưu lượng, dụng cụ đo mức, áp kế, nhiệt kế), trừ các dụng cụ và thiết bị thuộc nhóm 90.14, 90.15, 90.28 hoặc 90.32",
+            "vanTay": "2ff5aabc3936b631a5e6377c9d8337e27060beeb7940b3aba225dc1ae87a4a80"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6913:ct:6#1",
+            "trich": "(d) Khí áp kế, nhiệt kế và các thiết bị khác thuộc Chương 90.",
+            "vanTay": "a835d5d95c3bbb23e172135d0f7180a3f86d34315090cbb5724e8532ad541bc3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9506",
+        "tenNhom": "Dụng cụ và thiết bị dùng cho tập luyện thể chất nói chung, thể dục, điền kinh, các môn thể thao khác (kể cả bóng bàn) hoặc trò chơi ngoài trời, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này; bể bơi và bể bơi nông (paddling pools)",
+        "phanRanh": "Dụng cụ, thiết bị tập luyện thể chất và thể thao thuộc nhóm 95.06 bị loại khỏi nhóm 69.13 sang Chương 95 theo nhom:6913:ct:9#1.",
+        "canCu": [
+          {
+            "idCau": "bieu:9506#1",
+            "trich": "Dụng cụ và thiết bị dùng cho tập luyện thể chất nói chung, thể dục, điền kinh, các môn thể thao khác (kể cả bóng bàn) hoặc trò chơi ngoài trời, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này; bể bơi và bể bơi nông (paddling pools)",
+            "vanTay": "8fb32b0556dca22261359c759a2d0a11fef337249941f58ddf7d78d2de94ec38"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          },
+          {
+            "idCau": "nhom:6913:ct:9#1",
+            "trich": "(g) Đồ chơi, thiết bị trò chơi, và dụng cụ, thiết bị thể thao (Chương 95).",
+            "vanTay": "27c6795ba11bc69c681b34fe5e53e6f7458913170de72cd22c959f1b99a91749"
+          }
+        ]
       }
     ],
-    "khongCanhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:4202",
+        "tenNhom": "Hòm, vali, xắc đựng đồ nữ trang, cặp tài liệu, cặp sách, túi, cặp đeo vai cho học sinh, bao kính, bao ống nhòm, hộp camera, hộp nhạc cụ, bao súng, bao súng ngắn và các loại đồ chứa tương tự; túi du lịch, túi đựng đồ ăn hoặc đồ uống có phủ lớp cách, túi đựng đồ vệ sinh cá nhân, ba lô, túi xách tay, túi đi chợ, xắc cốt, ví, túi đựng bản đồ, hộp đựng thuốc lá điếu, hộp đựng thuốc lá sợi, túi đựng dụng cụ, túi thể thao, túi đựng chai rượu, hộp đựng đồ trang sức, hộp đựng phấn, hộp đựng dao kéo và các loại đồ chứa tương tự bằng da thuộc hoặc da thuộc tổng hợp, bằng tấm plastic, bằng vật liệu dệt, bằng sợi lưu hóa hoặc bằng bìa, hoặc được phủ toàn bộ hoặc chủ yếu bằng các vật liệu trên hoặc bằng giấy",
+        "lyDo": "Nhóm 42.02 là hòm, vali, túi, hộp đựng đồ nữ trang bằng da, plastic, vải dệt hoặc bìa (Chương 42), khác bản chất vật liệu với tượng nhỏ và đồ trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4202#1",
+            "trich": "Hòm, vali, xắc đựng đồ nữ trang, cặp tài liệu, cặp sách, túi, cặp đeo vai cho học sinh, bao kính, bao ống nhòm, hộp camera, hộp nhạc cụ, bao súng, bao súng ngắn và các loại đồ chứa tương tự; túi du lịch, túi đựng đồ ăn hoặc đồ uống có phủ lớp cách, túi đựng đồ vệ sinh cá nhân, ba lô, túi xách tay, túi đi chợ, xắc cốt, ví, túi đựng bản đồ, hộp đựng thuốc lá điếu, hộp đựng thuốc lá sợi, túi đựng dụng cụ, túi thể thao, túi đựng chai rượu, hộp đựng đồ trang sức, hộp đựng phấn, hộp đựng dao kéo và các loại đồ chứa tương tự bằng da thuộc hoặc da thuộc tổng hợp, bằng tấm plastic, bằng vật liệu dệt, bằng sợi lưu hóa hoặc bằng bìa, hoặc được phủ toàn bộ hoặc chủ yếu bằng các vật liệu trên hoặc bằng giấy",
+            "vanTay": "d464bf612055dd9af897dd5cf0d57197e00693e83c066c51e0ca844bad3d9639"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4303",
+        "tenNhom": "Hàng may mặc, đồ phụ trợ quần áo và các vật phẩm khác bằng da lông",
+        "lyDo": "Nhóm 43.03 là hàng may mặc và vật phẩm bằng da lông (Chương 43), không cạnh tranh với tượng nhỏ và đồ trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4303#1",
+            "trich": "Hàng may mặc, đồ phụ trợ quần áo và các vật phẩm khác bằng da lông",
+            "vanTay": "2fc66a2c98a96a4cec80aa11fc907b4d53b622e59e745b52b648c43e2a6328ea"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "lyDo": "Nhóm 32.07 là men sứ, men kính và thuốc màu pha chế ở dạng nguyên liệu tráng phủ (Chương 32), không phải tượng nhỏ và đồ trang trí bằng gốm sứ hoàn chỉnh thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4420",
+        "tenNhom": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+        "lyDo": "Nhóm 44.20 là đồ khảm dát, hộp và tượng trang trí bằng gỗ (Chương 44), khác vật liệu hoàn toàn với tượng nhỏ và sản phẩm trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4420#1",
+            "trich": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+            "vanTay": "089c4d64290872a6aebb9cb31b01ec309a81df09cc234fd7b8875f46d508716a"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4503",
+        "tenNhom": "Các sản phẩm bằng lie tự nhiên",
+        "lyDo": "Nhóm 45.03 là các sản phẩm bằng lie tự nhiên (Chương 45), khác vật liệu hoàn toàn với tượng nhỏ và đồ trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4503#1",
+            "trich": "Các sản phẩm bằng lie tự nhiên",
+            "vanTay": "191fcdb770d5e8d61802c3ce4a4d2b14cb1fc3dd3250080a4d473471036f8951"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4017",
+        "tenNhom": "Cao su cứng (ví dụ, ebonit) ở các dạng, kể cả phế liệu và phế thải; các sản phẩm bằng cao su cứng",
+        "lyDo": "Nhóm 40.17 là cao su cứng (ebonit) và sản phẩm bằng cao su cứng (Chương 40), khác vật liệu hoàn toàn với tượng nhỏ và đồ trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4017#1",
+            "trich": "Cao su cứng (ví dụ, ebonit) ở các dạng, kể cả phế liệu và phế thải; các sản phẩm bằng cao su cứng",
+            "vanTay": "875d87ea8eab4a3a881248c0b89807ca4c69f344596047c29bfc691e88258cee"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4203",
+        "tenNhom": "Hàng may mặc và đồ phụ trợ quần áo, bằng da thuộc hoặc bằng da thuộc tổng hợp",
+        "lyDo": "Nhóm 42.03 là hàng may mặc và đồ phụ trợ quần áo bằng da thuộc hoặc da tổng hợp (Chương 42), không cạnh tranh với tượng nhỏ và đồ trang trí bằng gốm sứ thuộc nhóm 69.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:4203#1",
+            "trich": "Hàng may mặc và đồ phụ trợ quần áo, bằng da thuộc hoặc bằng da thuộc tổng hợp",
+            "vanTay": "097ec1c475b2455c10cb4220932ec45b0f443eedcab1d3d5f48ba29534376151"
+          },
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      }
+    ],
     "trucPhanNhom": [
       {
         "capCha": "bieu:6913",
