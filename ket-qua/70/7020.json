@@ -911,6 +911,97 @@
       "nguon": "bieu:70200040#1",
       "trich": "- Ống chân không sử dụng trong bình nước nóng năng lượng mặt trời",
       "vanTay": "e56e25521266252ae0c62fc82a12513aeb9db8877f8eebf2d5dcf190b86ea0cf"
+    },
+    {
+      "id": "hs:bieu:70200090:8101",
+      "nut": "bieu:70200090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7020.00.1, 7020.00.20, 7020.00.30, 7020.00.40) không?",
+      "nguon": "bieu:70200090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:702000:8301",
+      "nut": "bieu:702000",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:7020001",
+        "bieu:70200090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:70200090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:702000:8302",
+      "nut": "bieu:702000",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70200020",
+        "bieu:70200090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:70200090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:702000:8303",
+      "nut": "bieu:702000",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70200030",
+        "bieu:70200090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:70200090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:702000:8304",
+      "nut": "bieu:702000",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70200040",
+        "bieu:70200090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:70200090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:70200019:8101",
+      "nut": "bieu:70200019",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7020.00.11) không?",
+      "nguon": "bieu:70200019#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:7020001:8301",
+      "nut": "bieu:7020001",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70200011",
+        "bieu:70200019"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70200019#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

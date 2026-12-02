@@ -494,6 +494,32 @@
       "nguon": "bieu:70060010#1",
       "trich": "- Kính quang học, chưa được gia công về mặt quang học",
       "vanTay": "da38ff356123e892b9a4f9c94518bc38231d272cf91a9f271ddd0d6a8bec057f"
+    },
+    {
+      "id": "hs:bieu:70060090:8101",
+      "nut": "bieu:70060090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7006.00.10) không?",
+      "nguon": "bieu:70060090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:700600:8301",
+      "nut": "bieu:700600",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70060010",
+        "bieu:70060090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:70060090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],
   "ma6": [

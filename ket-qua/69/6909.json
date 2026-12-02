@@ -733,6 +733,71 @@
       "nguon": "bieu:69091200#1",
       "trich": "- - Các sản phẩm có độ cứng tương đương từ 9 trở lên trong thang đo độ cứng Mohs",
       "vanTay": "e82ef8fd2f3cebacb1749c4651dca70f2a5a93cc3fb27ac146ae524057a32efc"
+    },
+    {
+      "id": "hs:bieu:690990:8101",
+      "nut": "bieu:690990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6909.1) không?",
+      "nguon": "bieu:690990#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:6909:8301",
+      "nut": "bieu:6909",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:69091",
+        "bieu:690990"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:690990#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:690919:8101",
+      "nut": "bieu:690919",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6909.11, 6909.12) không?",
+      "nguon": "bieu:690919#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:69091:8301",
+      "nut": "bieu:69091",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:690911",
+        "bieu:690919"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:690919#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:69091:8302",
+      "nut": "bieu:69091",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:690912",
+        "bieu:690919"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:690919#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

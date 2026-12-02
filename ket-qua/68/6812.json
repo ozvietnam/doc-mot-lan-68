@@ -979,6 +979,227 @@
       "nguon": "bieu:68129951#1",
       "trich": "- - - - Các hỗn hợp với thành phần cơ bản là amiăng hoặc có thành phần cơ bản là amiăng và magie carbonat loại dùng để sản xuất các mặt hàng thuộc nhóm 68.13",
       "vanTay": "6e204feb62a8ab7acbf088c74d321e4856a4d37cf2a55ad0071992909f33f9b1"
+    },
+    {
+      "id": "hs:bieu:68129:8101",
+      "nut": "bieu:68129",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.80) không?",
+      "nguon": "bieu:68129#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:6812:8301",
+      "nut": "bieu:6812",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681280",
+        "bieu:68129"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:68129#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:68128090:8101",
+      "nut": "bieu:68128090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.80.20, 6812.80.30, 6812.80.50) không?",
+      "nguon": "bieu:68128090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:681280:8301",
+      "nut": "bieu:681280",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68128020",
+        "bieu:68128090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:68128090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:681280:8302",
+      "nut": "bieu:681280",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68128030",
+        "bieu:68128090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:68128090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:681280:8303",
+      "nut": "bieu:681280",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68128050",
+        "bieu:68128090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:68128090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:681299:8101",
+      "nut": "bieu:681299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.91) không?",
+      "nguon": "bieu:681299#1",
+      "trich": "- - Loại khác:",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68129:8301",
+      "nut": "bieu:68129",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681291",
+        "bieu:681299"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:681299#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68129190:8101",
+      "nut": "bieu:68129190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.91.10) không?",
+      "nguon": "bieu:68129190#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681291:8301",
+      "nut": "bieu:681291",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68129110",
+        "bieu:68129190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68129190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:68129990:8101",
+      "nut": "bieu:68129990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.99.20, 6812.99.30, 6812.99.40, 6812.99.5) không?",
+      "nguon": "bieu:68129990#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681299:8304",
+      "nut": "bieu:681299",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68129920",
+        "bieu:68129990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68129990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681299:8305",
+      "nut": "bieu:681299",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68129930",
+        "bieu:68129990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68129990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681299:8306",
+      "nut": "bieu:681299",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68129940",
+        "bieu:68129990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68129990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681299:8307",
+      "nut": "bieu:681299",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:6812995",
+        "bieu:68129990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68129990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:68129959:8101",
+      "nut": "bieu:68129959",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6812.99.51) không?",
+      "nguon": "bieu:68129959#1",
+      "trich": "- - - - Loại khác",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:6812995:8301",
+      "nut": "bieu:6812995",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68129951",
+        "bieu:68129959"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:68129959#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
     }
   ],
   "ma6": [

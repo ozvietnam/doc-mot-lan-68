@@ -978,6 +978,97 @@
       "nguon": "sen:70189010:1#1",
       "trich": "7018.90.10\nMẮT THỦY TINH\nThủy tinh dạng cầu, ô van hoặc tròn không có khung hoặc cơ cấu cơ khí bên ngoài, đường kính 4-36 mm. ",
       "vanTay": "83288fc8aef8a9cba70651ba9c1346bd0f12785bfd30631c0b515a17addadbd9"
+    },
+    {
+      "id": "hs:bieu:701890:8101",
+      "nut": "bieu:701890",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7018.10, 7018.20) không?",
+      "nguon": "bieu:701890#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:7018:8301",
+      "nut": "bieu:7018",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:701810",
+        "bieu:701890"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:701890#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:7018:8302",
+      "nut": "bieu:7018",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:701820",
+        "bieu:701890"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:701890#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:70181090:8101",
+      "nut": "bieu:70181090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7018.10.10) không?",
+      "nguon": "bieu:70181090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:701810:8301",
+      "nut": "bieu:701810",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70181010",
+        "bieu:70181090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70181090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:70189090:8101",
+      "nut": "bieu:70189090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7018.90.10) không?",
+      "nguon": "bieu:70189090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:701890:8301",
+      "nut": "bieu:701890",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70189010",
+        "bieu:70189090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70189090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

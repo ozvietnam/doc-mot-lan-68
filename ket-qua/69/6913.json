@@ -728,6 +728,84 @@
       "nguon": "bieu:69139010#1",
       "trich": "- - Hộp đựng thuốc lá và gạt tàn trang trí",
       "vanTay": "3d4e50afac7876d09feb0263ceb76c67970b8b223ecb0d90d46867388756ec11"
+    },
+    {
+      "id": "hs:bieu:691390:8101",
+      "nut": "bieu:691390",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6913.10) không?",
+      "nguon": "bieu:691390#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:6913:8301",
+      "nut": "bieu:6913",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:691310",
+        "bieu:691390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:691390#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:69131090:8101",
+      "nut": "bieu:69131090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6913.10.10) không?",
+      "nguon": "bieu:69131090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:691310:8301",
+      "nut": "bieu:691310",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:69131010",
+        "bieu:69131090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:69131090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:69139090:8101",
+      "nut": "bieu:69139090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6913.90.10) không?",
+      "nguon": "bieu:69139090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:691390:8301",
+      "nut": "bieu:691390",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:69139010",
+        "bieu:69139090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:69139090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

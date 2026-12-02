@@ -473,6 +473,32 @@
       "nguon": "bieu:69051000#1",
       "trich": "- Ngói lợp mái",
       "vanTay": "fb37d2403f72c3e5ce8bad25c26d0fdf7dfe1639ec54e09acf7b22d4d2ed65ea"
+    },
+    {
+      "id": "hs:bieu:690590:8101",
+      "nut": "bieu:690590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6905.10) không?",
+      "nguon": "bieu:690590#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:6905:8301",
+      "nut": "bieu:6905",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:690510",
+        "bieu:690590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:690590#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],
   "ma6": [

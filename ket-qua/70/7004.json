@@ -575,6 +575,84 @@
       "nguon": "bieu:70049020#1",
       "trich": "- - Loại khác, hình vuông hoặc hình chữ nhật, đã hoặc chưa cắt một hoặc nhiều góc (SEN)",
       "vanTay": "14ca688d19a5faa796329234929e29729de8307aca37366f64e556472fde01d9"
+    },
+    {
+      "id": "hs:bieu:70042090:8101",
+      "nut": "bieu:70042090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7004.20.10, 7004.20.20) không?",
+      "nguon": "bieu:70042090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:700420:8302",
+      "nut": "bieu:700420",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70042010",
+        "bieu:70042090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70042090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:700420:8303",
+      "nut": "bieu:700420",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70042020",
+        "bieu:70042090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70042090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:70049090:8101",
+      "nut": "bieu:70049090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7004.90.10, 7004.90.20) không?",
+      "nguon": "bieu:70049090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:700490:8302",
+      "nut": "bieu:700490",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70049010",
+        "bieu:70049090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70049090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:700490:8303",
+      "nut": "bieu:700490",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70049020",
+        "bieu:70049090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70049090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

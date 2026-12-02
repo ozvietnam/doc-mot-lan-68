@@ -481,6 +481,32 @@
       "nguon": "bieu:69101000#1",
       "trich": "- Bằng sứ",
       "vanTay": "fc9a78947b0f37c8ed1b3929290b1ae31e20318b0eac42cf7e2658639d8da372"
+    },
+    {
+      "id": "hs:bieu:691090:8101",
+      "nut": "bieu:691090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6910.10) không?",
+      "nguon": "bieu:691090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:6910:8301",
+      "nut": "bieu:6910",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:691010",
+        "bieu:691090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:691090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],
   "ma6": [

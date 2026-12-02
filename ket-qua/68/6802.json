@@ -1593,6 +1593,123 @@
         "bieu:680292#1": "6b4e4e9807c8afd99b9fa463365dd33926c28d80895602547e6203ef12c86dca",
         "bieu:680293#1": "b98993a0e52d5ee6fd92d3487262be329e61e29735358e4597cd677ce4cfed9a"
       }
+    },
+    {
+      "id": "hs:bieu:68029:8101",
+      "nut": "bieu:68029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6802.10, 6802.2) không?",
+      "nguon": "bieu:68029#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:6802:8301",
+      "nut": "bieu:6802",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:680210",
+        "bieu:68029"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:68029#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:6802:8302",
+      "nut": "bieu:6802",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68022",
+        "bieu:68029"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:68029#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:68022990:8101",
+      "nut": "bieu:68022990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6802.29.10) không?",
+      "nguon": "bieu:68022990#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:680229:8301",
+      "nut": "bieu:680229",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68022910",
+        "bieu:68022990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68022990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:68029190:8101",
+      "nut": "bieu:68029190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6802.91.10) không?",
+      "nguon": "bieu:68029190#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:680291:8301",
+      "nut": "bieu:680291",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68029110",
+        "bieu:68029190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68029190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:68029390:8101",
+      "nut": "bieu:68029390",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6802.93.10) không?",
+      "nguon": "bieu:68029390#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:680293:8301",
+      "nut": "bieu:680293",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68029310",
+        "bieu:68029390"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68029390#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
     }
   ],
   "ma6": [

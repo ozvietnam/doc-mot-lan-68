@@ -456,6 +456,32 @@
       "nguon": "bieu:70161000#1",
       "trich": "- Thủy tinh dạng khối và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc các mục đích trang trí tương tự",
       "vanTay": "0794e96b35fa9792431da0ae07d2a8539537d1692c649ae439cc41966ca3d8ee"
+    },
+    {
+      "id": "hs:bieu:701690:8101",
+      "nut": "bieu:701690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7016.10) không?",
+      "nguon": "bieu:701690#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:7016:8301",
+      "nut": "bieu:7016",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:701610",
+        "bieu:701690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:701690#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],
   "ma6": [

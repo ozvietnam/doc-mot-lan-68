@@ -631,6 +631,71 @@
       "nguon": "bieu:70172000#1",
       "trich": "- Bằng thủy tinh khác có hệ số giãn nở tuyến tính không quá 5 x 10-6 độ Kelvin khi ở nhiệt độ từ 0oC đến 300oC",
       "vanTay": "9687f207f88c071d58cac99083b58f1b8ab90d127059e296e9d743a7e4b09346"
+    },
+    {
+      "id": "hs:bieu:701790:8101",
+      "nut": "bieu:701790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7017.10, 7017.20) không?",
+      "nguon": "bieu:701790#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:7017:8302",
+      "nut": "bieu:7017",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:701710",
+        "bieu:701790"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:701790#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:7017:8303",
+      "nut": "bieu:7017",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:701720",
+        "bieu:701790"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:701790#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:70171090:8101",
+      "nut": "bieu:70171090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (7017.10.10) không?",
+      "nguon": "bieu:70171090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:701710:8301",
+      "nut": "bieu:701710",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:70171010",
+        "bieu:70171090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:70171090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

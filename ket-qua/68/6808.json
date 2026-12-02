@@ -605,6 +605,71 @@
       "nguon": "bieu:68080091#1",
       "trich": "- - Từ xơ thực vật",
       "vanTay": "0aa1619b4a001cefd6b793e201ea39ec7d85140d7a8be6fe8fcec6ddf6dd1c2e"
+    },
+    {
+      "id": "hs:bieu:6808009:8101",
+      "nut": "bieu:6808009",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6808.00.20, 6808.00.40) không?",
+      "nguon": "bieu:6808009#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:680800:8302",
+      "nut": "bieu:680800",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68080020",
+        "bieu:6808009"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:6808009#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:680800:8303",
+      "nut": "bieu:680800",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68080040",
+        "bieu:6808009"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:6808009#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:68080099:8101",
+      "nut": "bieu:68080099",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6808.00.91) không?",
+      "nguon": "bieu:68080099#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:6808009:8301",
+      "nut": "bieu:6808009",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68080091",
+        "bieu:68080099"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:68080099#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

@@ -986,6 +986,110 @@
       "nguon": "bieu:68109110#1",
       "trich": "- - - Cọc xây dựng bằng bê tông (SEN)",
       "vanTay": "38e45d4fb6db3118dcd4d460d1ac8c675b343de0c23648010a0d55d9e8951dbb"
+    },
+    {
+      "id": "hs:bieu:681019:8101",
+      "nut": "bieu:681019",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6810.11) không?",
+      "nguon": "bieu:681019#1",
+      "trich": "- - Loại khác:",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68101:8301",
+      "nut": "bieu:68101",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681011",
+        "bieu:681019"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:681019#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68101990:8101",
+      "nut": "bieu:68101990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6810.19.10) không?",
+      "nguon": "bieu:68101990#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681019:8301",
+      "nut": "bieu:681019",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68101910",
+        "bieu:68101990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68101990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681099:8101",
+      "nut": "bieu:681099",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6810.91) không?",
+      "nguon": "bieu:681099#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:68109:8301",
+      "nut": "bieu:68109",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681091",
+        "bieu:681099"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:681099#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:68109190:8101",
+      "nut": "bieu:68109190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6810.91.10) không?",
+      "nguon": "bieu:68109190#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681091:8301",
+      "nut": "bieu:681091",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68109110",
+        "bieu:68109190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68109190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
     }
   ],
   "ma6": [

@@ -1245,6 +1245,149 @@
       "nguon": "bieu:68159100#1",
       "trich": "- - Có chứa magiezit, magiê oxit ở dạng periclase, dolomit kể cả ở dạng dolime, hoặc cromit",
       "vanTay": "a4bb4265340ddd4fb319a285597731596fb6db962f3c2534e3e7423b29577d31"
+    },
+    {
+      "id": "hs:bieu:681519:8101",
+      "nut": "bieu:681519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6815.11, 6815.12, 6815.13) không?",
+      "nguon": "bieu:681519#1",
+      "trich": "- - Loại khác:",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68151:8303",
+      "nut": "bieu:68151",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681511",
+        "bieu:681519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:681519#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68151:8304",
+      "nut": "bieu:68151",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681512",
+        "bieu:681519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:681519#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68151:8305",
+      "nut": "bieu:68151",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681513",
+        "bieu:681519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:681519#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:68151390:8101",
+      "nut": "bieu:68151390",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6815.13.10) không?",
+      "nguon": "bieu:68151390#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681513:8301",
+      "nut": "bieu:681513",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68151310",
+        "bieu:68151390"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68151390#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:68151990:8101",
+      "nut": "bieu:68151990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6815.19.10, 6815.19.20) không?",
+      "nguon": "bieu:68151990#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681519:8301",
+      "nut": "bieu:681519",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68151910",
+        "bieu:68151990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68151990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681519:8302",
+      "nut": "bieu:681519",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:68151920",
+        "bieu:68151990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:68151990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:681599:8101",
+      "nut": "bieu:681599",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có thuộc phạm vi của các nhánh anh em đứng trước (6815.91) không?",
+      "nguon": "bieu:681599#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:68159:8301",
+      "nut": "bieu:68159",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:681591",
+        "bieu:681599"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:681599#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [
